@@ -1,0 +1,104 @@
+delito_concepto_id,tipo_taxonomia,nombre_canonico,concepto_uri,cuadros,observaciones,variantes_crudas
+DELITO:ABIGEATO,delito,Abigeato,http://www.wikidata.org/entity/Q1054851,9,63,Abigeato
+DELITO:ABUSO_SEXUAL,delito,Abuso sexual,http://www.wikidata.org/entity/Q43414,11,77,Abuso Sexual
+DELITO:ACOSO_SEXUAL,delito,Acoso sexual,http://www.wikidata.org/entity/Q75274,11,77,Acoso Sexual
+DELITO:ASESINATO,delito,Asesinato,http://www.wikidata.org/entity/Q132821,11,77,Asesinato
+DELITO:CORRUPCION_DE_NINA_NINO_O_ADOLESCENTE,delito,"Corrupción de Niña, Niño o Adolescente",https://datosbolivia.org/concept/obscd/delito/corrupcion_de_nina_nino_o_adolescente,11,77,"Corrupción de Niña, Niño o Adolescente"
+DELITO:ESTUPRO,delito,Estupro,http://www.wikidata.org/entity/Q1138661,11,77,Estupro
+DELITO:FEMINICIDIO,delito,Feminicidio,http://www.wikidata.org/entity/Q1342425,11,77,Feminicidio | Feminicidio(1)
+DELITO:HOMICIDIO,delito,Homicidio,http://www.wikidata.org/entity/Q149086,11,77,Homicidio
+DELITO:HURTO,delito,Hurto,http://www.wikidata.org/entity/Q2727213,9,63,Hurto
+DELITO:INFANTICIDIO,delito,Infanticidio,http://www.wikidata.org/entity/Q916412,11,77,Infanticidio | Infanticidio(2)
+DELITO:LESIONES_GRAVES_Y_LEVES,delito,Lesiones graves y leves,https://datosbolivia.org/concept/obscd/delito/lesiones_graves_y_leves,11,77,Lesiones Graves y Leves | Lesiones graves y leves
+DELITO:LESIONES_GRAVISIMAS,delito,Lesiones gravísimas,https://datosbolivia.org/concept/obscd/delito/lesiones_gravisimas,11,77,Lesiones gravísimas
+DELITO:PARRICIDIO,delito,Parricidio,http://www.wikidata.org/entity/Q2054116,9,63,Parricidio
+DELITO:PORNOGRAFIA,delito,Pornografía,https://datosbolivia.org/concept/obscd/delito/pornografia,11,77,Pornografía
+DELITO:PRIVACION_DE_LIBERTAD,delito,Privación de libertad,https://datosbolivia.org/concept/obscd/delito/privacion_de_libertad,11,77,Privación de libertad | Privación de libertad
+DELITO:PROXENETISMO,delito,Proxenetismo,https://datosbolivia.org/concept/obscd/delito/proxenetismo,11,77,Proxenetismo
+DELITO:RAPTO,delito,Rapto,https://datosbolivia.org/concept/obscd/delito/rapto,11,77,Rapto
+DELITO:ROBO,delito,Robo,http://www.wikidata.org/entity/Q53706,9,63,Robo
+DELITO:ROBO_AGRAVADO,delito,Robo agravado,https://datosbolivia.org/concept/obscd/delito/robo_agravado,9,63,Robo Agravado | Robo agravado
+DELITO:SECUESTRO,delito,Secuestro,http://www.wikidata.org/entity/Q318296,11,77,Secuestro
+DELITO:SUBSTRACCION_DE_UN_MENOR_O_INCAPAZ,delito,Substracción de un menor o incapaz,https://datosbolivia.org/concept/obscd/delito/substraccion_de_un_menor_o_incapaz,11,77,Substracción de un menor o incapaz
+DELITO:TENENCIA_PORTE_O_PORTACION_Y_USO_DE_ARMAS_NO_CONVENCIONALES,delito,"Tenencia, porte o portación y uso de armas no convencionales",https://datosbolivia.org/concept/obscd/delito/armas_no_convencionales,10,70,"Tenencia, Porte o Portación y Uso de Armas no Convencionales | Tenencia, porte o portación y uso de armas no convencionales"
+DELITO:TENENCIA_Y_PORTE_O_PORTACION_ILICITA,delito,Tenencia y porte o portación ilícita,https://datosbolivia.org/concept/obscd/delito/tenencia_porte_ilicito,10,70,Tenencia y Porte o Portación Ilicita | Tenencia y porte o portación ilicita
+DELITO:TRAFICO_DE_PERSONAS,delito,Tráfico de personas,http://www.wikidata.org/entity/Q847950,11,77,Tráfico de personas
+DELITO:TRAFICO_ILICITO_DE_ARMAS,delito,Tráfico ilícito de armas,https://datosbolivia.org/concept/obscd/delito/trafico_ilicito_de_armas,9,63,Tráfico ilícito de armas
+DELITO:TRATA_DE_PERSONAS,delito,Trata de personas,http://www.wikidata.org/entity/Q181784,11,77,Trata de Personas | Trata de personas
+DELITO:VIOLACION,delito,Violación,http://www.wikidata.org/entity/Q47092,11,77,Violación
+DELITO:VIOLACION_DE_INFANTE_NINA_NINO_O_ADOLESCENTE,delito,"Violación de infante, niña, niño o adolescente",https://datosbolivia.org/concept/obscd/delito/violacion_nna,11,77,"Violación de Infante, Niña, Niño o Adolescente"
+DELITO:VIOLENCIA_SEXUAL_COMERCIAL,delito,Violencia sexual comercial,https://datosbolivia.org/concept/obscd/delito/violencia_sexual_comercial,10,70,Violencia Sexual Comercial | Violencia sexual comercial
+GRUPO_DELITO:ABANDONO_DE_NINOS_O_DE_OTRAS_PERSONAS_INCAPACES,grupo_delitos,Abandono de niños o de otras personas incapaces,https://datosbolivia.org/concept/obscd/grupo_delito/abandono_de_ninos_o_de_otras_personas_incapaces,1,7,Abandono de niños o de otras personas incapaces
+GRUPO_DELITO:ABORTO,grupo_delitos,Aborto,https://datosbolivia.org/concept/obscd/grupo_delito/aborto,1,7,Aborto
+GRUPO_DELITO:ACTOS_SEXUALES_ABUSIVOS,grupo_delitos,Actos Sexuales Abusivos,https://datosbolivia.org/concept/obscd/grupo_delito/actos_sexuales_abusivos,1,7,Actos Sexuales Abusivos
+GRUPO_DELITO:APROPIACION_INDEBIDA,grupo_delitos,Apropiación indebida,https://datosbolivia.org/concept/obscd/grupo_delito/apropiacion_indebida,1,7,Apropiación indebida
+GRUPO_DELITO:CHEQUE_SIN_PROVISION_DE_FONDOS,grupo_delitos,Cheque sin provisión de fondos,https://datosbolivia.org/concept/obscd/grupo_delito/cheque_sin_provision_de_fondos,1,7,Cheque sin provisión de fondos
+GRUPO_DELITO:CORRUPCION_ENRIQUECIMIENTO_ILICITO_E_INVESTIGACION_DE_FORTUNAS,grupo_delitos,"Corrupción, enriquecimiento ilícito e investigación de fortunas",https://datosbolivia.org/concept/obscd/grupo_delito/corrupcion_enriquecimiento_ilicito_e_investigacion_de_fortunas,1,7,"Corrupción, enriquecimiento ilícito e investigación de fortunas"
+GRUPO_DELITO:DANOS,grupo_delitos,Daños,https://datosbolivia.org/concept/obscd/grupo_delito/danos,1,7,Daños
+GRUPO_DELITO:DELITOS_COMETIDOS_POR_FUNCIONARIOS_PUBLICOS,grupo_delitos,Delitos cometidos por funcionarios públicos,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_cometidos_por_funcionarios_publicos,1,7,Delitos cometidos por funcionarios públicos
+GRUPO_DELITO:DELITOS_COMETIDOS_POR_PARTICULARES,grupo_delitos,Delitos cometidos por particulares,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_cometidos_por_particulares,1,7,Delitos cometidos por particulares
+GRUPO_DELITO:DELITOS_CONTRA_EL_DERECHO_DE_AUTOR,grupo_delitos,Delitos contra el derecho de autor,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_el_derecho_de_autor,1,7,Delitos contra el derecho de autor
+GRUPO_DELITO:DELITOS_CONTRA_EL_DERECHO_INTERNACIONAL,grupo_delitos,Delitos contra el Derecho Internacional,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_el_derecho_internacional,1,7,Delitos contra el Derecho Internacional
+GRUPO_DELITO:DELITOS_CONTRA_EL_HONOR,grupo_delitos,Delitos contra el honor,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_el_honor,1,7,Delitos contra el honor
+GRUPO_DELITO:DELITOS_CONTRA_EL_MATRIMONIO_Y_EL_ESTADO_CIVIL,grupo_delitos,Delitos contra el matrimonio y el estado civil,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_el_matrimonio_y_el_estado_civil,1,7,Delitos contra el matrimonio y el estado civil
+GRUPO_DELITO:DELITOS_CONTRA_LAS_PERSONAS,grupo_delitos,Delitos contra las personas,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_las_personas,4,28,Delitos contra las personas
+GRUPO_DELITO:DELITOS_CONTRA_LA_ACTIVIDAD_JUDICIAL,grupo_delitos,Delitos contra la actividad judicial,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_actividad_judicial,1,7,Delitos contra la actividad judicial
+GRUPO_DELITO:DELITOS_CONTRA_LA_AUTORIDAD_DE_LAS_DECISIONES_JUDICIALES,grupo_delitos,Delitos contra la autoridad de las decisiones judiciales,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_autoridad_de_las_decisiones_judiciales,1,7,Delitos contra la autoridad de las decisiones judiciales
+GRUPO_DELITO:DELITOS_CONTRA_LA_DIGNIDAD_DEL_SER_HUMANO,grupo_delitos,Delitos contra la dignidad del ser humano,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_dignidad_del_ser_humano,1,7,Delitos contra la dignidad del ser humano
+GRUPO_DELITO:DELITOS_CONTRA_LA_ECONOMIA_NACIONAL,grupo_delitos,Delitos contra la economía nacional,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_economia_nacional,1,7,Delitos contra la economía nacional
+GRUPO_DELITO:DELITOS_CONTRA_LA_ECONOMIA_NACIONAL_LA_INDUSTRIA_Y_EL_COMERCIO,grupo_delitos,"Delitos contra la economía nacional, la industria y el comercio",https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_economia_nacional_la_industria_y_el_comercio,1,7,"Delitos contra la economía nacional, la industria y el comercio"
+GRUPO_DELITO:DELITOS_CONTRA_LA_FAMILIA,grupo_delitos,Delitos contra la familia,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_familia,1,7,Delitos contra la familia
+GRUPO_DELITO:DELITOS_CONTRA_LA_FE_PUBLICA,grupo_delitos,Delitos contra la fe pública,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_fe_publica,1,7,Delitos contra la fe pública
+GRUPO_DELITO:DELITOS_CONTRA_LA_FUNCION_JUDICIAL,grupo_delitos,Delitos contra la función judicial,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_funcion_judicial,1,7,Delitos contra la Función judicial
+GRUPO_DELITO:DELITOS_CONTRA_LA_FUNCION_PUBLICA,grupo_delitos,Delitos contra la función pública,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_funcion_publica,1,7,Delitos contra la Función Pública
+GRUPO_DELITO:DELITOS_CONTRA_LA_INDUSTRIA_Y_EL_COMERCIO,grupo_delitos,Delitos contra la industria y el comercio,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_industria_y_el_comercio,1,7,Delitos contra la industria y el comercio
+GRUPO_DELITO:DELITOS_CONTRA_LA_INTEGRIDAD_CORPORAL_Y_LA_DIGNIDAD_DEL_SER_HUMANO,grupo_delitos,Delitos contra la integridad corporal y la dignidad del ser humano,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_integridad_corporal_y_la_dignidad_del_ser_humano,1,7,Delitos contra la integridad corporal y la dignidad del ser humano
+GRUPO_DELITO:DELITOS_CONTRA_LA_INTEGRIDAD_CORPORAL_Y_LA_SALUD,grupo_delitos,Delitos contra la integridad corporal y la salud,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_integridad_corporal_y_la_salud,1,7,Delitos contra la integridad corporal y la salud
+GRUPO_DELITO:DELITOS_CONTRA_LA_INVIOLABILIDAD_DEL_DOMICILIO,grupo_delitos,Delitos contra la inviolabilidad del domicilio,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_inviolabilidad_del_domicilio,1,7,Delitos contra la inviolabilidad del domicilio
+GRUPO_DELITO:DELITOS_CONTRA_LA_INVIOLABILIDAD_DEL_SECRETO,grupo_delitos,Delitos contra la inviolabilidad del secreto,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_inviolabilidad_del_secreto,1,7,Delitos contra la inviolabilidad del secreto
+GRUPO_DELITO:DELITOS_CONTRA_LA_LIBERTAD,grupo_delitos,Delitos contra la libertad,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_libertad,4,28,Delitos contra la libertad
+GRUPO_DELITO:DELITOS_CONTRA_LA_LIBERTAD_DE_TRABAJO,grupo_delitos,Delitos contra la libertad de trabajo,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_libertad_de_trabajo,1,7,Delitos contra la libertad de trabajo
+GRUPO_DELITO:DELITOS_CONTRA_LA_LIBERTAD_INDIVIDUAL,grupo_delitos,Delitos contra la libertad individual,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_libertad_individual,1,7,Delitos contra la libertad individual
+GRUPO_DELITO:DELITOS_CONTRA_LA_LIBERTAD_SEXUAL,grupo_delitos,Delitos contra la libertad sexual,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_libertad_sexual,4,28,Delitos contra la libertad sexual
+GRUPO_DELITO:DELITOS_CONTRA_LA_PROPIEDAD,grupo_delitos,Delitos contra la propiedad,http://www.wikidata.org/entity/Q1414135,4,28,Delitos contra la propiedad(1)
+GRUPO_DELITO:DELITOS_CONTRA_LA_SALUD_PUBLICA,grupo_delitos,Delitos contra la salud pública,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_salud_publica,1,7,Delitos contra la salud pública
+GRUPO_DELITO:DELITOS_CONTRA_LA_SEGURIDAD_COMUN,grupo_delitos,Delitos contra la seguridad común,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_seguridad_comun,1,7,Delitos contra la seguridad común
+GRUPO_DELITO:DELITOS_CONTRA_LA_SEGURIDAD_DEL_ESTADO,grupo_delitos,Delitos contra la seguridad del Estado,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_seguridad_del_estado,1,7,Delitos contra la Seguridad del Estado
+GRUPO_DELITO:DELITOS_CONTRA_LA_SEGURIDAD_DE_LOS_MEDIOS_DE_TRANSPORTE_Y_COMUNICACION,grupo_delitos,Delitos contra la seguridad de los medios de transporte y comunicación,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_seguridad_de_los_medios_de_transporte_y_comunicacion,1,7,Delitos contra la seguridad de los medios de transporte y comunicación
+GRUPO_DELITO:DELITOS_CONTRA_LA_SEGURIDAD_EXTERIOR_DEL_ESTADO,grupo_delitos,Delitos contra la Seguridad Exterior del Estado,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_seguridad_exterior_del_estado,1,7,Delitos contra la Seguridad Exterior del Estado
+GRUPO_DELITO:DELITOS_CONTRA_LA_SEGURIDAD_INTERIOR_DEL_ESTADO,grupo_delitos,Delitos contra la Seguridad Interior del Estado,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_seguridad_interior_del_estado,1,7,Delitos contra la Seguridad Interior del Estado
+GRUPO_DELITO:DELITOS_CONTRA_LA_TRANQUILIDAD_PUBLICA,grupo_delitos,Delitos contra la Tranquilidad Pública,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_la_tranquilidad_publica,1,7,Delitos contra la Tranquilidad Pública
+GRUPO_DELITO:DELITOS_CONTRA_LA_VIDA,grupo_delitos,Delitos contra la vida,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_contra_la_vida,4,28,Delitos contra la vida
+GRUPO_DELITO:DELITOS_CONTRA_LOS_DEBERES_DE_ASISTENCIA_FAMILIAR,grupo_delitos,Delitos contra los deberes de asistencia familiar,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_contra_los_deberes_de_asistencia_familiar,1,7,Delitos contra los deberes de asistencia familiar
+GRUPO_DELITO:DELITOS_DE_ARMAS_DE_FUEGO,grupo_delitos,Delitos de armas de fuego,https://datosbolivia.org/concept/obscd/grupo_delitos/delitos_de_armas_de_fuego,4,28,Delitos de armas de fuego
+GRUPO_DELITO:DELITOS_ELECTORALES,grupo_delitos,Delitos electorales,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_electorales,1,7,Delitos electorales
+GRUPO_DELITO:DELITOS_FINANCIEROS,grupo_delitos,Delitos financieros,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_financieros,1,7,Delitos financieros
+GRUPO_DELITO:DELITOS_INFORMATICOS,grupo_delitos,Delitos informáticos,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_informaticos,1,7,Delitos informáticos
+GRUPO_DELITO:DELITOS_TRIBUTARIOS,grupo_delitos,Delitos tributarios,https://datosbolivia.org/concept/obscd/grupo_delito/delitos_tributarios,1,7,Delitos tributarios
+GRUPO_DELITO:DELITO_DE_AVASALLAMIENTO,grupo_delitos,Delito de avasallamiento,https://datosbolivia.org/concept/obscd/grupo_delitos/delito_de_avasallamiento,4,28,Delito de avasallamiento
+GRUPO_DELITO:ESTAFA,grupo_delitos,Estafa,https://datosbolivia.org/concept/obscd/grupo_delito/estafa,1,7,Estafa
+GRUPO_DELITO:EXTORSION,grupo_delitos,Extorsión,https://datosbolivia.org/concept/obscd/grupo_delito/extorsion,1,7,Extorsión
+GRUPO_DELITO:FALSIFICACION_DE_DOCUMENTOS_EN_GENERAL,grupo_delitos,Falsificación de documentos en general,https://datosbolivia.org/concept/obscd/grupo_delito/falsificacion_de_documentos_en_general,1,7,Falsificación de documentos en general
+GRUPO_DELITO:FALSIFICACION_DE_MONEDA_BILLETES_DE_BANCO_TITULOS_AL_PORTADOR_Y_DOCUMENTOS_DE_CREDITO,grupo_delitos,"Falsificación de moneda, billetes de banco, títulos al portador y documentos de crédito",https://datosbolivia.org/concept/obscd/grupo_delito/falsificacion_de_moneda_billetes_de_banco_titulos_al_portador_y_documentos_de_credito,1,7,"Falsificación de moneda, billetes de banco, títulos al portador y documentos de crédito"
+GRUPO_DELITO:FALSIFICACION_DE_SELLOS_PAPEL_SELLADO_TIMBRES_MARCAS_Y_CONTRASENAS,grupo_delitos,"Falsificación de sellos, papel sellado, timbres, marcas y contraseñas",https://datosbolivia.org/concept/obscd/grupo_delito/falsificacion_de_sellos_papel_sellado_timbres_marcas_y_contrasenas,1,7,"Falsificación de sellos, papel sellado, timbres, marcas y contraseñas"
+GRUPO_DELITO:HOMICIDIO_NO_INTENCIONAL,grupo_delitos,Homicidio no intencional,https://datosbolivia.org/concept/obscd/grupo_delito/homicidio_no_intencional,1,7,Homicidio no intencional
+GRUPO_DELITO:INCENDIOS_Y_OTROS_ESTRAGOS,grupo_delitos,Incendios y otros estragos,https://datosbolivia.org/concept/obscd/grupo_delito/incendios_y_otros_estragos,1,7,Incendios y otros estragos
+GRUPO_DELITO:INTEGRIDAD_SEXUAL_DE_NINAS_NINOS_Y_ADOLESCENTES_EN_ENTORNOS_DIGITALES,grupo_delitos,"Integridad sexual de niñas, niños y adolescentes en entornos digitales",https://datosbolivia.org/concept/obscd/grupo_delito/integridad_sexual_de_ninas_ninos_y_adolescentes_en_entornos_digitales,1,7,"Integridad sexual de niñas, niños y adolescentes en entornos digitales"
+GRUPO_DELITO:OTRAS_DEFRAUDACIONES,grupo_delitos,Otras defraudaciones,https://datosbolivia.org/concept/obscd/grupo_delito/otras_defraudaciones,1,7,Otras defraudaciones
+GRUPO_DELITO:OTROS_ACTOS_DE_HURTO_Y_ROBO,grupo_delitos,Otros actos de hurto y robo,https://datosbolivia.org/concept/obscd/grupo_delito/otros_actos_de_hurto_y_robo,1,7,Otros actos de hurto y robo
+GRUPO_DELITO:OTROS_DELITOS_CONTRA_LA_LIBERTAD,grupo_delitos,Otros delitos contra la libertad,https://datosbolivia.org/concept/obscd/grupo_delitos/otros_delitos_contra_la_libertad,1,7,Otros Delitos contra la libertad
+GRUPO_DELITO:OTROS_DELITOS_CONTRA_LA_LIBERTAD_SEXUAL,grupo_delitos,Otros delitos contra la libertad sexual,https://datosbolivia.org/concept/obscd/grupo_delito/otros_delitos_contra_la_libertad_sexual,1,7,Otros delitos contra la libertad sexual
+GRUPO_DELITO:OTROS_DELITOS_CONTRA_LA_PROPIEDAD,grupo_delitos,Otros delitos contra la propiedad,https://datosbolivia.org/concept/obscd/grupo_delito/otros_delitos_contra_la_propiedad,1,7,Otros delitos contra la propiedad
+GRUPO_DELITO:OTROS_DELITOS_CONTRA_LA_VIDA,grupo_delitos,Otros delitos contra la vida,https://datosbolivia.org/concept/obscd/grupo_delito/otros_delitos_contra_la_vida,1,7,Otros delitos contra la vida
+GRUPO_DELITO:OTROS_DELITOS_DE_CONTROL_DE_ARMAS_DE_FUEGO_MUNICIONES_EXPLOSIVOS_Y_OTROS_RELACIONADOS,grupo_delitos,"Otros delitos de control de armas de fuego, municiones, explosivos y otros relacionados",https://datosbolivia.org/concept/obscd/grupo_delito/otros_delitos_de_control_de_armas_de_fuego_municiones_explosivos_y_otros_relacionados,1,7,"Otros delitos de control de armas de fuego, municiones, explosivos y otros relacionados"
+GRUPO_DELITO:OTROS_DELITOS_RELACIONADOS,grupo_delitos,Otros delitos relacionados,https://datosbolivia.org/concept/obscd/grupo_delito/otros_delitos_relacionados,1,7,Otros delitos relacionados
+GRUPO_DELITO:REGIMEN_PENAL_Y_ADMINISTRATIVO_DE_LA_LEGITIMACION_DE_GANANCIAS_ILICITAS,grupo_delitos,Régimen penal y administrativo de la legitimacion de ganancias ilícitas,https://datosbolivia.org/concept/obscd/grupo_delito/regimen_penal_y_administrativo_de_la_legitimacion_de_ganancias_ilicitas,1,7,Régimen penal y administrativo de la legitimacion de ganancias ilícitas
+GRUPO_DELITO:TRATA_DE_PERSONAS_DELITOS_CONEXOS_Y_TRAFICO_DE_PERSONAS,grupo_delitos,"Trata de personas, delitos conexos y tráfico de personas",https://datosbolivia.org/concept/obscd/grupo_delitos/trata_y_trafico,4,28,"Trata de personas, delitos conexos y tráfico de personas"
+GRUPO_DELITO:TRATOS_CRUELES_Y_BIOCIDIO,grupo_delitos,Tratos crueles y biocidio,https://datosbolivia.org/concept/obscd/grupo_delito/tratos_crueles_y_biocidio,1,7,Tratos crueles y biocidio
+GRUPO_DELITO:ULTRAJES_AL_PUDOR_PUBLICO,grupo_delitos,Ultrajes al pudor público,https://datosbolivia.org/concept/obscd/grupo_delito/ultrajes_al_pudor_publico,1,7,Ultrajes al pudor público
+GRUPO_DELITO:USURA,grupo_delitos,Usura,https://datosbolivia.org/concept/obscd/grupo_delito/usura,1,7,Usura
+GRUPO_DELITO:USURPACION,grupo_delitos,Usurpación,https://datosbolivia.org/concept/obscd/grupo_delito/usurpacion,1,7,Usurpación
+GRUPO_DELITO:VIOLENCIA_FAMILIAR,grupo_delitos,Violencia familiar,http://www.wikidata.org/entity/Q156537,4,28,Violencia Familiar | Violencia familiar
+VIOL:FISICA,tipo_violencia,Violencia Física,https://datosbolivia.org/concept/obscd/tipo_violencia/fisica,10,70,Violencia Física(2)
+VIOL:OTROS,tipo_violencia,Otros,https://datosbolivia.org/concept/obscd/tipo_violencia/otros,10,70,Otros(3)
+VIOL:PSICOLOGICA,tipo_violencia,Violencia Psicológica,https://datosbolivia.org/concept/obscd/tipo_violencia/psicologica,10,70,Violencia Psicológica

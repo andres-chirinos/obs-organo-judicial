@@ -1,0 +1,51 @@
+demografia_concepto_id,dimension_id,nombre_canonico,categoria_hoja,codigo_estandar,concepto_uri,observaciones
+EDAD:00_17,sexo_y_grupo_edad,0 - 17,0 - 17,,https://datosbolivia.org/concept/obscd/edad/00_17,7
+EDAD:18_29,sexo_y_grupo_edad,18 - 29,18 - 29,,https://datosbolivia.org/concept/obscd/edad/18_29,7
+EDAD:30_39,sexo_y_grupo_edad,30 - 39,30 - 39,,https://datosbolivia.org/concept/obscd/edad/30_39,7
+EDAD:40_49,sexo_y_grupo_edad,40 - 49,40 - 49,,https://datosbolivia.org/concept/obscd/edad/40_49,7
+EDAD:50_59,sexo_y_grupo_edad,50 - 59,50 - 59,,https://datosbolivia.org/concept/obscd/edad/50_59,7
+EDAD:60_69,sexo_y_grupo_edad,60 - 69,60 - 69,,https://datosbolivia.org/concept/obscd/edad/60_69,7
+EDAD:70_MAS,sexo_y_grupo_edad,70 o más,70 o más,,https://datosbolivia.org/concept/obscd/edad/70_mas,7
+REL:CONCUBINAO,relacion_agresor,Concubina(o),Concubina(o),,https://datosbolivia.org/concept/obscd/relacion_agresor/concubinao,70
+REL:CONYUGE,relacion_agresor,Cónyuge,Cónyuge,,https://datosbolivia.org/concept/obscd/relacion_agresor/conyuge,70
+REL:EX_CONYUGE,relacion_agresor,Ex cónyuge,Ex cónyuge,,https://datosbolivia.org/concept/obscd/relacion_agresor/ex_conyuge,70
+REL:EX_PAREJA,relacion_agresor,Ex pareja,Ex pareja,,https://datosbolivia.org/concept/obscd/relacion_agresor/ex_pareja,70
+REL:INDETERMINADO,relacion_agresor,Indeterminado,Indeterminado,,https://datosbolivia.org/concept/obscd/relacion_agresor/indeterminado,70
+REL:NINGUNA,relacion_agresor,Ninguna,Ninguna,,https://datosbolivia.org/concept/obscd/relacion_agresor/ninguna,70
+REL:OTROS,relacion_agresor,Otros,Otros,,https://datosbolivia.org/concept/obscd/relacion_agresor/otros,70
+REL:OTROS_FAMILIARES,relacion_agresor,Otros familiares,Otros familiares,,https://datosbolivia.org/concept/obscd/relacion_agresor/otros_familiares,70
+REL:PAREJA,relacion_agresor,Pareja,Pareja,,https://datosbolivia.org/concept/obscd/relacion_agresor/pareja,70
+REL:PARENTESCO_POR_AFINIDAD,relacion_agresor,Parentesco por afinidad,Parentesco por afinidad,,https://datosbolivia.org/concept/obscd/relacion_agresor/parentesco_por_afinidad,70
+SEXO:F,sexo,Mujeres,Mujeres,F,http://www.wikidata.org/entity/Q6581072,770
+SEXO:F|EDAD:00_17,sexo_y_grupo_edad,Mujeres > 0 - 17,0 - 17,F,https://datosbolivia.org/concept/obscd/demografia/f/00_17,665
+SEXO:F|EDAD:18_29,sexo_y_grupo_edad,Mujeres > 18 - 29,18 - 29,F,https://datosbolivia.org/concept/obscd/demografia/f/18_29,707
+SEXO:F|EDAD:30_39,sexo_y_grupo_edad,Mujeres > 30 - 39,30 - 39,F,https://datosbolivia.org/concept/obscd/demografia/f/30_39,707
+SEXO:F|EDAD:40_49,sexo_y_grupo_edad,Mujeres > 40 - 49,40 - 49,F,https://datosbolivia.org/concept/obscd/demografia/f/40_49,707
+SEXO:F|EDAD:50_59,sexo_y_grupo_edad,Mujeres > 50 - 59,50 - 59,F,https://datosbolivia.org/concept/obscd/demografia/f/50_59,672
+SEXO:F|EDAD:60_69,sexo_y_grupo_edad,Mujeres > 60 - 69,60 - 69,F,https://datosbolivia.org/concept/obscd/demografia/f/60_69,630
+SEXO:F|EDAD:70_MAS,sexo_y_grupo_edad,Mujeres > 70 o más,70 o más,F,https://datosbolivia.org/concept/obscd/demografia/f/70_mas,553
+SEXO:F|EDAD:INDETERMINADO,sexo_y_grupo_edad,Mujeres > Indeterminado,Indeterminado,F,https://datosbolivia.org/concept/obscd/demografia/f/indeterminado,700
+SEXO:M,sexo,Hombres,Hombres,M,http://www.wikidata.org/entity/Q6581097,763
+SEXO:M|EDAD:00_17,sexo_y_grupo_edad,Hombres > 0 - 17,0 - 17,M,https://datosbolivia.org/concept/obscd/demografia/m/00_17,686
+SEXO:M|EDAD:18_29,sexo_y_grupo_edad,Hombres > 18 - 29,18 - 29,M,https://datosbolivia.org/concept/obscd/demografia/m/18_29,679
+SEXO:M|EDAD:30_39,sexo_y_grupo_edad,Hombres > 30 - 39,30 - 39,M,https://datosbolivia.org/concept/obscd/demografia/m/30_39,693
+SEXO:M|EDAD:40_49,sexo_y_grupo_edad,Hombres > 40 - 49,40 - 49,M,https://datosbolivia.org/concept/obscd/demografia/m/40_49,672
+SEXO:M|EDAD:50_59,sexo_y_grupo_edad,Hombres > 50 - 59,50 - 59,M,https://datosbolivia.org/concept/obscd/demografia/m/50_59,693
+SEXO:M|EDAD:60_69,sexo_y_grupo_edad,Hombres > 60 - 69,60 - 69,M,https://datosbolivia.org/concept/obscd/demografia/m/60_69,602
+SEXO:M|EDAD:70_MAS,sexo_y_grupo_edad,Hombres > 70 o más,70 o más,M,https://datosbolivia.org/concept/obscd/demografia/m/70_mas,567
+SEXO:M|EDAD:INDETERMINADO,sexo_y_grupo_edad,Hombres > Indeterminado,Indeterminado,M,https://datosbolivia.org/concept/obscd/demografia/m/indeterminado,672
+SEXO:U,sexo,Indeterminado,Indeterminado,U,https://datosbolivia.org/concept/obscd/sexo/indeterminado,770
+SEXO:U|EDAD:00_17,sexo_y_grupo_edad,Indeterminado > 0 - 17,0 - 17,U,https://datosbolivia.org/concept/obscd/demografia/u/00_17,217
+SEXO:U|EDAD:18_29,sexo_y_grupo_edad,Indeterminado > 18 - 29,18 - 29,U,https://datosbolivia.org/concept/obscd/demografia/u/18_29,196
+SEXO:U|EDAD:30_39,sexo_y_grupo_edad,Indeterminado > 30 - 39,30 - 39,U,https://datosbolivia.org/concept/obscd/demografia/u/30_39,210
+SEXO:U|EDAD:40_49,sexo_y_grupo_edad,Indeterminado > 40 - 49,40 - 49,U,https://datosbolivia.org/concept/obscd/demografia/u/40_49,154
+SEXO:U|EDAD:50_59,sexo_y_grupo_edad,Indeterminado > 50 - 59,50 - 59,U,https://datosbolivia.org/concept/obscd/demografia/u/50_59,77
+SEXO:U|EDAD:60_69,sexo_y_grupo_edad,Indeterminado > 60 - 69,60 - 69,U,https://datosbolivia.org/concept/obscd/demografia/u/60_69,56
+SEXO:U|EDAD:70_MAS,sexo_y_grupo_edad,Indeterminado > 70 o más,70 o más,U,https://datosbolivia.org/concept/obscd/demografia/u/70_mas,14
+SEXO:U|EDAD:INDETERMINADO,sexo_y_grupo_edad,Indeterminado > Indeterminado,Indeterminado,U,https://datosbolivia.org/concept/obscd/demografia/u/indeterminado,427
+TEMP:BAJO_EFECTO_DROGAS,temperancia,Bajo efecto de drogas,Bajo efecto de drogas,,https://datosbolivia.org/concept/obscd/temperancia/bajo_efecto_drogas,84
+TEMP:ESTADO_EBRIEDAD,temperancia,Estado de ebriedad,Estado de ebriedad,,https://datosbolivia.org/concept/obscd/temperancia/estado_ebriedad,294
+TEMP:HALITO_ALCOHOLICO,temperancia,Hálito alcohólico,Hálito alcohólico,,https://datosbolivia.org/concept/obscd/temperancia/halito_alcoholico,266
+TEMP:INDETERMINADO,temperancia,Indeterminado,Indeterminado,,https://datosbolivia.org/concept/obscd/temperancia/indeterminado,294
+TEMP:SOBRIO,temperancia,Sobrio,Sobrio,,https://datosbolivia.org/concept/obscd/temperancia/sobrio,294
+TEMP:SUSTANCIAS_QUIMICAS_DESCONOCIDAS,temperancia,Sustancias químicas desconocidas,Sustancias químicas desconocidas,,https://datosbolivia.org/concept/obscd/temperancia/sustancias_quimicas_desconocidas,56

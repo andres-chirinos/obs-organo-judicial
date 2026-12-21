@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "extracted_at": "2026-12-21T02:52:43Z",
+  "pinned_repositories": {
+    "andres-chirinos/datos-bo": {
+      "branch": "main",
+      "commit_sha": "afb4147ca613e994cbfe7dad11c94448b84b2d2e",
+      "bundle_base_uri": "https://datos.bo/bundles/ine-dpa"
+    },
+    "andres-chirinos/obscd": {
+      "branch": "main",
+      "commit_sha": "b6bc8af6b2f0a905c1377a96f64898d135b2d12c",
+      "bundle_base_uri": "https://andres-chirinos.github.io/obscd/odkn/"
+    }
+  },
+  "artifacts": [
+    {
+      "id": "ine_dpa_departamentos",
+      "repo": "andres-chirinos/datos-bo",
+      "commit_sha": "afb4147ca613e994cbfe7dad11c94448b84b2d2e",
+      "upstream_path": "knowledge/bundles/ine-dpa/departamentos.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/datos-bo/afb4147ca613e994cbfe7dad11c94448b84b2d2e/knowledge/bundles/ine-dpa/departamentos.csv",
+      "path": "ine_dpa/departamentos.csv",
+      "sha256": "8016640f22b7396859141910e6c6bf628e71185b6300d22644b6c6445d4f7eb6",
+      "expected_sha256": "8016640f22b7396859141910e6c6bf628e71185b6300d22644b6c6445d4f7eb6",
+      "sha256_verified": true,
+      "byte_size": 582,
+      "row_count": 9,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "ine_dpa_provincias",
+      "repo": "andres-chirinos/datos-bo",
+      "commit_sha": "afb4147ca613e994cbfe7dad11c94448b84b2d2e",
+      "upstream_path": "knowledge/bundles/ine-dpa/provincias.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/datos-bo/afb4147ca613e994cbfe7dad11c94448b84b2d2e/knowledge/bundles/ine-dpa/provincias.csv",
+      "path": "ine_dpa/provincias.csv",
+      "sha256": "94b8719223520afb1b4317831f996056137d8887bf51fad89a728d7106d2d7c5",
+      "expected_sha256": "94b8719223520afb1b4317831f996056137d8887bf51fad89a728d7106d2d7c5",
+      "sha256_verified": true,
+      "byte_size": 3324,
+      "row_count": 113,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "ine_dpa_municipios",
+      "repo": "andres-chirinos/datos-bo",
+      "commit_sha": "afb4147ca613e994cbfe7dad11c94448b84b2d2e",
+      "upstream_path": "knowledge/bundles/ine-dpa/municipios.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/datos-bo/afb4147ca613e994cbfe7dad11c94448b84b2d2e/knowledge/bundles/ine-dpa/municipios.csv",
+      "path": "ine_dpa/municipios.csv",
+      "sha256": "5b6af053204393225c5d630ab4c8bdd0b0005dcbda06616b4c826d3549a506e6",
+      "expected_sha256": "5b6af053204393225c5d630ab4c8bdd0b0005dcbda06616b4c826d3549a506e6",
+      "sha256_verified": true,
+      "byte_size": 16866,
+      "row_count": 343,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "ine_dpa_nombres_a_ine",
+      "repo": "andres-chirinos/datos-bo",
+      "commit_sha": "afb4147ca613e994cbfe7dad11c94448b84b2d2e",
+      "upstream_path": "knowledge/bundles/ine-dpa/crosswalks/nombres_a_ine.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/datos-bo/afb4147ca613e994cbfe7dad11c94448b84b2d2e/knowledge/bundles/ine-dpa/crosswalks/nombres_a_ine.csv",
+      "path": "ine_dpa/nombres_a_ine.csv",
+      "sha256": "e1d9b599d7576c68b2b68c3736060417dd21fc596c3f602028d69ef71a806d1d",
+      "expected_sha256": "e1d9b599d7576c68b2b68c3736060417dd21fc596c3f602028d69ef71a806d1d",
+      "sha256_verified": true,
+      "byte_size": 666,
+      "row_count": 22,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "ine_dpa_municipios_a_ine",
+      "repo": "andres-chirinos/datos-bo",
+      "commit_sha": "afb4147ca613e994cbfe7dad11c94448b84b2d2e",
+      "upstream_path": "knowledge/bundles/ine-dpa/crosswalks/municipios_a_ine.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/datos-bo/afb4147ca613e994cbfe7dad11c94448b84b2d2e/knowledge/bundles/ine-dpa/crosswalks/municipios_a_ine.csv",
+      "path": "ine_dpa/municipios_a_ine.csv",
+      "sha256": "ce47107c735152a4108813222814a4ec93faa9a6ba24e933eb6b0fb47c616027",
+      "expected_sha256": "ce47107c735152a4108813222814a4ec93faa9a6ba24e933eb6b0fb47c616027",
+      "sha256_verified": true,
+      "byte_size": 18349,
+      "row_count": 475,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "obscd_dim_territorios",
+      "repo": "andres-chirinos/obscd",
+      "commit_sha": "b6bc8af6b2f0a905c1377a96f64898d135b2d12c",
+      "upstream_path": "odkn/classifications/dim_territorios.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/obscd/b6bc8af6b2f0a905c1377a96f64898d135b2d12c/odkn/classifications/dim_territorios.csv",
+      "path": "obscd/dim_territorios.csv",
+      "sha256": "d4a401eb217689e1505e19da0725d80021c98947f6bb9d2a6f71e1bdee7d0651",
+      "expected_sha256": "d4a401eb217689e1505e19da0725d80021c98947f6bb9d2a6f71e1bdee7d0651",
+      "sha256_verified": true,
+      "byte_size": 15434,
+      "row_count": 155,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "obscd_dim_delitos",
+      "repo": "andres-chirinos/obscd",
+      "commit_sha": "b6bc8af6b2f0a905c1377a96f64898d135b2d12c",
+      "upstream_path": "odkn/classifications/dim_delitos.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/obscd/b6bc8af6b2f0a905c1377a96f64898d135b2d12c/odkn/classifications/dim_delitos.csv",
+      "path": "obscd/dim_delitos.csv",
+      "sha256": "e1e15a84b7bea2b1f87ef02f4686173d552cc410f556c9038c6cde10cee2ddc2",
+      "expected_sha256": "e1e15a84b7bea2b1f87ef02f4686173d552cc410f556c9038c6cde10cee2ddc2",
+      "sha256_verified": true,
+      "byte_size": 20864,
+      "row_count": 103,
+      "http_status": 200,
+      "cached": true
+    },
+    {
+      "id": "obscd_dim_demografia",
+      "repo": "andres-chirinos/obscd",
+      "commit_sha": "b6bc8af6b2f0a905c1377a96f64898d135b2d12c",
+      "upstream_path": "odkn/classifications/dim_demografia.csv",
+      "url": "https://raw.githubusercontent.com/andres-chirinos/obscd/b6bc8af6b2f0a905c1377a96f64898d135b2d12c/odkn/classifications/dim_demografia.csv",
+      "path": "obscd/dim_demografia.csv",
+      "sha256": "09cfbadb12025dfae1b0c3c4026ab2585860c5358acc38e8147f032b588fa97f",
+      "expected_sha256": "09cfbadb12025dfae1b0c3c4026ab2585860c5358acc38e8147f032b588fa97f",
+      "sha256_verified": true,
+      "byte_size": 6381,
+      "row_count": 50,
+      "http_status": 200,
+      "cached": true
+    }
+  ]
+}

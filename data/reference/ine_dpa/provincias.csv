@@ -1,0 +1,114 @@
+codigo_ine,provincia,codigo_departamento,departamento
+0101,Oropeza,01,Chuquisaca
+0102,Azurduy,01,Chuquisaca
+0103,Zudáñez,01,Chuquisaca
+0104,Tomina,01,Chuquisaca
+0105,Hernando Siles,01,Chuquisaca
+0106,Yamparáez,01,Chuquisaca
+0107,Nor Cinti,01,Chuquisaca
+0108,Belisario Boeto,01,Chuquisaca
+0109,Sud Cinti,01,Chuquisaca
+0110,Luis Calvo,01,Chuquisaca
+0201,Murillo,02,La Paz
+0202,Omasuyos,02,La Paz
+0203,Pacajes,02,La Paz
+0204,Camacho,02,La Paz
+0205,Muñecas,02,La Paz
+0206,Larecaja,02,La Paz
+0207,Franz Tamayo,02,La Paz
+0208,Ingavi,02,La Paz
+0209,Loayza,02,La Paz
+0210,Inquisivi,02,La Paz
+0211,Sur Yungas,02,La Paz
+0212,Los Andes,02,La Paz
+0213,Aroma,02,La Paz
+0214,Nor Yungas,02,La Paz
+0215,Abel Iturralde,02,La Paz
+0216,Bautista Saavedra,02,La Paz
+0217,Manco Kapac,02,La Paz
+0218,Gualberto Villarroel,02,La Paz
+0219,General José Manuel Pando,02,La Paz
+0220,Caranavi,02,La Paz
+0301,Cercado,03,Cochabamba
+0302,Campero,03,Cochabamba
+0303,Ayopaya,03,Cochabamba
+0304,Esteban Arze,03,Cochabamba
+0305,Arani,03,Cochabamba
+0306,Arque,03,Cochabamba
+0307,Capinota,03,Cochabamba
+0308,Germán Jordán,03,Cochabamba
+0309,Quillacollo,03,Cochabamba
+0310,Chapare,03,Cochabamba
+0311,Tapacarí,03,Cochabamba
+0312,Carrasco,03,Cochabamba
+0313,Mizque,03,Cochabamba
+0314,Punata,03,Cochabamba
+0315,Bolívar,03,Cochabamba
+0316,Tiraque,03,Cochabamba
+0401,Cercado,04,Oruro
+0402,Abaroa,04,Oruro
+0403,Carangas,04,Oruro
+0404,Sajama,04,Oruro
+0405,Litoral,04,Oruro
+0406,Poopó,04,Oruro
+0407,Pantaleón Dalence,04,Oruro
+0408,Ladislao Cabrera,04,Oruro
+0409,Sabaya,04,Oruro
+0410,Saucarí,04,Oruro
+0411,Tomás Barrón,04,Oruro
+0412,Sur Carangas,04,Oruro
+0413,San Pedro de Totora,04,Oruro
+0414,Sebastián Pagador,04,Oruro
+0415,Mejillones,04,Oruro
+0416,Nor Carangas,04,Oruro
+0501,Tomás Frías,05,Potosí
+0502,Rafael Bustillo,05,Potosí
+0503,Cornelio Saavedra,05,Potosí
+0504,Chayanta,05,Potosí
+0505,Charcas,05,Potosí
+0506,Nor Chichas,05,Potosí
+0507,Alonso de Ibáñez,05,Potosí
+0508,Sur Chichas,05,Potosí
+0509,Nor Lípez,05,Potosí
+0510,Sur Lípez,05,Potosí
+0511,José María Linares,05,Potosí
+0512,Antonio Quijarro,05,Potosí
+0513,General Bernardino Bilbao,05,Potosí
+0514,Daniel Campos,05,Potosí
+0515,Modesto Omiste,05,Potosí
+0516,Enrique Baldivieso,05,Potosí
+0601,Cercado,06,Tarija
+0602,Arce,06,Tarija
+0603,Gran Chaco,06,Tarija
+0604,Avilez,06,Tarija
+0605,Méndez,06,Tarija
+0606,O'Connor,06,Tarija
+0701,Andrés Ibáñez,07,Santa Cruz
+0702,Warnes,07,Santa Cruz
+0703,Velasco,07,Santa Cruz
+0704,Ichilo,07,Santa Cruz
+0705,Chiquitos,07,Santa Cruz
+0706,Sara,07,Santa Cruz
+0707,Cordillera,07,Santa Cruz
+0708,Valle Grande,07,Santa Cruz
+0709,Florida,07,Santa Cruz
+0710,Obispo Santisteban,07,Santa Cruz
+0711,Ñuflo de Chávez,07,Santa Cruz
+0712,Ángel Sandoval,07,Santa Cruz
+0713,Manuel María Caballero,07,Santa Cruz
+0714,Germán Busch,07,Santa Cruz
+0715,Guarayos,07,Santa Cruz
+0801,Cercado,08,Beni
+0802,Vaca Diez,08,Beni
+0803,General José Ballivián,08,Beni
+0804,Yacuma,08,Beni
+0805,Moxos,08,Beni
+0806,Marbán,08,Beni
+0807,Mamoré,08,Beni
+0808,Iténez,08,Beni
+0809,Territorio Indígena Multiétnico,08,Beni
+0901,Nicolás Suárez,09,Pando
+0902,Manuripi,09,Pando
+0903,Madre de Dios,09,Pando
+0904,Abuná,09,Pando
+0905,Federico Román,09,Pando

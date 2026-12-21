@@ -1,0 +1,156 @@
+territorio_id,nivel_territorial,nombre_canonico,codigo_estandar,departamento_iso,concepto_uri
+BO-B,departamento,Beni,BO-B,BO-B,http://www.wikidata.org/entity/Q233169
+BO-C,departamento,Cochabamba,BO-C,BO-C,http://www.wikidata.org/entity/Q233917
+BO-H,departamento,Chuquisaca,BO-H,BO-H,http://www.wikidata.org/entity/Q235110
+BO-L,departamento,La Paz,BO-L,BO-L,http://www.wikidata.org/entity/Q272784
+BO-N,departamento,Pando,BO-N,BO-N,http://www.wikidata.org/entity/Q235362
+BO-O,departamento,Oruro,BO-O,BO-O,http://www.wikidata.org/entity/Q1061368
+BO-P,departamento,Potosí,BO-P,BO-P,http://www.wikidata.org/entity/Q238079
+BO-S,departamento,Santa Cruz,BO-S,BO-S,http://www.wikidata.org/entity/Q235106
+BO-T,departamento,Tarija,BO-T,BO-T,http://www.wikidata.org/entity/Q233933
+BO-B:GUAYARAMERIN,municipio,Guayaramerín,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/guayaramerin
+BO-B:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/resto_de_municipios
+BO-B:RIBERALTA,municipio,Riberalta,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/riberalta
+BO-B:RURRENABAQUE,municipio,Rurrenabaque,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/rurrenabaque
+BO-B:SAN_BORJA,municipio,San Borja,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/san_borja
+BO-B:SAN_JAVIER,municipio,San Javier,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/san_javier
+BO-B:SAN_RAMON,municipio,San Ramón,BO-B,BO-B,https://datosbolivia.org/concept/obscd/municipio/bo-b/san_ramon
+BO-B:TRINIDAD,municipio,Trinidad,BO-B,BO-B,http://www.wikidata.org/entity/Q33524
+BO-C:ARBIETO,municipio,Arbieto,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/arbieto
+BO-C:CHIMORE,municipio,Chimoré,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/chimore
+BO-C:CLIZA,municipio,Cliza,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/cliza
+BO-C:COCHABAMBA,municipio,Cochabamba,BO-C,BO-C,http://www.wikidata.org/entity/Q183124
+BO-C:COLCAPIRHUA,municipio,Colcapirhua,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/colcapirhua
+BO-C:ENTRE_RIOS,municipio,Entre Ríos,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/entre_rios
+BO-C:PUERTO_VILLARROEL,municipio,Puerto Villarroel,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/puerto_villarroel
+BO-C:PUNATA,municipio,Punata,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/punata
+BO-C:QUILLACOLLO,municipio,Quillacollo,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/quillacollo
+BO-C:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/resto_de_municipios
+BO-C:SACABA,municipio,Sacaba,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/sacaba
+BO-C:SIPE_SIPE,municipio,Sipe Sipe,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/sipe_sipe
+BO-C:TARATA,municipio,Tarata,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/tarata
+BO-C:TIQUIPAYA,municipio,Tiquipaya,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/tiquipaya
+BO-C:VILLA_TUNARI,municipio,Villa Tunari,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/villa_tunari
+BO-C:VINTO,municipio,Vinto,BO-C,BO-C,https://datosbolivia.org/concept/obscd/municipio/bo-c/vinto
+BO-H:CAMARGO,municipio,Camargo,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/camargo
+BO-H:CULPINA,municipio,Culpina,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/culpina
+BO-H:INCAHUASI,municipio,Incahuasi,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/incahuasi
+BO-H:MACHARETI,municipio,Macharetí,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/machareti
+BO-H:MONTEAGUDO,municipio,Monteagudo,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/monteagudo
+BO-H:PADILLA,municipio,Padilla,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/padilla
+BO-H:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/resto_de_municipios
+BO-H:SAN_LUCAS,municipio,San Lucas,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/san_lucas
+BO-H:SUCRE,municipio,Sucre,BO-H,BO-H,http://www.wikidata.org/entity/Q2907
+BO-H:TARVITA,municipio,Tarvita,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/tarvita
+BO-H:VILLA_CHARCAS,municipio,Villa Charcas,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/villa_charcas
+BO-H:VILLA_SERRANO,municipio,Villa Serrano,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/villa_serrano
+BO-H:YAMPARAEZ,municipio,Yamparáez,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/yamparaez
+BO-H:YOTALA,municipio,Yotala,BO-H,BO-H,https://datosbolivia.org/concept/obscd/municipio/bo-h/yotala
+BO-L:ACHACACHI,municipio,Achacachi,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/achacachi
+BO-L:CALAMARCA,municipio,Calamarca,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/calamarca
+BO-L:CARANAVI,municipio,Caranavi,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/caranavi
+BO-L:CHULUMANI,municipio,Chulumani,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/chulumani
+BO-L:COPACABANA,municipio,Copacabana,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/copacabana
+BO-L:CORIPATA,municipio,Coripata,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/coripata
+BO-L:COROICO,municipio,Coroico,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/coroico
+BO-L:EL_ALTO,municipio,El Alto,BO-L,BO-L,http://www.wikidata.org/entity/Q182491
+BO-L:LAJA,municipio,Laja,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/laja
+BO-L:LA_ASUNTA,municipio,La Asunta,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/la_asunta
+BO-L:LA_PAZ,municipio,La Paz,BO-L,BO-L,http://www.wikidata.org/entity/Q1491
+BO-L:PALOS_BLANCOS,municipio,Palos Blancos,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/palos_blancos
+BO-L:PATACAMAYA,municipio,Patacamaya,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/patacamaya
+BO-L:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/resto_de_municipios
+BO-L:SICA_SICA,municipio,Sica Sica,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/sica_sica
+BO-L:SORATA,municipio,Sorata,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/sorata
+BO-L:VIACHA,municipio,Viacha,BO-L,BO-L,https://datosbolivia.org/concept/obscd/municipio/bo-l/viacha
+BO-N:BOLPEBRA,municipio,Bolpebra,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/bolpebra
+BO-N:COBIJA,municipio,Cobija,BO-N,BO-N,http://www.wikidata.org/entity/Q271190
+BO-N:FILADELFIA,municipio,Filadelfia,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/filadelfia
+BO-N:NUEVA_ESPERANZA,municipio,Nueva Esperanza,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/nueva_esperanza
+BO-N:PORVENIR,municipio,Porvenir,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/porvenir
+BO-N:PUERTO_GONZALES_MORENO,municipio,Puerto Gonzalo Moreno,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/puerto_gonzales_moreno
+BO-N:PUERTO_RICO,municipio,Puerto Rico,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/puerto_rico
+BO-N:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-N,BO-N,https://datosbolivia.org/concept/obscd/municipio/bo-n/resto_de_municipios
+BO-O:CARACOLLO,municipio,Caracollo,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/caracollo
+BO-O:CHALLAPATA,municipio,Challapata,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/challapata
+BO-O:COIPASA,municipio,Coipasa,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/coipasa
+BO-O:CORQUE,municipio,Corque,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/corque
+BO-O:HUANUNI,municipio,Huanuni,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/huanuni
+BO-O:HUAYLLAMARCA,municipio,Huayllamarca,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/huayllamarca
+BO-O:ORURO,municipio,Oruro,BO-O,BO-O,http://www.wikidata.org/entity/Q214552
+BO-O:POOPO,municipio,Poopó,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/poopo
+BO-O:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/resto_de_municipios
+BO-O:SABAYA,municipio,Sabaya,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/sabaya
+BO-O:SALINAS_DE_GARCIA_MENDOZA,municipio,Salinas de García Mendoza,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/salinas_de_garcia_mendoza
+BO-O:TOLEDO,municipio,Toledo,BO-O,BO-O,https://datosbolivia.org/concept/obscd/municipio/bo-o/toledo
+BO-P:BETANZOS,municipio,Betanzos,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/betanzos
+BO-P:CHAYANTA,municipio,Chayanta,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/chayanta
+BO-P:LLALLAGUA,municipio,Llallagua,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/llallagua
+BO-P:POTOSI,municipio,Potosí,BO-P,BO-P,http://www.wikidata.org/entity/Q35045
+BO-P:PUNA,municipio,Puna,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/puna
+BO-P:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/resto_de_municipios
+BO-P:TUPIZA,municipio,Tupiza,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/tupiza
+BO-P:UNCIA,municipio,Uncía,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/uncia
+BO-P:UYUNI,municipio,Uyuni,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/uyuni
+BO-P:VILLAZON,municipio,Villazón,BO-P,BO-P,https://datosbolivia.org/concept/obscd/municipio/bo-p/villazon
+BO-S:ASCENSION_DE_GUARAYOS,municipio,Ascensión de Guarayos,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/ascension_de_guarayos
+BO-S:CAMIRI,municipio,Camiri,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/camiri
+BO-S:COTOCA,municipio,Cotoca,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/cotoca
+BO-S:EL_TORNO,municipio,El Torno,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/el_torno
+BO-S:LA_GUARDIA,municipio,La Guardia,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/la_guardia
+BO-S:MINEROS,municipio,Mineros,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/mineros
+BO-S:MONTERO,municipio,Montero,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/montero
+BO-S:PAILON,municipio,Pailón,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/pailon
+BO-S:PORONGO,municipio,Porongo,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/porongo
+BO-S:PORTACHUELO,municipio,Portachuelo,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/portachuelo
+BO-S:PUERTO_QUIJARRO,municipio,Puerto Quijarro,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/puerto_quijarro
+BO-S:PUERTO_SUAREZ,municipio,Puerto Suárez,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/puerto_suarez
+BO-S:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/resto_de_municipios
+BO-S:SANTA_CRUZ_DE_LA_SIERRA,municipio,Santa Cruz de la Sierra,BO-S,BO-S,http://www.wikidata.org/entity/Q170688
+BO-S:SAN_IGNACIO_DE_VELASCO,municipio,San Ignacio de Velasco,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/san_ignacio_de_velasco
+BO-S:SAN_JOSE_DE_CHIQUITOS,municipio,San José de Chiquitos,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/san_jose_de_chiquitos
+BO-S:SAN_JULIAN,municipio,San Julián,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/san_julian
+BO-S:WARNES,municipio,Warnes,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/warnes
+BO-S:YAPACANI,municipio,Yapacaní,BO-S,BO-S,https://datosbolivia.org/concept/obscd/municipio/bo-s/yapacani
+BO-T:BERMEJO,municipio,Bermejo,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/bermejo
+BO-T:CARAPARI,municipio,Caraparí,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/carapari
+BO-T:ENTRE_RIOS,municipio,Entre Ríos,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/entre_rios
+BO-T:PADCAYA,municipio,Padcaya,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/padcaya
+BO-T:RESTO_DE_MUNICIPIOS,municipio,Resto de municipios,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/resto_de_municipios
+BO-T:TARIJA,municipio,Tarija,BO-T,BO-T,http://www.wikidata.org/entity/Q38511
+BO-T:URIONDO,municipio,Uriondo,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/uriondo
+BO-T:VILLAMONTES,municipio,Villamontes,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/villamontes
+BO-T:VILLA_SAN_LORENZO,municipio,Villa San Lorenzo,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/villa_san_lorenzo
+BO-T:YACUIBA,municipio,Yacuiba,BO-T,BO-T,https://datosbolivia.org/concept/obscd/municipio/bo-t/yacuiba
+BO,pais,Bolivia,BO,,http://www.wikidata.org/entity/Q750
+PAIS:ARG,pais,Argentina,ARG,,http://www.wikidata.org/entity/Q414
+PAIS:ATG,pais,Antigua y Barbuda,ATG,,http://www.wikidata.org/entity/Q781
+PAIS:BHS,pais,Bahamas,BHS,,http://www.wikidata.org/entity/Q778
+PAIS:BOL,pais,Bolivia,BOL,,http://www.wikidata.org/entity/Q750
+PAIS:BRA,pais,Brasil,BRA,,http://www.wikidata.org/entity/Q155
+PAIS:BRB,pais,Barbados,BRB,,http://www.wikidata.org/entity/Q244
+PAIS:CHL,pais,Chile,CHL,,http://www.wikidata.org/entity/Q298
+PAIS:COL,pais,Colombia,COL,,http://www.wikidata.org/entity/Q739
+PAIS:CRI,pais,Costa Rica,CRI,,http://www.wikidata.org/entity/Q800
+PAIS:DMA,pais,Dominica,DMA,,http://www.wikidata.org/entity/Q784
+PAIS:DOM,pais,República Dominicana,DOM,,http://www.wikidata.org/entity/Q786
+PAIS:ECU,pais,Ecuador,ECU,,http://www.wikidata.org/entity/Q736
+PAIS:GTM,pais,Guatemala,GTM,,http://www.wikidata.org/entity/Q774
+PAIS:GUY,pais,Guyana,GUY,,http://www.wikidata.org/entity/Q734
+PAIS:HND,pais,Honduras,HND,,http://www.wikidata.org/entity/Q783
+PAIS:HTI,pais,Haití,HTI,,http://www.wikidata.org/entity/Q790
+PAIS:JAM,pais,Jamaica,JAM,,http://www.wikidata.org/entity/Q766
+PAIS:KNA,pais,San Cristóbal y Nieves,KNA,,http://www.wikidata.org/entity/Q763
+PAIS:LCA,pais,Santa Lucía,LCA,,http://www.wikidata.org/entity/Q760
+PAIS:MEX,pais,México,MEX,,http://www.wikidata.org/entity/Q96
+PAIS:PAN,pais,Panamá,PAN,,http://www.wikidata.org/entity/Q804
+PAIS:PER,pais,Perú,PER,,http://www.wikidata.org/entity/Q419
+PAIS:PRI,pais,Puerto Rico,PRI,,http://www.wikidata.org/entity/Q1183
+PAIS:PRY,pais,Paraguay,PRY,,http://www.wikidata.org/entity/Q733
+PAIS:SLV,pais,El Salvador,SLV,,http://www.wikidata.org/entity/Q792
+PAIS:SUR,pais,Surinam,SUR,,http://www.wikidata.org/entity/Q730
+PAIS:TCA,pais,Islas Turcas y Caicos,TCA,,http://www.wikidata.org/entity/Q18221
+PAIS:TTO,pais,Trinidad y Tobago,TTO,,http://www.wikidata.org/entity/Q754
+PAIS:URY,pais,Uruguay,URY,,http://www.wikidata.org/entity/Q77
+PAIS:VCT,pais,San Vicente y Las Granadinas,VCT,,http://www.wikidata.org/entity/Q757
+ALC,region_o_depto,America Latina Y El Caribe,ALC,,http://www.wikidata.org/entity/Q12585
