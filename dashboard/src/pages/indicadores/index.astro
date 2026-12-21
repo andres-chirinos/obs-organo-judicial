@@ -1,0 +1,248 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
+import KpiGrid, { type KpiItem } from '../../components/KpiGrid.astro';
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+function resolvePublicData(relPath: string) {
+  const fromMeta = fileURLToPath(
+    new URL(`../../../public/data/${relPath}`, import.meta.url),
+  );
+  return fs.existsSync(fromMeta)
+    ? fromMeta
+    : path.resolve(process.cwd(), 'public/data', relPath);
+}
+
+const summary = JSON.parse(fs.readFileSync(resolvePublicData('summary.json'), 'utf8'));
+const kpis = summary.kpis;
+const fmt = (n: number) => Math.round(n).toLocaleString('es-BO');
+
+const kpiItems: KpiItem[] = [
+  {
+    label: 'Feminicidios',
+    value: fmt(kpis.feminicidios_total),
+    note: 'Casos registrados (2013–2026)',
+    tone: 'danger',
+  },
+  {
+    label: 'Violencia',
+    value: fmt(kpis.ley348_total_cases),
+    note: 'Denuncias Ley 348 (2013–2026)',
+    tone: 'neutral',
+  },
+  {
+    label: 'Infanticidios',
+    value: fmt(kpis.infanticidios_total),
+    note: 'Casos registrados (2014–2026)',
+    tone: 'warn',
+  },
+  {
+    label: 'Huérfanos',
+    value: fmt(kpis.huerfanos_total),
+    note: `2020–2026 · ${fmt(kpis.trata_2026_total)} casos de trata`,
+    tone: 'ok',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Indicadores"
+  eyebrow="Estadísticas · 2013–2026"
+  subtitle="Series estadísticas sobre feminicidios, violencia de género, niñez, acoso político, trata y gestión judicial."
+  sourceLabel="Órgano Judicial · 2013–2026"
+  description="Indicadores estadísticos del Observatorio de Justicia y Género de Bolivia."
+  activeRoute="/indicadores/"
+>
+  <div data-testid="page-indicadores" id="indicadores-root">
+    <KpiGrid items={kpiItems} ariaLabel="Indicadores principales" />
+
+    <nav class="ind-jump-bar" aria-label="Temas">
+      <a class="btn-action" href="#sec-feminicidios">Feminicidios</a>
+      <a class="btn-action" href="#sec-huerfanos">Huérfanos</a>
+      <a class="btn-action" href="#sec-ley348">Violencia</a>
+      <a class="btn-action" href="#sec-infanticidios">Infanticidios</a>
+      <a class="btn-action" href="#sec-acoso">Acoso</a>
+      <a class="btn-action" href="#sec-trata">Trata</a>
+      <a class="btn-action" href="#sec-auditorias">Auditorías</a>
+      <a class="btn-action" href="#sec-eje">Capacitaciones</a>
+      <a class="btn-action" href="#sec-tcp">Personal</a>
+    </nav>
+
+    <div class="grid-2">
+      <section class="panel" id="sec-feminicidios" aria-labelledby="fem-title">
+        <div class="panel-header">
+          <h2 id="fem-title">Feminicidios</h2>
+          <a class="btn-action" href={`${base}datos/?table=feminicidios_series`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Casos registrados entre 2013 y 2026 según departamento, vínculo, causa y estado.</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ind-fem-dim"></div>
+        </div>
+        <div class="ojs-status" id="ind-fem-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-fem-chart"></div>
+      </section>
+
+      <section class="panel" id="sec-huerfanos" aria-labelledby="hue-title">
+        <div class="panel-header">
+          <h2 id="hue-title">Huérfanos</h2>
+          <a class="btn-action" href={`${base}datos/?table=huerfanos_feminicidio`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Niñas, niños y adolescentes en situación de orfandad por feminicidio (2020–2026).</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ind-hue-dim"></div>
+        </div>
+        <div class="ojs-status" id="ind-hue-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-hue-chart"></div>
+      </section>
+    </div>
+
+    <section class="panel" id="sec-ley348" aria-labelledby="ley348-title">
+      <div class="panel-header">
+        <h2 id="ley348-title">Violencia</h2>
+        <a class="btn-action" href={`${base}datos/?table=delitos_ley348`}>Datos →</a>
+      </div>
+      <p class="panel-desc">Denuncias por delitos contemplados en la Ley N° 348 entre 2013 y 2026.</p>
+      <div class="ojs-controls">
+        <div class="ojs-control-slot" id="ind-l348-nivel"></div>
+        <div class="ojs-control-slot" id="ind-l348-depto"></div>
+        <div class="ojs-control-slot wide" id="ind-l348-esquema"></div>
+      </div>
+      <div class="ojs-status" id="ind-l348-status">Cargando…</div>
+      <div class="grid-2 ind-subgrid">
+        <div>
+          <h3 class="ind-subhead">Delitos</h3>
+          <div class="ojs-chart" id="ind-l348-bar"></div>
+        </div>
+        <div>
+          <h3 class="ind-subhead">Tendencia</h3>
+          <div class="ojs-chart" id="ind-l348-trend"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="grid-2">
+      <section class="panel" id="sec-infanticidios" aria-labelledby="inf-title">
+        <div class="panel-header">
+          <h2 id="inf-title">Infanticidios</h2>
+          <a class="btn-action" href={`${base}datos/?table=infanticidios`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Casos registrados entre 2014 y 2026 por departamento, edad, causa y vínculo.</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ind-inf-dim"></div>
+        </div>
+        <div class="ojs-status" id="ind-inf-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-inf-chart"></div>
+      </section>
+
+      <section class="panel" id="sec-acoso" aria-labelledby="acoso-title">
+        <div class="panel-header">
+          <h2 id="acoso-title">Acoso</h2>
+          <a class="btn-action" href={`${base}datos/?table=acoso_politico`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Denuncias de acoso y violencia política hacia mujeres según institución receptora.</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot" id="ind-acoso-fuente"></div>
+          <div class="ojs-control-slot" id="ind-acoso-dim"></div>
+        </div>
+        <div class="ojs-status" id="ind-acoso-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-acoso-chart"></div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section class="panel" id="sec-trata" aria-labelledby="trata-title">
+        <div class="panel-header">
+          <h2 id="trata-title">Trata</h2>
+          <a class="btn-action" href={`${base}datos/?table=trata_y_trafico`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Casos de trata y tráfico de personas por delito y departamento (2026).</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ind-trata-view"></div>
+        </div>
+        <div class="ojs-status" id="ind-trata-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-trata-chart"></div>
+      </section>
+
+      <section class="panel" id="sec-auditorias" aria-labelledby="aud-title">
+        <div class="panel-header">
+          <h2 id="aud-title">Auditorías</h2>
+          <a class="btn-action" href={`${base}datos/?table=auditorias_juridicas`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Actuaciones y responsabilidades establecidas en auditorías jurídicas (2021).</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ind-aud-metric"></div>
+        </div>
+        <div class="ojs-status" id="ind-aud-status">Cargando…</div>
+        <div id="ind-aud-nac-card"></div>
+        <div class="ojs-chart" id="ind-aud-chart"></div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section class="panel" id="sec-eje" aria-labelledby="eje-title">
+        <div class="panel-header">
+          <h2 id="eje-title">Capacitaciones</h2>
+          <a class="btn-action" href={`${base}datos/?table=capacitaciones_eje`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Servidores judiciales formados en perspectiva de género entre 2016 y 2021.</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ind-eje-view"></div>
+        </div>
+        <div class="ojs-status" id="ind-eje-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-eje-chart"></div>
+      </section>
+
+      <section class="panel" id="sec-tcp" aria-labelledby="tcp-title">
+        <div class="panel-header">
+          <h2 id="tcp-title">Personal</h2>
+          <a class="btn-action" href={`${base}datos/?table=personal_tcp`}>Datos →</a>
+        </div>
+        <p class="panel-desc">Composición por sexo del Tribunal Constitucional Plurinacional (2022).</p>
+        <div class="ojs-status" id="ind-tcp-status">Cargando…</div>
+        <div class="ojs-chart" id="ind-tcp-chart"></div>
+      </section>
+    </div>
+  </div>
+</InstitutionalLayout>
+
+<style>
+  .ind-subgrid {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+
+  .ind-subhead {
+    margin: 0 0 8px;
+    font-family: var(--font-serif);
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  :global(.ind-nac-callout) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    background: var(--surface-subtle);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+  }
+
+  :global(#ind-l348-depto select:disabled) {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+</style>
+
+<script>
+  import '../../ojs/indicadores.ojs.js';
+</script>

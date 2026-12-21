@@ -1,0 +1,256 @@
+---
+import '../styles/institutional.css';
+import GlobalSearch from '../components/GlobalSearch.astro';
+
+type ActiveRoute = '/' | '/indicadores/' | '/territorio/' | '/repositorios/' | '/datos/';
+
+interface Props {
+  title: string;
+  eyebrow?: string;
+  subtitle?: string;
+  sourceLabel?: string;
+  description?: string;
+  activeRoute: ActiveRoute;
+}
+
+const {
+  title,
+  eyebrow = 'Órgano Judicial · Bolivia',
+  subtitle = '',
+  sourceLabel = 'Órgano Judicial · 2013–2026',
+  description = 'Observatorio de Justicia y Género del Órgano Judicial de Bolivia.',
+  activeRoute,
+} = Astro.props;
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+const primaryNav: ReadonlyArray<{ route: ActiveRoute; href: string; label: string }> = [
+  { route: '/', href: `${base}`, label: 'Resumen' },
+  { route: '/indicadores/', href: `${base}indicadores/`, label: 'Indicadores' },
+  { route: '/territorio/', href: `${base}territorio/`, label: 'Territorio' },
+];
+
+const secondaryNav: ReadonlyArray<{ route: ActiveRoute; href: string; label: string }> = [
+  { route: '/repositorios/', href: `${base}repositorios/`, label: 'Documentos' },
+  { route: '/datos/', href: `${base}datos/`, label: 'Datos' },
+];
+
+const allNav = [...primaryNav, ...secondaryNav];
+const activeLabel = allNav.find((item) => item.route === activeRoute)?.label || title;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title} — Observatorio Bolivia</title>
+  </head>
+  <body data-base={base}>
+    <nav class="obs-navbar" aria-label="Navegación principal" data-testid="site-header">
+      <div class="obs-navbar-inner">
+        <div class="obs-navbar-left">
+          <a class="obs-brand" href={base}>
+            <span class="obs-brand-title">Observatorio</span>
+            <span class="obs-brand-tag">Bolivia</span>
+          </a>
+          <span class="obs-nav-current" aria-hidden="true">· {activeLabel}</span>
+        </div>
+
+        <div class="obs-nav-desktop" data-testid="main-nav">
+          <div class="obs-nav-group" aria-label="Panorama">
+            {
+              primaryNav.map((item) => {
+                const isActive = activeRoute === item.route;
+                return (
+                  <a
+                    class="obs-nav-link"
+                    href={item.href}
+                    data-nav-route={item.route}
+                    aria-current={isActive ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                );
+              })
+            }
+          </div>
+
+          <span class="obs-nav-divider" aria-hidden="true"></span>
+
+          <div class="obs-nav-group" aria-label="Consulta">
+            {
+              secondaryNav.map((item) => {
+                const isActive = activeRoute === item.route;
+                return (
+                  <a
+                    class="obs-nav-link"
+                    href={item.href}
+                    data-nav-route={item.route}
+                    aria-current={isActive ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                );
+              })
+            }
+          </div>
+        </div>
+
+        <div class="obs-nav-actions">
+          <button
+            type="button"
+            id="global-search-trigger"
+            class="obs-action-btn"
+            data-testid="global-search-open"
+            aria-haspopup="dialog"
+            aria-controls="global-search-dialog"
+            title="Buscar (Ctrl+K)"
+          >
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.5" />
+              <path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <span>Buscar</span>
+          </button>
+
+          <button
+            id="obs-nav-toggle"
+            type="button"
+            class="obs-nav-toggle"
+            aria-expanded="false"
+            aria-controls="obs-nav-menu"
+            aria-label="Menú"
+          >
+            <svg class="obs-icon-menu" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M2.5 4h11M2.5 8h11M2.5 12h11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <svg class="obs-icon-close" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <span class="obs-nav-toggle-label">Menú</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="obs-nav-menu" class="obs-nav-menu" aria-label="Secciones" hidden>
+        <div class="obs-nav-menu-inner">
+          <div>
+            <div class="obs-nav-menu-heading">Panorama</div>
+            <div class="obs-nav-menu-links">
+              {
+                primaryNav.map((item) => (
+                  <a
+                    class="obs-nav-menu-link"
+                    href={item.href}
+                    aria-current={activeRoute === item.route ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                ))
+              }
+            </div>
+          </div>
+
+          <div>
+            <div class="obs-nav-menu-heading">Consulta</div>
+            <div class="obs-nav-menu-links">
+              {
+                secondaryNav.map((item) => (
+                  <a
+                    class="obs-nav-menu-link"
+                    href={item.href}
+                    aria-current={activeRoute === item.route ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                ))
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container">
+      <header class="obs-page-header">
+        <div>
+          <p class="obs-eyebrow">{eyebrow}</p>
+          <h1 class="obs-page-title">{title}</h1>
+          {subtitle && <p class="obs-page-subtitle">{subtitle}</p>}
+        </div>
+        {sourceLabel && (
+          <div class="obs-provenance-pill">
+            <span>Fuente:</span> <strong>{sourceLabel}</strong>
+          </div>
+        )}
+      </header>
+
+      <slot />
+    </main>
+
+    <footer class="obs-footer">
+      <div class="obs-footer-inner">
+        <div>
+          Observatorio independiente elaborado con datos abiertos de{' '}
+          <a href="https://obs.organojudicial.gob.bo/" target="_blank" rel="noopener noreferrer">
+            obs.organojudicial.gob.bo
+          </a>.
+        </div>
+        <div class="obs-footer-links">
+          <a href={`${base}datos/`}>Datos</a>
+          <a href={`${base}repositorios/`}>Documentos</a>
+          <a
+            href="https://github.com/andres-chirinos/obs-organo-judicial"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Repositorio
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <GlobalSearch />
+
+    <script is:inline>
+      (() => {
+        const navToggle = document.getElementById('obs-nav-toggle');
+        const navMenu = document.getElementById('obs-nav-menu');
+        if (!navToggle || !navMenu) return;
+
+        const setOpen = (open) => {
+          navMenu.hidden = !open;
+          navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        };
+
+        navToggle.addEventListener('click', (event) => {
+          event.stopPropagation();
+          setOpen(navMenu.hidden);
+        });
+
+        document.addEventListener('click', (event) => {
+          if (navMenu.hidden) return;
+          const target = event.target;
+          if (target instanceof Node && !navMenu.contains(target) && !navToggle.contains(target)) {
+            setOpen(false);
+          }
+        });
+
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && !navMenu.hidden) {
+            setOpen(false);
+          }
+        });
+
+        window.addEventListener('resize', () => {
+          if (window.innerWidth > 820 && !navMenu.hidden) {
+            setOpen(false);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

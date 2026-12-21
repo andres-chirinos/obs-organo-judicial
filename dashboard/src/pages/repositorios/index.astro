@@ -1,0 +1,215 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { csvParse } from 'd3';
+import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
+import KpiGrid, { type KpiItem } from '../../components/KpiGrid.astro';
+
+const dialogAttrs = { closedby: 'any' } as Record<string, string>;
+
+function resolvePublicData(relPath: string) {
+  const fromMeta = fileURLToPath(
+    new URL(`../../../public/data/${relPath}`, import.meta.url),
+  );
+  return fs.existsSync(fromMeta)
+    ? fromMeta
+    : path.resolve(process.cwd(), 'public/data', relPath);
+}
+
+const summary = JSON.parse(fs.readFileSync(resolvePublicData('summary.json'), 'utf8'));
+const kpis = summary.kpis;
+const catalogById = new Map<string, { rows: number }>(
+  (summary.datasets_catalog || []).map((d: { id: string; rows: number }) => [d.id, d]),
+);
+
+const bibRows = catalogById.get('biblioteca_juridica')?.rows ?? 0;
+const jurisRows = catalogById.get('jurisprudencia_tsj_tcp')?.rows ?? 0;
+const pubRows = catalogById.get('publicaciones_dlp')?.rows ?? 0;
+const concRows = catalogById.get('concurso_sentencias')?.rows ?? 0;
+const pubConcTotal = pubRows + concRows;
+
+const jurisParsed = csvParse(
+  fs.readFileSync(resolvePublicData('datasets/jurisprudencia_tsj_tcp.csv'), 'utf8'),
+);
+const tcpCount = jurisParsed.filter((r) => r.institucion_code === 'INST_TCP').length;
+const tsjCount = jurisParsed.filter((r) => r.institucion_code === 'INST_TSJ').length;
+
+const fmt = (n: number) => Math.round(n).toLocaleString('es-BO');
+
+const kpiItems: KpiItem[] = [
+  {
+    label: 'Documentos',
+    value: fmt(kpis.tier2_documents_total),
+    note: `${fmt(kpis.tier2_pdf_links_total)} enlaces oficiales`,
+    tone: 'ok',
+  },
+  {
+    label: 'Biblioteca',
+    value: fmt(bibRows),
+    note: 'Normas, fallos y recomendaciones',
+    tone: 'neutral',
+  },
+  {
+    label: 'Jurisprudencia',
+    value: fmt(jurisRows),
+    note: `${fmt(tcpCount)} TCP · ${fmt(tsjCount)} TSJ`,
+    tone: 'neutral',
+  },
+  {
+    label: 'Publicaciones',
+    value: fmt(pubConcTotal),
+    note: `${fmt(pubRows)} estudios · ${fmt(concRows)} sentencias`,
+    tone: 'neutral',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Documentos"
+  eyebrow="Corpus jurídico"
+  subtitle="Normativa, jurisprudencia, sentencias con perspectiva de género y publicaciones oficiales."
+  sourceLabel={`${fmt(kpis.tier2_documents_total)} registros`}
+  description="Catálogo de biblioteca jurídica, jurisprudencia, publicaciones y sentencias premiadas."
+  activeRoute="/repositorios/"
+>
+  <div data-testid="page-repositorios" id="repositorios-root">
+    <KpiGrid items={kpiItems} ariaLabel="Resumen documental" />
+
+    <section class="panel" aria-label="Catálogo documental">
+      <div class="tab-bar" role="tablist" aria-label="Colecciones">
+        <button
+          type="button"
+          role="tab"
+          class="tab-btn active"
+          aria-selected="true"
+          data-repo-tab="biblioteca"
+          data-testid="repo-tab-biblioteca"
+        >
+          Biblioteca <span class="tab-count">{fmt(bibRows)}</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          class="tab-btn"
+          aria-selected="false"
+          data-repo-tab="jurisprudencia"
+          data-testid="repo-tab-jurisprudencia"
+        >
+          Jurisprudencia <span class="tab-count">{fmt(jurisRows)}</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          class="tab-btn"
+          aria-selected="false"
+          data-repo-tab="publicaciones"
+          data-testid="repo-tab-publicaciones"
+        >
+          Publicaciones <span class="tab-count">{fmt(pubRows)}</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          class="tab-btn"
+          aria-selected="false"
+          data-repo-tab="concurso"
+          data-testid="repo-tab-concurso"
+        >
+          Sentencias <span class="tab-count">{fmt(concRows)}</span>
+        </button>
+      </div>
+
+      <div class="ojs-controls" id="repo-controls"></div>
+
+      <div class="repo-toolbar">
+        <div class="ojs-status" id="repo-status">Cargando…</div>
+        <button type="button" class="btn-action" id="repo-export-csv">
+          Descargar
+        </button>
+      </div>
+
+      <div class="ojs-chart" id="repo-chart"></div>
+
+      <div id="repo-table-container" data-testid="repo-table-container"></div>
+    </section>
+
+    <dialog
+      id="repo-detail-dialog"
+      class="inst-dialog"
+      data-testid="repo-detail-dialog"
+      aria-labelledby="repo-dialog-title"
+      {...dialogAttrs}
+    >
+      <div class="inst-dialog-header">
+        <h2 class="inst-dialog-title" id="repo-dialog-title">Detalle</h2>
+        <button
+          type="button"
+          class="inst-dialog-close"
+          id="repo-dialog-close"
+          aria-label="Cerrar"
+        >
+          Cerrar
+        </button>
+      </div>
+      <div class="inst-dialog-body" id="repo-dialog-body"></div>
+      <div class="inst-dialog-footer">
+        <button type="button" class="btn-action primary" id="repo-dialog-close-btn">
+          Cerrar
+        </button>
+      </div>
+    </dialog>
+  </div>
+</InstitutionalLayout>
+
+<style>
+  .repo-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .repo-toolbar .ojs-status {
+    margin-bottom: 0;
+  }
+
+  :global(.repo-narrative-section) {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+  }
+
+  :global(.repo-narrative-section h4) {
+    margin: 0 0 6px;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  :global(.repo-narrative-block) {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    font-size: 0.84rem;
+    line-height: 1.55;
+    color: var(--ink);
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-height: 360px;
+    overflow: auto;
+  }
+
+  :global(.repo-links-list) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+</style>
+
+<script>
+  import '../../ojs/repositorios.ojs.js';
+</script>

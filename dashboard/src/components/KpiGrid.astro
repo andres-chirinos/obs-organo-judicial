@@ -1,0 +1,37 @@
+---
+export interface KpiItem {
+  label: string;
+  value: string;
+  note?: string;
+  tone?: 'neutral' | 'default' | 'ok' | 'warn' | 'danger';
+  id?: string;
+}
+
+interface Props {
+  items: KpiItem[];
+  ariaLabel?: string;
+}
+
+const { items, ariaLabel = 'Indicadores clave' } = Astro.props;
+---
+
+<section class="kpi-grid" aria-label={ariaLabel} data-testid="kpi-grid">
+  {
+    items.map((item) => {
+      const toneClass =
+        item.tone && item.tone !== 'default' && item.tone !== 'neutral'
+          ? item.tone
+          : '';
+      return (
+        <article
+          id={item.id}
+          class={`kpi-card${toneClass ? ` ${toneClass}` : ''}`}
+        >
+          <div class="kpi-label">{item.label}</div>
+          <div class="kpi-value">{item.value}</div>
+          {item.note && <div class="kpi-note">{item.note}</div>}
+        </article>
+      );
+    })
+  }
+</section>

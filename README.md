@@ -183,3 +183,30 @@ Bloque listo para incorporar en `bundles.yaml` (`schema_version: 1`):
 - **Licencia del paquete curado:** [Creative Commons Attribution 4.0 International (`CC-BY-4.0`)](https://creativecommons.org/licenses/by/4.0/).
 - **Atribución de fuente primaria:** **Órgano Judicial de Bolivia — Comité de Género** (*Observatorio de Justicia y Género*, `https://obs.organojudicial.gob.bo/`), incluyendo registros administrativos del Ministerio Público, Policía Boliviana (FELCV), Consejo de la Magistratura, Escuela de Jueces del Estado, TSJ, TCP, ACOBOL y OEP/TSE.
 - **Estado del paquete:** `status: draft`, `TLP:CLEAR`, `access_tier_hint: L0`, `authoritative: false` y cero entradas `verified[]` generadas automáticamente.
+
+---
+
+## Explorador web (`dashboard/`)
+
+El repositorio incluye un sitio web estático construido con **Astro 5** y **Observable JS** (`@observablehq/plot`, `@observablehq/inputs`, `d3`), con diseño editorial minimalista y operación 100 % local (sin dependencias ni CDN externos). El script de sincronización (`dashboard/scripts/sync-data.mjs`) lee `odkn/` y `data/` en modo **solo lectura** y genera `dashboard/public/data/` y `dashboard/dist/`.
+
+- **Resumen (`/`):** Indicadores principales, evolución anual `2013–2026`, mapa de Bolivia, ranking departamental y acceso directo a las tablas temáticas.
+- **Indicadores (`/indicadores/`):** Feminicidios, huérfanos, violencia de género (Ley N° 348), infanticidios, acoso político, trata y tráfico, auditorías, capacitaciones y personal del Tribunal Constitucional.
+- **Territorio (`/territorio/`):** Mapa y directorio interactivo de las 132 oficinas y líneas de atención, trayectorias departamentales, cobertura por población y distribución municipal.
+- **Documentos (`/repositorios/`):** Catálogo consultable de Biblioteca Jurídica, Jurisprudencia (TSJ/TCP), Publicaciones y Sentencias premiadas con enlaces oficiales.
+- **Datos (`/datos/`):** Explorador tabular de los 15 conjuntos de datos temáticos con búsqueda, filtros por columna, gráficos automáticos y descarga en CSV.
+- **Búsqueda (`Ctrl+K` / `Cmd+K`):** Acceso rápido a secciones y tablas desde la barra superior.
+
+```bash
+# Instalar dependencias del sitio web (requiere Node.js >= 20)
+npm --prefix dashboard install
+
+# Sincronizar datos y compilar el sitio estático
+npm --prefix dashboard run build
+
+# Servir localmente el sitio compilado en http://127.0.0.1:4321/
+uv run obs-oj serve-explorer
+
+# Ejecutar la verificación E2E con Playwright
+/opt/pyenv/shims/python3 dashboard/tests/test_explorer_minimal.py
+```
