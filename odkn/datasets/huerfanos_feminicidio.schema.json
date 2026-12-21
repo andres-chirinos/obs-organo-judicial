@@ -1,0 +1,60 @@
+{
+  "fields": [
+    {
+      "name": "periodo",
+      "type": "string",
+      "description": "Año o ventana acumulada publicada (2020-Julio 2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario (vacío en filas de periodo acumulado)."
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Dimensión (total_anual, rango_etario, sexo_acumulado).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_raw",
+      "type": "string",
+      "description": "Etiqueta original publicada por el tablero.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_canonica",
+      "type": "string",
+      "description": "Código canónico de rango etario o sexo.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Número de niñas, niños y adolescentes huérfanos.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Tabla o gráfico de origen en el Observatorio.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

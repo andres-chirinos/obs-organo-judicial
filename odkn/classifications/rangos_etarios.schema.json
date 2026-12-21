@@ -1,0 +1,47 @@
+{
+  "fields": [
+    {
+      "name": "code",
+      "type": "string",
+      "description": "Código canónico único de la clasificación.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": "Etiqueta legible en español de la categoría.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "parent_code",
+      "type": "string",
+      "description": "Código padre jerárquico (vacío en nivel raíz)."
+    },
+    {
+      "name": "valid_from",
+      "type": "date",
+      "description": "Inicio inclusivo de vigencia (ISO YYYY-MM-DD, intervalo [valid_from, valid_to)).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "valid_to",
+      "type": "date",
+      "description": "Fin exclusivo de vigencia (ISO YYYY-MM-DD; vacío si continúa vigente)."
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "description": "Notas metodológicas y de alcance normativo."
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

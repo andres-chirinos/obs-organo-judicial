@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/delitos_genero",
+  "resources": [
+    {
+      "id": "delitos_genero_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/delitos_genero.csv",
+      "contract_ref": "classifications/delitos_genero.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

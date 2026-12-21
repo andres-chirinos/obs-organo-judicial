@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/cargos_autoridad_electa",
+  "resources": [
+    {
+      "id": "cargos_autoridad_electa_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/cargos_autoridad_electa.csv",
+      "contract_ref": "classifications/cargos_autoridad_electa.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

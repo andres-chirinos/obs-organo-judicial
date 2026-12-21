@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/huerfanos_feminicidio",
+  "resources": [
+    {
+      "id": "huerfanos_feminicidio_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/huerfanos_feminicidio.csv",
+      "contract_ref": "datasets/huerfanos_feminicidio.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

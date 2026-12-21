@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/capacitaciones_eje",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 5956,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 60
+      },
+      "target_ref": "datasets/data/capacitaciones_eje.csv",
+      "target_sha256": "418e55fb3aeac93099034b6eb651bab6955ace6b001dd2e579825182f5f26fc4"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

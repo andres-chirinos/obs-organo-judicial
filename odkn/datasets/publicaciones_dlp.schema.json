@@ -1,0 +1,109 @@
+{
+  "fields": [
+    {
+      "name": "wp_post_id",
+      "type": "string",
+      "description": "Identificador de entrada WordPress dlp_document.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "slug",
+      "type": "string",
+      "description": "Slug estable de la publicación.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título normalizado de la publicación.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_id",
+      "type": "string",
+      "description": "Identificador numérico de categoría DLP.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria",
+      "type": "string",
+      "description": "Nombre de categoría documental NFC.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "resumen",
+      "type": "string",
+      "description": "Descripción limpia de la publicación (sin spam).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "autor",
+      "type": "string",
+      "description": "Autoría institucional declarada."
+    },
+    {
+      "name": "tamano_etiqueta",
+      "type": "string",
+      "description": "Etiqueta de tamaño de archivo."
+    },
+    {
+      "name": "descargas",
+      "type": "integer",
+      "description": "Contador de descargas capturado en el corte.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "mime_type",
+      "type": "string",
+      "description": "Tipo MIME del archivo enlazado."
+    },
+    {
+      "name": "archivo_nombre",
+      "type": "string",
+      "description": "Nombre de archivo del documento."
+    },
+    {
+      "name": "file_url",
+      "type": "string",
+      "description": "URL directa del archivo descargable.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "document_url",
+      "type": "string",
+      "description": "URL de la ficha documental en el Observatorio.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "thumbnail_url",
+      "type": "string",
+      "description": "URL de la miniatura de portada.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

@@ -1,0 +1,62 @@
+apiVersion: v3.0.2
+kind: DataContract
+id: urn:obs-oj:contract:delitos_ley348
+version: 1.0.0
+status: active
+name: delitos_ley348
+schema:
+- name: delitos_ley348
+  logicalType: object
+  physicalType: table
+  physicalName: data/delitos_ley348.csv
+  properties:
+  - name: anio
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Año calendario de las denuncias (2013-2026).
+  - name: nivel_territorial
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: 'Nivel territorial: nacional o departamento (nunca sumar ambos niveles).'
+  - name: territorio_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Nombre crudo de Bolivia o del departamento.
+  - name: codigo_ine_departamento
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código INE-DPA departamental 01-09 (vacío en filas de nivel nacional).
+  - name: delito_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Denominación cruda del delito Ley N° 348.
+  - name: delito_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Código canónico en delitos_genero.
+  - name: esquema_taxonomico
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Versión taxonómica vigente (ley348_2013_2025 o ley348_2026).
+  - name: cantidad
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Número entero reparado de denuncias registradas.
+  - name: fue_reparado
+    logicalType: boolean
+    physicalType: BOOLEAN
+    required: true
+    description: Verdadero si la celda fue corregida por reconciliación de sumas o decimales.
+  - name: fuente_origen
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Gráfico o planilla de origen verificada.

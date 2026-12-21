@@ -1,0 +1,73 @@
+$schema: https://datapackage.org/profiles/2.0/datapackage.json
+name: obs-organo-judicial-crosswalks
+title: Observatorio de Justicia y Género — Correspondencias XKOS (Crosswalks)
+description: 8 tablas de correspondencia determinista (1:1, N:1 y 1:0 explícito) hacia datos-bo/ine-dpa, obscd y taxonomías canónicas internas.
+licenses:
+- name: CC-BY-4.0
+  path: https://creativecommons.org/licenses/by/4.0/
+  title: Creative Commons Attribution 4.0 International
+resources:
+- name: obs_departamentos_a_ine_dpa
+  path: data/obs_departamentos_a_ine_dpa.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 1224
+  hash: sha256:a43ed7efb35580bd68d0a2a9b5cc2c52043aa4079adc5c6ef7bf6d4ade9b9706
+  schema: obs_departamentos_a_ine_dpa.schema.json
+- name: obs_municipios_a_ine_dpa
+  path: data/obs_municipios_a_ine_dpa.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 6261
+  hash: sha256:013bf65d8e467600ea6b6b3e660a1402a1bf0d3e6271e0101af6cca100ecbe4e
+  schema: obs_municipios_a_ine_dpa.schema.json
+- name: obs_delitos_a_obscd
+  path: data/obs_delitos_a_obscd.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 3151
+  hash: sha256:2a354c458cb93aeb25528f4625874f3722b6d2120157f4df18c0038822631bc3
+  schema: obs_delitos_a_obscd.schema.json
+- name: obs_ley348_2013_2025_a_2026
+  path: data/obs_ley348_2013_2025_a_2026.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 2308
+  hash: sha256:14b31ab05ef7f3b200c764c699357c61cd133be01e49ced7477b8faeac4ccf95
+  schema: obs_ley348_2013_2025_a_2026.schema.json
+- name: obs_relacion_agresor_a_obscd
+  path: data/obs_relacion_agresor_a_obscd.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 2016
+  hash: sha256:0564db2a9edda76bdea25dbb63da8b44916cd47c40511fd5ef06ed1c5e9dfd71
+  schema: obs_relacion_agresor_a_obscd.schema.json
+- name: obs_edad_a_obscd
+  path: data/obs_edad_a_obscd.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 1694
+  hash: sha256:81ed633403977b74f5ba131f71488288a51fa56197d79d5e14895073cc0b6ac3
+  schema: obs_edad_a_obscd.schema.json
+- name: obs_estados_causa_canonico
+  path: data/obs_estados_causa_canonico.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 3565
+  hash: sha256:bab4b0e00aa4000367ebd8416a9ab8d634453e6f9328765eb72ab626a405bba0
+  schema: obs_estados_causa_canonico.schema.json
+- name: obs_causa_muerte_canonico
+  path: data/obs_causa_muerte_canonico.csv
+  format: csv
+  mediatype: text/csv
+  encoding: utf-8
+  bytes: 2902
+  hash: sha256:c1c9690edd54ec02cc7a6130cacfe9e65cc5b6761b96a4765ba5c9534f656d81
+  schema: obs_causa_muerte_canonico.schema.json

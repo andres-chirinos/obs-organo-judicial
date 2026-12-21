@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/directorio_atencion",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 44871,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 132
+      },
+      "target_ref": "datasets/data/directorio_atencion.csv",
+      "target_sha256": "70896b4587cdfe29f85d60cd0fa0e12234a960a5aa0c6df69f74ace1d9163422"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

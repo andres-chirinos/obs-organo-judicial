@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/personal_tcp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2935,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 28
+      },
+      "target_ref": "datasets/data/personal_tcp.csv",
+      "target_sha256": "dcd6b2a95fe471a67e4413077a1f61a91cdfa99d1a689698b341078475dfff6a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

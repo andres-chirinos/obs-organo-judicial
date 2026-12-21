@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/relacion_agresor",
+  "resources": [
+    {
+      "id": "relacion_agresor_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/relacion_agresor.csv",
+      "contract_ref": "classifications/relacion_agresor.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

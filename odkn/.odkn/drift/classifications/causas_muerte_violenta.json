@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/causas_muerte_violenta",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 927,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 17
+      },
+      "target_ref": "classifications/data/causas_muerte_violenta.csv",
+      "target_sha256": "f5a62ef272db0c555418dade1a2fb2f429e42d1e5025953bbf341f26a8a3286d"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

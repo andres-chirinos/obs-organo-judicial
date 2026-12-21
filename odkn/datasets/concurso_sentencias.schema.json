@@ -1,0 +1,131 @@
+{
+  "fields": [
+    {
+      "name": "id_sentencia",
+      "type": "string",
+      "description": "Identificador único de sentencia premiada.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año de emisión (vacío cuando el origen registró 0)."
+    },
+    {
+      "name": "fecha_envio",
+      "type": "string",
+      "description": "Marca temporal de envío (YYYY-MM-DD HH:MM:SS).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "estado",
+      "type": "string",
+      "description": "Estado en el concurso (premiada).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "materia",
+      "type": "string",
+      "description": "Materia jurisdiccional original.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "materia_code",
+      "type": "string",
+      "description": "Código canónico en materias_juridicas.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "tipo_resolucion_raw",
+      "type": "string",
+      "description": "Tipo de resolución original.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "tipo_resolucion",
+      "type": "string",
+      "description": "Tipo de resolución normalizado.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título de la sentencia premiada.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "descriptores",
+      "type": "string",
+      "description": "Descriptores jurídicos y de género."
+    },
+    {
+      "name": "dictada",
+      "type": "string",
+      "description": "Autoridad o juzgado que dictó la resolución.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "autoridades",
+      "type": "string",
+      "description": "Autoridades jurisdiccionales consignadas."
+    },
+    {
+      "name": "resumen",
+      "type": "string",
+      "description": "Síntesis jurídica de la resolución."
+    },
+    {
+      "name": "hechos",
+      "type": "string",
+      "description": "Resumen fáctico del caso.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "analisis",
+      "type": "string",
+      "description": "Análisis con perspectiva de género."
+    },
+    {
+      "name": "decision_resumen",
+      "type": "string",
+      "description": "Parte resolutiva resumida.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "pdf_url",
+      "type": "string",
+      "description": "URL directa verificada del PDF de la sentencia."
+    },
+    {
+      "name": "archivo_nombre",
+      "type": "string",
+      "description": "Nombre del archivo PDF enlazado."
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/instituciones_judiciales",
+  "resources": [
+    {
+      "id": "instituciones_judiciales_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/instituciones_judiciales.csv",
+      "contract_ref": "classifications/instituciones_judiciales.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

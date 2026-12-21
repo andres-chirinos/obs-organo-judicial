@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/estados_causa_judicial",
+  "resources": [
+    {
+      "id": "estados_causa_judicial_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/estados_causa_judicial.csv",
+      "contract_ref": "classifications/estados_causa_judicial.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario del reporte (2016-2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_institucional",
+      "type": "string",
+      "description": "Entidad reportante (ACOBOL, OEP o Ministerio Público).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "ACOBOL",
+          "Ministerio Público",
+          "OEP"
+        ]
+      }
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Dimensión analítica reportada.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_raw",
+      "type": "string",
+      "description": "Etiqueta original de la categoría.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_canonica",
+      "type": "string",
+      "description": "Código canónico de departamento/cargo/causa.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental 01-09 cuando la dimensión es departamental."
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Cantidad de denuncias o casos registrados.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Tabla o gráfico fuente en el Observatorio.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

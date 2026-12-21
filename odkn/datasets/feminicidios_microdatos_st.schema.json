@@ -1,0 +1,143 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año del registro en API st/v1 (2013-2024).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "delito_raw",
+      "type": "string",
+      "description": "Etiqueta cruda del delito en st/v1.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "delito_cod",
+      "type": "string",
+      "description": "Código canónico de delito (FEMINICIDIO).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "sexo_victima_raw",
+      "type": "string",
+      "description": "Etiqueta cruda de sexo de la víctima."
+    },
+    {
+      "name": "sexo_cod",
+      "type": "string",
+      "description": "Código demográfico estándar (SEXO:F, SEXO:U).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "edad_victima_raw",
+      "type": "string",
+      "description": "Etiqueta cruda de edad/rango etario."
+    },
+    {
+      "name": "rango_etario_cod",
+      "type": "string",
+      "description": "Código canónico en rangos_etarios."
+    },
+    {
+      "name": "relacion_agresor_raw",
+      "type": "string",
+      "description": "Vínculo crudo víctima-agresor."
+    },
+    {
+      "name": "relacion_agresor_cod",
+      "type": "string",
+      "description": "Código canónico en relacion_agresor."
+    },
+    {
+      "name": "numero_hijos_raw",
+      "type": "string",
+      "description": "Valor crudo de número de hijos."
+    },
+    {
+      "name": "numero_hijos_num",
+      "type": "integer",
+      "description": "Número entero de hijos cuando es numérico."
+    },
+    {
+      "name": "causa_muerte_raw",
+      "type": "string",
+      "description": "Causa de muerte cruda reportada en st/v1."
+    },
+    {
+      "name": "causa_muerte_cod",
+      "type": "string",
+      "description": "Código canónico en causas_muerte_violenta."
+    },
+    {
+      "name": "departamento_raw",
+      "type": "string",
+      "description": "Departamento crudo (incluye 13 valores desplazados de 2024 preservados sin descarte)."
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental 01-09 (vacío en filas desplazadas en cuarentena 1:0)."
+    },
+    {
+      "name": "municipio_raw",
+      "type": "string",
+      "description": "Municipio crudo (incluye valores numéricos desplazados de 2013 en cuarentena)."
+    },
+    {
+      "name": "codigo_ine_municipio",
+      "type": "string",
+      "description": "Código INE-DPA municipal de 6 dígitos (vacío cuando no existe equivalencia exacta)."
+    },
+    {
+      "name": "estado_causa_raw",
+      "type": "string",
+      "description": "Estado procesal crudo de la causa."
+    },
+    {
+      "name": "estado_causa_cod",
+      "type": "string",
+      "description": "Código canónico en estados_causa_judicial."
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Cantidad de casos agrupados en la combinación.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "es_registro_cuarentena",
+      "type": "boolean",
+      "description": "Indicador booleano de registro con defecto de desplazamiento o sin mapeo 1:0.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "motivo_cuarentena",
+      "type": "string",
+      "description": "Clasificación del motivo de cuarentena."
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Endpoint origen (st/v1/obtener-dataset).",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

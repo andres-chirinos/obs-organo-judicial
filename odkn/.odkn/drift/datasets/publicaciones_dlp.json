@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/publicaciones_dlp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 170193,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 228
+      },
+      "target_ref": "datasets/data/publicaciones_dlp.csv",
+      "target_sha256": "2f001363e47af2af0f262112a893623d9a7ab1f399839756bb61d71fb8b7aa50"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

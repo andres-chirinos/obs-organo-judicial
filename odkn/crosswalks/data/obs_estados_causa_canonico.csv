@@ -1,0 +1,51 @@
+source_code,target_code,valid_from,valid_to,cardinality,rule_ref
+Abierto,EST_ABIERTO,2013-01-01,,1:1,
+Abreviado,EST_PROC_ABREVIADO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Acusación,EST_ACUSACION,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Acusación formal,EST_ACUSACION,2013-01-01,,N:1,
+Apelaciones,EST_APELACIONES,2013-01-01,,1:1,
+Cerrado,EST_CERRADO,2013-01-01,,1:1,
+Con Absolución,EST_ABSOLUCION,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Con Sentencia,EST_SENTENCIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Con absolución,EST_ABSOLUCION,2013-01-01,,N:1,
+Con condena,EST_CONDENA,2013-01-01,,N:1,
+Con sentencia,EST_SENTENCIA,2013-01-01,,N:1,
+Condena,EST_CONDENA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Conexitud o acumulación,EST_CONEXITUD,2013-01-01,,1:1,
+Declinatoria competencia,EST_DECLINATORIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Declinatoria de competencias,EST_DECLINATORIA,2013-01-01,,N:1,
+Desestimado,EST_DESESTIMADO,2013-01-01,,1:1,
+En Rebeldía,EST_REBELDIA,2013-01-01,,1:1,
+En blanco,EST_DESCONOCIDO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Etapa Preliminar,EST_PRELIMINAR,2013-01-01,,N:1,
+Etapa Preparatoria,EST_PREPARATORIA,2013-01-01,,N:1,
+Etapa de Juicio,EST_JUICIO,2013-01-01,,N:1,
+Etapa preliminar,EST_PRELIMINAR,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Etapa preparatoria,EST_PREPARATORIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Exinguido,EST_EXTINGUIDO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Extinciòn por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,2013-01-01,,N:1,
+Extinguido,EST_EXTINGUIDO,2013-01-01,,N:1,
+Instancia Electoral,EST_INSTANCIA_ELECTORAL,2013-01-01,,1:1,
+Juicio,EST_JUICIO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Otra,EST_OTRA,2013-01-01,,1:1,
+Preliminar,EST_PRELIMINAR,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Preparatoria,EST_PREPARATORIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Preparatorio,EST_PREPARATORIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Procedimiento Abreviado,EST_PROC_ABREVIADO,2013-01-01,,N:1,
+Procedimiento abreviado,EST_PROC_ABREVIADO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Rechazado,EST_RECHAZADO,2013-01-01,,N:1,
+Rechazo,EST_RECHAZADO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Remitido a la Vía Administrativa,EST_VIA_ADMINISTRATIVA,2013-01-01,,1:1,
+Remitido a la Vía Constitucional,EST_VIA_CONSTITUCIONAL,2013-01-01,,1:1,
+Remitido al Ministerio Público,EST_REMITIDO_MP,2013-01-01,,1:1,
+Salida Alternativa,EST_SALIDA_ALTERNATIVA,2013-01-01,,N:1,
+Salida Altternativa,EST_SALIDA_ALTERNATIVA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Salida alternativa,EST_SALIDA_ALTERNATIVA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Se desconoce,EST_DESCONOCIDO,2013-01-01,,N:1,
+Sentencia,EST_SENTENCIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Sobreseido,EST_SOBRESEIDO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Sobreseimiento,EST_SOBRESEIDO,2013-01-01,,N:1,
+Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,2013-01-01,,N:1,
+"Terminación anticipada, por ser el autor menor de edad",EST_TERMINACION_MENOR,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+sin datos,EST_DESCONOCIDO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md

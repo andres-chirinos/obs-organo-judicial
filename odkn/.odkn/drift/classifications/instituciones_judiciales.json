@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/instituciones_judiciales",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1681,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 19
+      },
+      "target_ref": "classifications/data/instituciones_judiciales.csv",
+      "target_sha256": "56bba39fb5495cf91574faefbfd337f4bf0efb62474a6cbf2a704834bdcf174f"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/feminicidios_microdatos_st",
+  "resources": [
+    {
+      "id": "feminicidios_microdatos_st_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/feminicidios_microdatos_st.csv",
+      "contract_ref": "datasets/feminicidios_microdatos_st.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 141380
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+anio,nivel_territorial,territorio_raw,codigo_ine_departamento,tipo_actuacion,actuaciones_realizadas,servidores_resp_disciplinaria,servidores_resp_penal,fuente_origen
+2021,departamento,Chuquisaca,01,auditoria_juridica,3,0,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,La Paz,02,auditoria_juridica,6,37,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Cochabamba,03,auditoria_juridica,1,10,1,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Oruro,04,auditoria_juridica,3,4,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Potosí,05,auditoria_juridica,5,0,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Tarija,06,auditoria_juridica,4,6,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Santa Cruz,07,auditoria_juridica,1,2,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Beni,08,auditoria_juridica,4,2,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Pando,09,auditoria_juridica,0,0,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,nacional,Oficina Nacional,,auditoria_juridica,1,10,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Chuquisaca,01,control_fiscalizacion,42,7,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,La Paz,02,control_fiscalizacion,252,58,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Cochabamba,03,control_fiscalizacion,89,8,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Oruro,04,control_fiscalizacion,15,0,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Potosí,05,control_fiscalizacion,16,0,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Tarija,06,control_fiscalizacion,45,16,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Santa Cruz,07,control_fiscalizacion,38,4,2,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Beni,08,control_fiscalizacion,20,6,2,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,departamento,Pando,09,control_fiscalizacion,44,5,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx
+2021,nacional,Oficina Nacional,,control_fiscalizacion,0,0,0,wdtable_28;2525_DATASET-AUDITORIAS.xlsx

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/rangos_etarios",
+  "resources": [
+    {
+      "id": "rangos_etarios_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/rangos_etarios.csv",
+      "contract_ref": "classifications/rangos_etarios.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

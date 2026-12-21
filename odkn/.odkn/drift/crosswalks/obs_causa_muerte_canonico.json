@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "crosswalks/obs_causa_muerte_canonico",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2902,
+        "checks": [
+          {
+            "affected_count": 0,
+            "rule_id": "crosswalk-integrity",
+            "severity": "info",
+            "status": "pass"
+          }
+        ],
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 38
+      },
+      "target_ref": "crosswalks/data/obs_causa_muerte_canonico.csv",
+      "target_sha256": "c1c9690edd54ec02cc7a6130cacfe9e65cc5b6761b96a4765ba5c9534f656d81"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

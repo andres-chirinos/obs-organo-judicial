@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/cargos_tcp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 678,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 14
+      },
+      "target_ref": "classifications/data/cargos_tcp.csv",
+      "target_sha256": "46b4893fec2a9ae72d628a3dc8a128433b804838307656d3e252586a398695c8"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

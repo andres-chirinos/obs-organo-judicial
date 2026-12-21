@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/rangos_etarios",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2645,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 34
+      },
+      "target_ref": "classifications/data/rangos_etarios.csv",
+      "target_sha256": "69682e6bbfdc2100047de87a55264086714aeeb18ae000d28c594f50f0355105"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

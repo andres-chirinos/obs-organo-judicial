@@ -1,0 +1,61 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario de capacitación (2016-2021).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Eje de medición: personal_capacitado, personal_en_funciones (desagregado por cargo en gráficos EJE/DATASET-EJE.xlsx), total_anual_capacitado y total_anual_en_funciones (resumen anual wdtable_29).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "personal_capacitado",
+          "personal_en_funciones",
+          "total_anual_capacitado",
+          "total_anual_en_funciones"
+        ]
+      }
+    },
+    {
+      "name": "cargo_judicial_raw",
+      "type": "string",
+      "description": "Denominación cruda del cargo judicial.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cargo_judicial_cod",
+      "type": "string",
+      "description": "Código canónico del cargo en EJE (o EJE_TOTAL para totales anuales wdtable_29).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Recuento entero no negativo de servidores judiciales capacitados o en funciones (reparados puntos de millar españoles '1.178' -> 1178 en wdtable_29).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Tabla wdtable_29 y gráficos/planilla EJE.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

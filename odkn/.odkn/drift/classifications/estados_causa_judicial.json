@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/estados_causa_judicial",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2368,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 32
+      },
+      "target_ref": "classifications/data/estados_causa_judicial.csv",
+      "target_sha256": "abfdf5b2a74219932b43a64940d661c04518e005cbd1f730f4cf69543c100b3c"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

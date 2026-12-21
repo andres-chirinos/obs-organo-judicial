@@ -1,0 +1,127 @@
+apiVersion: v3.0.2
+kind: DataContract
+id: urn:obs-oj:contract:feminicidios_microdatos_st
+version: 1.0.0
+status: active
+name: feminicidios_microdatos_st
+schema:
+- name: feminicidios_microdatos_st
+  logicalType: object
+  physicalType: table
+  physicalName: data/feminicidios_microdatos_st.csv
+  properties:
+  - name: anio
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Año del registro en API st/v1 (2013-2024).
+  - name: delito_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Etiqueta cruda del delito en st/v1.
+  - name: delito_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Código canónico de delito (FEMINICIDIO).
+  - name: sexo_victima_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Etiqueta cruda de sexo de la víctima.
+  - name: sexo_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Código demográfico estándar (SEXO:F, SEXO:U).
+  - name: edad_victima_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Etiqueta cruda de edad/rango etario.
+  - name: rango_etario_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código canónico en rangos_etarios.
+  - name: relacion_agresor_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Vínculo crudo víctima-agresor.
+  - name: relacion_agresor_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código canónico en relacion_agresor.
+  - name: numero_hijos_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Valor crudo de número de hijos.
+  - name: numero_hijos_num
+    logicalType: integer
+    physicalType: BIGINT
+    required: false
+    description: Número entero de hijos cuando es numérico.
+  - name: causa_muerte_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Causa de muerte cruda reportada en st/v1.
+  - name: causa_muerte_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código canónico en causas_muerte_violenta.
+  - name: departamento_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Departamento crudo (incluye 13 valores desplazados de 2024 preservados sin descarte).
+  - name: codigo_ine_departamento
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código INE-DPA departamental 01-09 (vacío en filas desplazadas en cuarentena 1:0).
+  - name: municipio_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Municipio crudo (incluye valores numéricos desplazados de 2013 en cuarentena).
+  - name: codigo_ine_municipio
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código INE-DPA municipal de 6 dígitos (vacío cuando no existe equivalencia exacta).
+  - name: estado_causa_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Estado procesal crudo de la causa.
+  - name: estado_causa_cod
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código canónico en estados_causa_judicial.
+  - name: cantidad
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Cantidad de casos agrupados en la combinación.
+  - name: es_registro_cuarentena
+    logicalType: boolean
+    physicalType: BOOLEAN
+    required: true
+    description: Indicador booleano de registro con defecto de desplazamiento o sin mapeo 1:0.
+  - name: motivo_cuarentena
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Clasificación del motivo de cuarentena.
+  - name: fuente_origen
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Endpoint origen (st/v1/obtener-dataset).

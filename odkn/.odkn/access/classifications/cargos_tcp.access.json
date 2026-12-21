@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/cargos_tcp",
+  "resources": [
+    {
+      "id": "cargos_tcp_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/cargos_tcp.csv",
+      "contract_ref": "classifications/cargos_tcp.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

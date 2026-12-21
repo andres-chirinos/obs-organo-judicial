@@ -1,0 +1,63 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año de corte del registro de personal TCP (2022).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cargo_tcp_raw",
+      "type": "string",
+      "description": "Denominación cruda del cargo en el TCP.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cargo_tcp_cod",
+      "type": "string",
+      "description": "Código canónico en cargos_tcp.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "sexo_raw",
+      "type": "string",
+      "description": "Etiqueta original de sexo (Mujeres, Varones).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "sexo_cod",
+      "type": "string",
+      "description": "Código demográfico estándar (SEXO:F, SEXO:M).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Número de servidores públicos en el cargo.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Planilla DATASET-TCP verificada.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

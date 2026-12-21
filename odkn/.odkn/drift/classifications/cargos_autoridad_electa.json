@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/cargos_autoridad_electa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 756,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 13
+      },
+      "target_ref": "classifications/data/cargos_autoridad_electa.csv",
+      "target_sha256": "6820e74f99f16a1faa9a201668b288394b8cc4fab4ddc491c2a182f33aa93bb9"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

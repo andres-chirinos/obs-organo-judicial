@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/capacitaciones_eje",
+  "resources": [
+    {
+      "id": "capacitaciones_eje_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/capacitaciones_eje.csv",
+      "contract_ref": "datasets/capacitaciones_eje.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

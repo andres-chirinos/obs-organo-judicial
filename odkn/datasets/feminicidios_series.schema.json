@@ -1,0 +1,67 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario del registro estadístico (2013-2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Eje de desagregación (total_nacional, departamento, municipio, estado_causa, etc.).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_raw",
+      "type": "string",
+      "description": "Etiqueta cruda publicada por el Observatorio.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_canonica",
+      "type": "string",
+      "description": "Código canónico armonizado (vacío si la categoría cruda está en cuarentena 1:0)."
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental de 2 dígitos con cero a la izquierda (01-09)."
+    },
+    {
+      "name": "codigo_ine_municipio",
+      "type": "string",
+      "description": "Código INE-DPA municipal de 6 dígitos DDPPMM con ceros a la izquierda."
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Número de casos/víctimas registrados.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Artefacto origen (wpDataChart, wdtable, xlsx).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "nota_corte",
+      "type": "string",
+      "description": "Fecha de corte o aclaración de serie temporal."
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

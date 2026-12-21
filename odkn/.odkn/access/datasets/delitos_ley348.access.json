@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/delitos_ley348",
+  "resources": [
+    {
+      "id": "delitos_ley348_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/delitos_ley348.csv",
+      "contract_ref": "datasets/delitos_ley348.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 632452
+    }
+  ]
+}

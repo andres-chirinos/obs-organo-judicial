@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/jurisprudencia_tsj_tcp",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 308887,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 1238
+      },
+      "target_ref": "datasets/data/jurisprudencia_tsj_tcp.csv",
+      "target_sha256": "a3e390f0daf817c3e9783e55c707af56ce024c4102da666ef3bfc40b756c0b2a"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

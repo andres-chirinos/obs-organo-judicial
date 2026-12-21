@@ -1,0 +1,39 @@
+source_code,target_code,valid_from,valid_to,cardinality,rule_ref
+Aborto,CAUSA_ABORTO,2013-01-01,,1:1,
+Agresión física,CAUSA_AGRESION_FISICA,2013-01-01,,1:1,
+Arma Blanca,CAUSA_ARMA_BLANCA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Arma blanca,CAUSA_ARMA_BLANCA,2013-01-01,,N:1,
+Arma de Fuego,CAUSA_ARMA_FUEGO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Arma de fuego,CAUSA_ARMA_FUEGO,2013-01-01,,N:1,
+Asfixia,CAUSA_ASFIXIA,2013-01-01,,N:1,
+Asfixia Mecánica,CAUSA_ASFIXIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Asfixia mecánica,CAUSA_ASFIXIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Asfixia secundaria,CAUSA_ASFIXIA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Ataque con ácido,CAUSA_ACIDO,2013-01-01,,1:1,
+Degollado,CAUSA_ARMA_BLANCA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Envenenamiento,CAUSA_ENVENENAMIENTO,2013-01-01,,N:1,
+Herida Punzocortante,CAUSA_ARMA_BLANCA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Intoxicación,CAUSA_INTOXICACION,2013-01-01,,1:1,
+Objeto punzocortante,CAUSA_ARMA_BLANCA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Organos fosforados,CAUSA_ENVENENAMIENTO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Otro,CAUSA_OTRO,2013-01-01,,1:1,
+Paro cardiaco,CAUSA_PARO_CARDIACO,2013-01-01,,1:1,
+Poli traumatismo,CAUSA_POLITRAUMA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Poli traumatismo - violación,CAUSA_POLITRAUMA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Policontusiones,CAUSA_POLITRAUMA,2013-01-01,,N:1,
+Por determinar,CAUSA_DESCONOCIDO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Quemaduras,CAUSA_QUEMADURAS,2013-01-01,,1:1,
+Se desconoce,CAUSA_DESCONOCIDO,2013-01-01,,N:1,
+Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Shok septico,CAUSA_SHOCK_SEPTICO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Shok séptico,CAUSA_SHOCK_SEPTICO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Sin determinar,CAUSA_DESCONOCIDO,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Trauma,CAUSA_TRAUMA,2013-01-01,,N:1,
+Trauma toraxico cerrado,CAUSA_TRAUMA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Traumatismo,CAUSA_TRAUMA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Traumatismo Craneoencefálico,CAUSA_TCE,2013-01-01,,N:1,
+Traumatismo abdominal,CAUSA_TRAUMA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Traumatismo craneo encefalico,CAUSA_TCE,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Traumatismo cráneo encefálico,CAUSA_TCE,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md
+Traumatismo toraxico cervical,CAUSA_TRAUMA,2013-01-01,,N:1,/rules/normalizacion_estados_y_causas.md

@@ -1,0 +1,71 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año del reporte de Trata y Tráfico Ley N° 263 (2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "periodo_corte",
+      "type": "string",
+      "description": "Intervalo de corte reportado (2026-01-01/2026-11-30).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "departamento_raw",
+      "type": "string",
+      "description": "Nombre crudo del departamento.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental 01-09.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "delito_raw",
+      "type": "string",
+      "description": "Denominación cruda del delito Ley N° 263.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "delito_cod",
+      "type": "string",
+      "description": "Código canónico en delitos_genero.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Número de denuncias registradas.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Identificador del gráfico wpDataChart origen.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

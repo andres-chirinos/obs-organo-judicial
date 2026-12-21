@@ -1,0 +1,57 @@
+apiVersion: v3.0.2
+kind: DataContract
+id: urn:obs-oj:contract:feminicidios_series
+version: 1.0.0
+status: active
+name: feminicidios_series
+schema:
+- name: feminicidios_series
+  logicalType: object
+  physicalType: table
+  physicalName: data/feminicidios_series.csv
+  properties:
+  - name: anio
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Año calendario del registro estadístico (2013-2026).
+  - name: dimension
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Eje de desagregación (total_nacional, departamento, municipio, estado_causa, etc.).
+  - name: categoria_raw
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Etiqueta cruda publicada por el Observatorio.
+  - name: categoria_canonica
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código canónico armonizado (vacío si la categoría cruda está en cuarentena 1:0).
+  - name: codigo_ine_departamento
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código INE-DPA departamental de 2 dígitos con cero a la izquierda (01-09).
+  - name: codigo_ine_municipio
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Código INE-DPA municipal de 6 dígitos DDPPMM con ceros a la izquierda.
+  - name: cantidad
+    logicalType: integer
+    physicalType: BIGINT
+    required: true
+    description: Número de casos/víctimas registrados.
+  - name: fuente_origen
+    logicalType: string
+    physicalType: VARCHAR
+    required: true
+    description: Artefacto origen (wpDataChart, wdtable, xlsx).
+  - name: nota_corte
+    logicalType: string
+    physicalType: VARCHAR
+    required: false
+    description: Fecha de corte o aclaración de serie temporal.

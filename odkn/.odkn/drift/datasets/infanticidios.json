@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/infanticidios",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 22945,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 382
+      },
+      "target_ref": "datasets/data/infanticidios.csv",
+      "target_sha256": "16e2a8ad7a07446d87d8d97f846eaa7f3dfe4a820ea2243160d505d323bc0477"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

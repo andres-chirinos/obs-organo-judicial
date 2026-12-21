@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "crosswalks/obs_relacion_agresor_a_obscd",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2016,
+        "checks": [
+          {
+            "affected_count": 0,
+            "rule_id": "crosswalk-integrity",
+            "severity": "info",
+            "status": "pass"
+          }
+        ],
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 24
+      },
+      "target_ref": "crosswalks/data/obs_relacion_agresor_a_obscd.csv",
+      "target_sha256": "0564db2a9edda76bdea25dbb63da8b44916cd47c40511fd5ef06ed1c5e9dfd71"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

@@ -1,0 +1,121 @@
+{
+  "fields": [
+    {
+      "name": "oficina_id",
+      "type": "string",
+      "description": "Identificador único de oficina o línea gratuita.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "table_id",
+      "type": "integer",
+      "description": "Identificador de Ninja Table de origen.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "institucion",
+      "type": "string",
+      "description": "Institución de atención (FELCV, MP, SEPDAVI, SEPDEP).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "institucion_code",
+      "type": "string",
+      "description": "Código canónico en instituciones_judiciales.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "tipo_registro",
+      "type": "string",
+      "description": "Tipo de punto de atención (oficina física o linea_gratuita).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "linea_gratuita",
+          "oficina"
+        ]
+      }
+    },
+    {
+      "name": "nombre_oficina_raw",
+      "type": "string",
+      "description": "Denominación cruda en Ninja Tables.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "nombre_oficina",
+      "type": "string",
+      "description": "Denominación normalizada del punto de atención.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "departamento",
+      "type": "string",
+      "description": "Departamento o cobertura Nacional.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA 01-09 (vacío únicamente en oficina_id=109 Nacional)."
+    },
+    {
+      "name": "municipio_raw",
+      "type": "string",
+      "description": "Municipio o localidad consignada."
+    },
+    {
+      "name": "codigo_ine_municipio",
+      "type": "string",
+      "description": "Código INE-DPA municipal de 6 dígitos."
+    },
+    {
+      "name": "direccion",
+      "type": "string",
+      "description": "Dirección física declarada."
+    },
+    {
+      "name": "telefono",
+      "type": "string",
+      "description": "Teléfono o línea gratuita de contacto."
+    },
+    {
+      "name": "whatsapp_url",
+      "type": "string",
+      "description": "Enlace de contacto WhatsApp cuando existe."
+    },
+    {
+      "name": "google_maps_url",
+      "type": "string",
+      "description": "URL de ubicación en Google Maps."
+    },
+    {
+      "name": "lat",
+      "type": "number",
+      "description": "Latitud decimal WGS84 extraída de Google Maps."
+    },
+    {
+      "name": "lon",
+      "type": "number",
+      "description": "Longitud decimal WGS84 extraída de Google Maps."
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

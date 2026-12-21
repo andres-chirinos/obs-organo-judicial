@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/feminicidios_microdatos_st",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 70690,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 482
+      },
+      "target_ref": "datasets/data/feminicidios_microdatos_st.csv",
+      "target_sha256": "fda85e87e1401b09381228664925296321134cd8161ba37161f41a752ec4f385"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

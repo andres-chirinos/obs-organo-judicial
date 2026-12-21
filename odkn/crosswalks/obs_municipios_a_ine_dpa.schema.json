@@ -1,0 +1,51 @@
+{
+  "fields": [
+    {
+      "name": "source_code",
+      "type": "string",
+      "description": "Código o etiqueta cruda de origen.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "target_code",
+      "type": "string",
+      "description": "Código canónico de destino (vacío exclusivamente cuando cardinality es 1:0)."
+    },
+    {
+      "name": "valid_from",
+      "type": "date",
+      "description": "Inicio inclusivo de vigencia de la correspondencia (ISO YYYY-MM-DD).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "valid_to",
+      "type": "date",
+      "description": "Fin exclusivo de vigencia (ISO YYYY-MM-DD; vacío si está abierta)."
+    },
+    {
+      "name": "cardinality",
+      "type": "string",
+      "description": "Cardinalidad determinista XKOS permitida (sin pesos 1:N inventados).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "1:1",
+          "N:1",
+          "1:0"
+        ]
+      }
+    },
+    {
+      "name": "rule_ref",
+      "type": "string",
+      "description": "Ruta relativa dentro del paquete hacia el concepto Rule justificativo."
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

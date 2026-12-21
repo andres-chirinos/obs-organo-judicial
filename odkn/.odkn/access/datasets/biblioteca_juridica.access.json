@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/biblioteca_juridica",
+  "resources": [
+    {
+      "id": "biblioteca_juridica_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/biblioteca_juridica.csv",
+      "contract_ref": "datasets/biblioteca_juridica.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 2069196
+    }
+  ]
+}

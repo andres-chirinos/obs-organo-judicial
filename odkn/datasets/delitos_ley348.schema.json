@@ -1,0 +1,92 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario de las denuncias (2013-2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "nivel_territorial",
+      "type": "string",
+      "description": "Nivel territorial: nacional o departamento (nunca sumar ambos niveles).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "departamento",
+          "nacional"
+        ]
+      }
+    },
+    {
+      "name": "territorio_raw",
+      "type": "string",
+      "description": "Nombre crudo de Bolivia o del departamento.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental 01-09 (vacío en filas de nivel nacional)."
+    },
+    {
+      "name": "delito_raw",
+      "type": "string",
+      "description": "Denominación cruda del delito Ley N° 348.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "delito_cod",
+      "type": "string",
+      "description": "Código canónico en delitos_genero.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "esquema_taxonomico",
+      "type": "string",
+      "description": "Versión taxonómica vigente (ley348_2013_2025 o ley348_2026).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "ley348_2013_2025",
+          "ley348_2026"
+        ]
+      }
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Número entero reparado de denuncias registradas.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fue_reparado",
+      "type": "boolean",
+      "description": "Verdadero si la celda fue corregida por reconciliación de sumas o decimales.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Gráfico o planilla de origen verificada.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "classifications/delitos_genero",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 3983,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 43
+      },
+      "target_ref": "classifications/data/delitos_genero.csv",
+      "target_sha256": "1a5d507208bf2078e0d4baf47a8954b5038c356b3b82aeb6ee1fc2e3f5154b33"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

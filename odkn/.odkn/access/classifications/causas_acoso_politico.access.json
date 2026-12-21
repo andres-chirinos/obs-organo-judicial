@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/causas_acoso_politico",
+  "resources": [
+    {
+      "id": "causas_acoso_politico_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/causas_acoso_politico.csv",
+      "contract_ref": "classifications/causas_acoso_politico.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

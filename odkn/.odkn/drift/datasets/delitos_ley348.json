@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/delitos_ley348",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 316226,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 2710
+      },
+      "target_ref": "datasets/data/delitos_ley348.csv",
+      "target_sha256": "91e68828a4b34c87d9fc4d28b3cb1b35cdf93fd7f5caf8aa5358e319eb6c6dde"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

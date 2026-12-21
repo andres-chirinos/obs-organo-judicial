@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "crosswalks/obs_edad_a_obscd",
+  "resources": [
+    {
+      "id": "obs_edad_a_obscd_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "crosswalks/data/obs_edad_a_obscd.csv",
+      "contract_ref": "crosswalks/obs_edad_a_obscd.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

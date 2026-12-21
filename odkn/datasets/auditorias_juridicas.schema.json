@@ -1,0 +1,84 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Gestión de auditorías jurídicas (2021).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "nivel_territorial",
+      "type": "string",
+      "description": "Nivel territorial: departamento o nacional (Oficina Nacional).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "departamento",
+          "nacional"
+        ]
+      }
+    },
+    {
+      "name": "territorio_raw",
+      "type": "string",
+      "description": "Departamento u Oficina Nacional.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA 01-09 (vacío en Oficina Nacional, mapeo 1:0)."
+    },
+    {
+      "name": "tipo_actuacion",
+      "type": "string",
+      "description": "Tipo de actuación desambiguado (auditoria_juridica o control_fiscalizacion).",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "auditoria_juridica",
+          "control_fiscalizacion"
+        ]
+      }
+    },
+    {
+      "name": "actuaciones_realizadas",
+      "type": "integer",
+      "description": "Cantidad de actuaciones ejecutadas.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "servidores_resp_disciplinaria",
+      "type": "integer",
+      "description": "Servidores judiciales con indicios de responsabilidad disciplinaria.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "servidores_resp_penal",
+      "type": "integer",
+      "description": "Servidores judiciales con indicios de responsabilidad penal.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Tabla wdtable_28 y planilla verificada.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

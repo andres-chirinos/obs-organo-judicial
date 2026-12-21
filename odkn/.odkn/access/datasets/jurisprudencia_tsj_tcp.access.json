@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/jurisprudencia_tsj_tcp",
+  "resources": [
+    {
+      "id": "jurisprudencia_tsj_tcp_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/jurisprudencia_tsj_tcp.csv",
+      "contract_ref": "datasets/jurisprudencia_tsj_tcp.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 617774
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/directorio_atencion",
+  "resources": [
+    {
+      "id": "directorio_atencion_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/directorio_atencion.csv",
+      "contract_ref": "datasets/directorio_atencion.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 89742
+    }
+  ]
+}

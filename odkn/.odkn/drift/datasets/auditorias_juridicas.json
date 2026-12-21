@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-21T02:52:43Z",
+  "concept_id": "datasets/auditorias_juridicas",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 2097,
+        "profiled_at": "2026-12-21T02:52:43Z",
+        "row_count": 20
+      },
+      "target_ref": "datasets/data/auditorias_juridicas.csv",
+      "target_sha256": "15416a84df84a0b29a895219ce4b86b330ae2e4de7ed88f60c4052bc7a915323"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

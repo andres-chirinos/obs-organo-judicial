@@ -1,0 +1,383 @@
+anio,dimension,categoria_raw,categoria_canonica,codigo_ine_departamento,cantidad,fuente_origen
+2024,causa_muerte,Arma blanca,CAUSA_ARMA_BLANCA,,2,wdtable_25
+2024,causa_muerte,Arma de fuego,CAUSA_ARMA_FUEGO,,1,wdtable_25
+2024,causa_muerte,Asfixia,CAUSA_ASFIXIA,,6,wdtable_25
+2024,causa_muerte,Intoxicación,CAUSA_INTOXICACION,,3,wdtable_25
+2024,causa_muerte,Otro,CAUSA_OTRO,,1,wdtable_25
+2024,causa_muerte,Quemaduras,CAUSA_QUEMADURAS,,0,wdtable_25
+2024,causa_muerte,Se desconoce,CAUSA_DESCONOCIDO,,22,wdtable_25
+2024,causa_muerte,Trauma,CAUSA_TRAUMA,,3,wdtable_25
+2025,causa_muerte,Arma blanca,CAUSA_ARMA_BLANCA,,0,wdtable_25
+2025,causa_muerte,Arma de fuego,CAUSA_ARMA_FUEGO,,1,wdtable_25
+2025,causa_muerte,Asfixia,CAUSA_ASFIXIA,,6,wdtable_25
+2025,causa_muerte,Intoxicación,CAUSA_INTOXICACION,,4,wdtable_25
+2025,causa_muerte,Otro,CAUSA_OTRO,,3,wdtable_25
+2025,causa_muerte,Quemaduras,CAUSA_QUEMADURAS,,0,wdtable_25
+2025,causa_muerte,Se desconoce,CAUSA_DESCONOCIDO,,0,wdtable_25
+2025,causa_muerte,Trauma,CAUSA_TRAUMA,,8,wdtable_25
+2026,causa_muerte,Arma blanca,CAUSA_ARMA_BLANCA,,2,wdtable_25
+2026,causa_muerte,Arma de fuego,CAUSA_ARMA_FUEGO,,1,wdtable_25
+2026,causa_muerte,Asfixia,CAUSA_ASFIXIA,,9,wdtable_25
+2026,causa_muerte,Intoxicación,CAUSA_INTOXICACION,,3,wdtable_25
+2026,causa_muerte,Otro,CAUSA_OTRO,,1,wdtable_25
+2026,causa_muerte,Quemaduras,CAUSA_QUEMADURAS,,0,wdtable_25
+2026,causa_muerte,Se desconoce,CAUSA_DESCONOCIDO,,0,wdtable_25
+2026,causa_muerte,Trauma,CAUSA_TRAUMA,,7,wdtable_25
+2014,departamento,Beni,Beni,08,0,wdtable_25
+2014,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_25
+2014,departamento,Cochabamba,Cochabamba,03,4,wdtable_25
+2014,departamento,La Paz,La Paz,02,13,wdtable_25
+2014,departamento,Oruro,Oruro,04,1,wdtable_25
+2014,departamento,Pando,Pando,09,0,wdtable_25
+2014,departamento,Potosí,Potosí,05,0,wdtable_25
+2014,departamento,Santa Cruz,Santa Cruz,07,3,wdtable_25
+2014,departamento,Tarija,Tarija,06,1,wdtable_25
+2015,departamento,Beni,Beni,08,1,wdtable_25
+2015,departamento,Chuquisaca,Chuquisaca,01,2,wdtable_25
+2015,departamento,Cochabamba,Cochabamba,03,3,wdtable_25
+2015,departamento,La Paz,La Paz,02,15,wdtable_25
+2015,departamento,Oruro,Oruro,04,1,wdtable_25
+2015,departamento,Pando,Pando,09,1,wdtable_25
+2015,departamento,Potosí,Potosí,05,3,wdtable_25
+2015,departamento,Santa Cruz,Santa Cruz,07,5,wdtable_25
+2015,departamento,Tarija,Tarija,06,1,wdtable_25
+2016,departamento,Beni,Beni,08,0,wdtable_25
+2016,departamento,Chuquisaca,Chuquisaca,01,3,wdtable_25
+2016,departamento,Cochabamba,Cochabamba,03,5,wdtable_25
+2016,departamento,La Paz,La Paz,02,17,wdtable_25
+2016,departamento,Oruro,Oruro,04,8,wdtable_25
+2016,departamento,Pando,Pando,09,0,wdtable_25
+2016,departamento,Potosí,Potosí,05,4,wdtable_25
+2016,departamento,Santa Cruz,Santa Cruz,07,9,wdtable_25
+2016,departamento,Tarija,Tarija,06,1,wdtable_25
+2017,departamento,Beni,Beni,08,1,wdtable_25
+2017,departamento,Chuquisaca,Chuquisaca,01,4,wdtable_25
+2017,departamento,Cochabamba,Cochabamba,03,16,wdtable_25
+2017,departamento,La Paz,La Paz,02,28,wdtable_25
+2017,departamento,Oruro,Oruro,04,5,wdtable_25
+2017,departamento,Pando,Pando,09,0,wdtable_25
+2017,departamento,Potosí,Potosí,05,2,wdtable_25
+2017,departamento,Santa Cruz,Santa Cruz,07,13,wdtable_25
+2017,departamento,Tarija,Tarija,06,3,wdtable_25
+2018,departamento,Beni,Beni,08,5,wdtable_25
+2018,departamento,Chuquisaca,Chuquisaca,01,6,wdtable_25
+2018,departamento,Cochabamba,Cochabamba,03,12,wdtable_25
+2018,departamento,La Paz,La Paz,02,33,wdtable_25
+2018,departamento,Oruro,Oruro,04,3,wdtable_25
+2018,departamento,Pando,Pando,09,1,wdtable_25
+2018,departamento,Potosí,Potosí,05,4,wdtable_25
+2018,departamento,Santa Cruz,Santa Cruz,07,14,wdtable_25
+2018,departamento,Tarija,Tarija,06,0,wdtable_25
+2019,departamento,Beni,Beni,08,5,wdtable_25
+2019,departamento,Chuquisaca,Chuquisaca,01,6,wdtable_25
+2019,departamento,Cochabamba,Cochabamba,03,10,wdtable_25
+2019,departamento,La Paz,La Paz,02,21,wdtable_25
+2019,departamento,Oruro,Oruro,04,3,wdtable_25
+2019,departamento,Pando,Pando,09,2,wdtable_25
+2019,departamento,Potosí,Potosí,05,4,wdtable_25
+2019,departamento,Santa Cruz,Santa Cruz,07,12,wdtable_25
+2019,departamento,Tarija,Tarija,06,3,wdtable_25
+2020,departamento,Beni,Beni,08,1,wdtable_25
+2020,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_25
+2020,departamento,Cochabamba,Cochabamba,03,11,wdtable_25
+2020,departamento,La Paz,La Paz,02,16,wdtable_25
+2020,departamento,Oruro,Oruro,04,9,wdtable_25
+2020,departamento,Pando,Pando,09,0,wdtable_25
+2020,departamento,Potosí,Potosí,05,5,wdtable_25
+2020,departamento,Santa Cruz,Santa Cruz,07,8,wdtable_25
+2020,departamento,Tarija,Tarija,06,0,wdtable_25
+2021,departamento,Beni,Beni,08,1,wdtable_25
+2021,departamento,Chuquisaca,Chuquisaca,01,8,wdtable_25
+2021,departamento,Cochabamba,Cochabamba,03,7,wdtable_25
+2021,departamento,La Paz,La Paz,02,14,wdtable_25
+2021,departamento,Oruro,Oruro,04,0,wdtable_25
+2021,departamento,Pando,Pando,09,0,wdtable_25
+2021,departamento,Potosí,Potosí,05,9,wdtable_25
+2021,departamento,Santa Cruz,Santa Cruz,07,5,wdtable_25
+2021,departamento,Tarija,Tarija,06,2,wdtable_25
+2022,departamento,Beni,Beni,08,0,wdtable_25
+2022,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_25
+2022,departamento,Cochabamba,Cochabamba,03,4,wdtable_25
+2022,departamento,La Paz,La Paz,02,17,wdtable_25
+2022,departamento,Oruro,Oruro,04,2,wdtable_25
+2022,departamento,Pando,Pando,09,0,wdtable_25
+2022,departamento,Potosí,Potosí,05,6,wdtable_25
+2022,departamento,Santa Cruz,Santa Cruz,07,6,wdtable_25
+2022,departamento,Tarija,Tarija,06,2,wdtable_25
+2023,departamento,Beni,Beni,08,1,wdtable_25
+2023,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_25
+2023,departamento,Cochabamba,Cochabamba,03,4,wdtable_25
+2023,departamento,La Paz,La Paz,02,6,wdtable_25
+2023,departamento,Oruro,Oruro,04,1,wdtable_25
+2023,departamento,Pando,Pando,09,0,wdtable_25
+2023,departamento,Potosí,Potosí,05,4,wdtable_25
+2023,departamento,Santa Cruz,Santa Cruz,07,8,wdtable_25
+2023,departamento,Tarija,Tarija,06,0,wdtable_25
+2024,departamento,Beni,Beni,08,3,wdtable_25
+2024,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_25
+2024,departamento,Cochabamba,Cochabamba,03,3,wdtable_25
+2024,departamento,La Paz,La Paz,02,18,wdtable_25
+2024,departamento,Oruro,Oruro,04,2,wdtable_25
+2024,departamento,Pando,Pando,09,0,wdtable_25
+2024,departamento,Potosí,Potosí,05,2,wdtable_25
+2024,departamento,Santa Cruz,Santa Cruz,07,9,wdtable_25
+2024,departamento,Tarija,Tarija,06,0,wdtable_25
+2025,departamento,Beni,Beni,08,0,wdtable_25
+2025,departamento,Chuquisaca,Chuquisaca,01,0,wdtable_25
+2025,departamento,Cochabamba,Cochabamba,03,5,wdtable_25
+2025,departamento,La Paz,La Paz,02,8,wdtable_25
+2025,departamento,Oruro,Oruro,04,3,wdtable_25
+2025,departamento,Pando,Pando,09,0,wdtable_25
+2025,departamento,Potosí,Potosí,05,0,wdtable_25
+2025,departamento,Santa Cruz,Santa Cruz,07,6,wdtable_25
+2025,departamento,Tarija,Tarija,06,0,wdtable_25
+2026,departamento,Beni,Beni,08,0,wdtable_25
+2026,departamento,Chuquisaca,Chuquisaca,01,2,wdtable_25
+2026,departamento,Cochabamba,Cochabamba,03,11,wdtable_25
+2026,departamento,La Paz,La Paz,02,2,wdtable_25
+2026,departamento,Oruro,Oruro,04,1,wdtable_25
+2026,departamento,Pando,Pando,09,1,wdtable_25
+2026,departamento,Potosí,Potosí,05,5,wdtable_25
+2026,departamento,Santa Cruz,Santa Cruz,07,5,wdtable_25
+2026,departamento,Tarija,Tarija,06,2,wdtable_25
+2014,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2014,estado_causa,Con Sentencia,EST_SENTENCIA,,23,wdtable_25
+2014,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2014,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2014,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2014,estado_causa,Etapa de Juicio,EST_JUICIO,,0,wdtable_25
+2014,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2014,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2014,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2014,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2014,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2014,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2015,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2015,estado_causa,Con Sentencia,EST_SENTENCIA,,30,wdtable_25
+2015,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2015,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2015,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2015,estado_causa,Etapa de Juicio,EST_JUICIO,,2,wdtable_25
+2015,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2015,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2015,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2015,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2015,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2015,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2016,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2016,estado_causa,Con Sentencia,EST_SENTENCIA,,41,wdtable_25
+2016,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2016,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2016,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2016,estado_causa,Etapa de Juicio,EST_JUICIO,,6,wdtable_25
+2016,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2016,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2016,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2016,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2016,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2016,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2017,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2017,estado_causa,Con Sentencia,EST_SENTENCIA,,63,wdtable_25
+2017,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2017,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,2,wdtable_25
+2017,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,1,wdtable_25
+2017,estado_causa,Etapa de Juicio,EST_JUICIO,,6,wdtable_25
+2017,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2017,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2017,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2017,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2017,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2017,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2018,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2018,estado_causa,Con Sentencia,EST_SENTENCIA,,64,wdtable_25
+2018,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2018,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,1,wdtable_25
+2018,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,1,wdtable_25
+2018,estado_causa,Etapa de Juicio,EST_JUICIO,,12,wdtable_25
+2018,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2018,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2018,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2018,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2018,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2018,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2019,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2019,estado_causa,Con Sentencia,EST_SENTENCIA,,63,wdtable_25
+2019,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2019,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2019,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2019,estado_causa,Etapa de Juicio,EST_JUICIO,,3,wdtable_25
+2019,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2019,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2019,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2019,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2019,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2019,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2020,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2020,estado_causa,Con Sentencia,EST_SENTENCIA,,20,wdtable_25
+2020,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2020,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2020,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2020,estado_causa,Etapa de Juicio,EST_JUICIO,,14,wdtable_25
+2020,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,0,wdtable_25
+2020,estado_causa,Otra,EST_OTRA,,17,wdtable_25
+2020,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2020,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2020,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2020,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2021,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2021,estado_causa,Con Sentencia,EST_SENTENCIA,,26,wdtable_25
+2021,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2021,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2021,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2021,estado_causa,Etapa de Juicio,EST_JUICIO,,3,wdtable_25
+2021,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,8,wdtable_25
+2021,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2021,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2021,estado_causa,Rechazado,EST_RECHAZADO,,8,wdtable_25
+2021,estado_causa,Sobreseido,EST_SOBRESEIDO,,1,wdtable_25
+2021,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2022,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2022,estado_causa,Con Sentencia,EST_SENTENCIA,,28,wdtable_25
+2022,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2022,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2022,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2022,estado_causa,Etapa de Juicio,EST_JUICIO,,2,wdtable_25
+2022,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,5,wdtable_25
+2022,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2022,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2022,estado_causa,Rechazado,EST_RECHAZADO,,3,wdtable_25
+2022,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2022,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2023,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2023,estado_causa,Con Sentencia,EST_SENTENCIA,,11,wdtable_25
+2023,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2023,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,0,wdtable_25
+2023,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,0,wdtable_25
+2023,estado_causa,Etapa de Juicio,EST_JUICIO,,6,wdtable_25
+2023,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,4,wdtable_25
+2023,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2023,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2023,estado_causa,Rechazado,EST_RECHAZADO,,4,wdtable_25
+2023,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2023,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2024,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2024,estado_causa,Con Sentencia,EST_SENTENCIA,,3,wdtable_25
+2024,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2024,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,6,wdtable_25
+2024,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,4,wdtable_25
+2024,estado_causa,Etapa de Juicio,EST_JUICIO,,0,wdtable_25
+2024,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,3,wdtable_25
+2024,estado_causa,Otra,EST_OTRA,,21,wdtable_25
+2024,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,1,wdtable_25
+2024,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2024,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2024,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2025,estado_causa,Apelaciones,EST_APELACIONES,,0,wdtable_25
+2025,estado_causa,Con Sentencia,EST_SENTENCIA,,1,wdtable_25
+2025,estado_causa,En Rebeldía,EST_REBELDIA,,0,wdtable_25
+2025,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,9,wdtable_25
+2025,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,3,wdtable_25
+2025,estado_causa,Etapa de Juicio,EST_JUICIO,,0,wdtable_25
+2025,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,5,wdtable_25
+2025,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2025,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,4,wdtable_25
+2025,estado_causa,Rechazado,EST_RECHAZADO,,0,wdtable_25
+2025,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2025,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2026,estado_causa,Apelaciones,EST_APELACIONES,,1,wdtable_25
+2026,estado_causa,Con Sentencia,EST_SENTENCIA,,5,wdtable_25
+2026,estado_causa,En Rebeldía,EST_REBELDIA,,1,wdtable_25
+2026,estado_causa,Etapa Preliminar,EST_PRELIMINAR,,2,wdtable_25
+2026,estado_causa,Etapa Preparatoria,EST_PREPARATORIA,,10,wdtable_25
+2026,estado_causa,Etapa de Juicio,EST_JUICIO,,2,wdtable_25
+2026,estado_causa,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,,1,wdtable_25
+2026,estado_causa,Otra,EST_OTRA,,0,wdtable_25
+2026,estado_causa,Procedimiento abreviado,EST_PROC_ABREVIADO,,0,wdtable_25
+2026,estado_causa,Rechazado,EST_RECHAZADO,,1,wdtable_25
+2026,estado_causa,Sobreseido,EST_SOBRESEIDO,,0,wdtable_25
+2026,estado_causa,Terminación anticipada por ser el autor menor de edad,EST_TERMINACION_MENOR,,0,wdtable_25
+2024,rango_etario,0-2,EDAD_INF_00_02,,9,wdtable_25
+2024,rango_etario,11_12,EDAD_INF_11_12,,0,wdtable_25
+2024,rango_etario,3_4,EDAD_INF_03_04,,3,wdtable_25
+2024,rango_etario,5_6,EDAD_INF_05_06,,3,wdtable_25
+2024,rango_etario,7_8,EDAD_INF_07_08,,1,wdtable_25
+2024,rango_etario,9_10,EDAD_INF_09_10,,1,wdtable_25
+2024,rango_etario,Otro,EDAD_INF_OTRO,,21,wdtable_25
+2025,rango_etario,0-2,EDAD_INF_00_02,,12,wdtable_25
+2025,rango_etario,11_12,EDAD_INF_11_12,,2,wdtable_25
+2025,rango_etario,3_4,EDAD_INF_03_04,,2,wdtable_25
+2025,rango_etario,5_6,EDAD_INF_05_06,,2,wdtable_25
+2025,rango_etario,7_8,EDAD_INF_07_08,,3,wdtable_25
+2025,rango_etario,9_10,EDAD_INF_09_10,,1,wdtable_25
+2025,rango_etario,Otro,EDAD_INF_OTRO,,0,wdtable_25
+2026,rango_etario,0-2,EDAD_INF_00_02,,13,wdtable_25
+2026,rango_etario,11_12,EDAD_INF_11_12,,2,wdtable_25
+2026,rango_etario,3_4,EDAD_INF_03_04,,3,wdtable_25
+2026,rango_etario,5_6,EDAD_INF_05_06,,2,wdtable_25
+2026,rango_etario,7_8,EDAD_INF_07_08,,2,wdtable_25
+2026,rango_etario,9_10,EDAD_INF_09_10,,1,wdtable_25
+2026,rango_etario,Otro,EDAD_INF_OTRO,,0,wdtable_25
+2024,relacion_agresor,Abuela/o,REL_ABUELO,,0,wdtable_25
+2024,relacion_agresor,Hermanastra/o,REL_HERMANASTRO,,1,wdtable_25
+2024,relacion_agresor,Madrastra,REL_MADRASTRA,,0,wdtable_25
+2024,relacion_agresor,Madrastra y Padre,REL_MADRASTRA_PADRE,,0,wdtable_25
+2024,relacion_agresor,Madre,REL_MADRE,,0,wdtable_25
+2024,relacion_agresor,Madre y Padre,REL_MADRE_PADRE,,0,wdtable_25
+2024,relacion_agresor,Otra,REL_OTRO,,27,wdtable_25
+2024,relacion_agresor,Padrastro,REL_PADRASTRO,,3,wdtable_25
+2024,relacion_agresor,Padrastro y Madre,REL_PADRASTRO_MADRE,,1,wdtable_25
+2024,relacion_agresor,Padre,REL_PADRE,,6,wdtable_25
+2024,relacion_agresor,Tía/o,REL_TIO,,0,wdtable_25
+2025,relacion_agresor,Abuela/o,REL_ABUELO,,0,wdtable_25
+2025,relacion_agresor,Hermanastra/o,REL_HERMANASTRO,,0,wdtable_25
+2025,relacion_agresor,Madrastra,REL_MADRASTRA,,0,wdtable_25
+2025,relacion_agresor,Madrastra y Padre,REL_MADRASTRA_PADRE,,0,wdtable_25
+2025,relacion_agresor,Madre,REL_MADRE,,5,wdtable_25
+2025,relacion_agresor,Madre y Padre,REL_MADRE_PADRE,,2,wdtable_25
+2025,relacion_agresor,Otra,REL_OTRO,,9,wdtable_25
+2025,relacion_agresor,Padrastro,REL_PADRASTRO,,2,wdtable_25
+2025,relacion_agresor,Padrastro y Madre,REL_PADRASTRO_MADRE,,2,wdtable_25
+2025,relacion_agresor,Padre,REL_PADRE,,1,wdtable_25
+2025,relacion_agresor,Tía/o,REL_TIO,,1,wdtable_25
+2026,relacion_agresor,Abuela/o,REL_ABUELO,,0,wdtable_25
+2026,relacion_agresor,Hermanastra/o,REL_HERMANASTRO,,0,wdtable_25
+2026,relacion_agresor,Madrastra,REL_MADRASTRA,,0,wdtable_25
+2026,relacion_agresor,Madrastra y Padre,REL_MADRASTRA_PADRE,,0,wdtable_25
+2026,relacion_agresor,Madre,REL_MADRE,,4,wdtable_25
+2026,relacion_agresor,Madre y Padre,REL_MADRE_PADRE,,1,wdtable_25
+2026,relacion_agresor,Otra,REL_OTRO,,5,wdtable_25
+2026,relacion_agresor,Padrastro,REL_PADRASTRO,,3,wdtable_25
+2026,relacion_agresor,Padrastro y Madre,REL_PADRASTRO_MADRE,,2,wdtable_25
+2026,relacion_agresor,Padre,REL_PADRE,,7,wdtable_25
+2026,relacion_agresor,Tía/o,REL_TIO,,1,wdtable_25
+2025,signos_violencia_sexual_dept,Beni,Beni,08,0,wdtable_25
+2025,signos_violencia_sexual_dept,Chuquisaca,Chuquisaca,01,0,wdtable_25
+2025,signos_violencia_sexual_dept,Cochabamba,Cochabamba,03,1,wdtable_25
+2025,signos_violencia_sexual_dept,La Paz,La Paz,02,0,wdtable_25
+2025,signos_violencia_sexual_dept,Oruro,Oruro,04,0,wdtable_25
+2025,signos_violencia_sexual_dept,Pando,Pando,09,0,wdtable_25
+2025,signos_violencia_sexual_dept,Potosí,Potosí,05,0,wdtable_25
+2025,signos_violencia_sexual_dept,Santa Cruz,Santa Cruz,07,1,wdtable_25
+2025,signos_violencia_sexual_dept,Tarija,Tarija,06,0,wdtable_25
+2026,signos_violencia_sexual_dept,Beni,Beni,08,0,wdtable_25
+2026,signos_violencia_sexual_dept,Chuquisaca,Chuquisaca,01,0,wdtable_25
+2026,signos_violencia_sexual_dept,Cochabamba,Cochabamba,03,2,wdtable_25
+2026,signos_violencia_sexual_dept,La Paz,La Paz,02,1,wdtable_25
+2026,signos_violencia_sexual_dept,Oruro,Oruro,04,0,wdtable_25
+2026,signos_violencia_sexual_dept,Pando,Pando,09,0,wdtable_25
+2026,signos_violencia_sexual_dept,Potosí,Potosí,05,0,wdtable_25
+2026,signos_violencia_sexual_dept,Santa Cruz,Santa Cruz,07,1,wdtable_25
+2026,signos_violencia_sexual_dept,Tarija,Tarija,06,0,wdtable_25
+2014,total_nacional,Bolivia,Bolivia,,23,wdtable_7;wpDataChart_205
+2015,total_nacional,Bolivia,Bolivia,,32,wdtable_7;wpDataChart_205
+2016,total_nacional,Bolivia,Bolivia,,47,wdtable_7;wpDataChart_205
+2017,total_nacional,Bolivia,Bolivia,,72,wdtable_7;wpDataChart_205
+2018,total_nacional,Bolivia,Bolivia,,78,wdtable_7;wpDataChart_205
+2019,total_nacional,Bolivia,Bolivia,,66,wdtable_7;wpDataChart_205
+2020,total_nacional,Bolivia,Bolivia,,51,wdtable_7;wpDataChart_205
+2021,total_nacional,Bolivia,Bolivia,,46,wdtable_7;wpDataChart_205
+2022,total_nacional,Bolivia,Bolivia,,38,wdtable_7;wpDataChart_205
+2023,total_nacional,Bolivia,Bolivia,,25,wdtable_7;wpDataChart_205
+2024,total_nacional,Bolivia,Bolivia,,38,wdtable_7;wpDataChart_205
+2025,total_nacional,Bolivia,Bolivia,,29,wdtable_7;wpDataChart_205
+2026,total_nacional,Bolivia,Bolivia,,29,wdtable_7;wpDataChart_205

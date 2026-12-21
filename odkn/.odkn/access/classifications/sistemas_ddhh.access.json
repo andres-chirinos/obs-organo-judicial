@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "classifications/sistemas_ddhh",
+  "resources": [
+    {
+      "id": "sistemas_ddhh_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/data/sistemas_ddhh.csv",
+      "contract_ref": "classifications/sistemas_ddhh.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 65536
+    }
+  ]
+}

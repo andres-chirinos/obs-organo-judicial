@@ -1,0 +1,151 @@
+{
+  "fields": [
+    {
+      "name": "record_id",
+      "type": "string",
+      "description": "Identificador único compuesto del registro.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    },
+    {
+      "name": "biblioteca",
+      "type": "string",
+      "description": "Colección documental (normas, jurisprudencia, jurisprudencia_relevante, recomendaciones).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "id_biblioteca",
+      "type": "string",
+      "description": "Identificador interno publicado por cont/v1.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "subcategoria",
+      "type": "string",
+      "description": "Ámbito geográfico o institucional de la colección.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "titulo",
+      "type": "string",
+      "description": "Título normalizado NFC del documento jurídico.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "tipo_norma",
+      "type": "string",
+      "description": "Clasificación de norma (Específica o General)."
+    },
+    {
+      "name": "tema",
+      "type": "string",
+      "description": "Etiqueta temática original."
+    },
+    {
+      "name": "tema_code",
+      "type": "string",
+      "description": "Código canónico en materias_juridicas."
+    },
+    {
+      "name": "subtema",
+      "type": "string",
+      "description": "Subtema jurídico asignado."
+    },
+    {
+      "name": "sistema_ddhh",
+      "type": "string",
+      "description": "Sistema de protección de derechos humanos."
+    },
+    {
+      "name": "sistema_ddhh_code",
+      "type": "string",
+      "description": "Código canónico en sistemas_ddhh."
+    },
+    {
+      "name": "comite",
+      "type": "string",
+      "description": "Comité u órgano internacional emisor."
+    },
+    {
+      "name": "comite_code",
+      "type": "string",
+      "description": "Código canónico del comité en sistemas_ddhh."
+    },
+    {
+      "name": "pais",
+      "type": "string",
+      "description": "País de origen de la norma o resolución."
+    },
+    {
+      "name": "tribunal",
+      "type": "string",
+      "description": "Tribunal emisor cuando corresponde."
+    },
+    {
+      "name": "organo",
+      "type": "string",
+      "description": "Órgano emisor de la resolución o norma."
+    },
+    {
+      "name": "nro_sentencia",
+      "type": "string",
+      "description": "Número o código de sentencia."
+    },
+    {
+      "name": "fecha",
+      "type": "date",
+      "description": "Fecha ISO YYYY-MM-DD de emisión cuando consta."
+    },
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario extraído del registro."
+    },
+    {
+      "name": "resumen",
+      "type": "string",
+      "description": "Resumen analítico del documento."
+    },
+    {
+      "name": "texto_extracto",
+      "type": "string",
+      "description": "Extracto textual saneado sin IPI ni prefijos."
+    },
+    {
+      "name": "pdf_url",
+      "type": "string",
+      "description": "URL directa verificada del PDF principal."
+    },
+    {
+      "name": "pdf_urls_all",
+      "type": "string",
+      "description": "Lista de URLs directas asociadas al registro."
+    },
+    {
+      "name": "pdf_count",
+      "type": "integer",
+      "description": "Número de archivos PDF enlazados.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "archivo_nombre",
+      "type": "string",
+      "description": "Nombre del archivo PDF principal."
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/feminicidios_series",
+  "resources": [
+    {
+      "id": "feminicidios_series_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/feminicidios_series.csv",
+      "contract_ref": "datasets/feminicidios_series.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 136420
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "fields": [
+    {
+      "name": "institucion",
+      "type": "string",
+      "description": "Tribunal emisor (TSJ o TCP).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "institucion_code",
+      "type": "string",
+      "description": "Código canónico en instituciones_judiciales.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "coleccion",
+      "type": "string",
+      "description": "Colección documental del portal /jurisprudencia-2/.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año de la resolución (2021-2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "departamento_raw",
+      "type": "string",
+      "description": "Etiqueta original del departamento.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "departamento",
+      "type": "string",
+      "description": "Nombre canónico del departamento.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental 01-09.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "sala",
+      "type": "string",
+      "description": "Sala especializada del TSJ (vacío en TCP)."
+    },
+    {
+      "name": "codigo_resolucion",
+      "type": "string",
+      "description": "Código de auto supremo o sentencia constitucional.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "archivo_nombre",
+      "type": "string",
+      "description": "Nombre del archivo PDF indexado.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "tamano_etiqueta",
+      "type": "string",
+      "description": "Tamaño publicado en el directorio del portal.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "pdf_url",
+      "type": "string",
+      "description": "URL directa única verificada del PDF.",
+      "constraints": {
+        "required": true,
+        "unique": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

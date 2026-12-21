@@ -1,0 +1,60 @@
+{
+  "fields": [
+    {
+      "name": "anio",
+      "type": "integer",
+      "description": "Año calendario del registro (2014-2026).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "dimension",
+      "type": "string",
+      "description": "Eje de desagregación del tablero de infanticidio.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_raw",
+      "type": "string",
+      "description": "Etiqueta original publicada.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "categoria_canonica",
+      "type": "string",
+      "description": "Código canónico homologado.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "codigo_ine_departamento",
+      "type": "string",
+      "description": "Código INE-DPA departamental 01-09 cuando aplica desagregación territorial."
+    },
+    {
+      "name": "cantidad",
+      "type": "integer",
+      "description": "Número entero de casos de infanticidio.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "fuente_origen",
+      "type": "string",
+      "description": "Tabla horizontal segmentada o gráfico fuente.",
+      "constraints": {
+        "required": true
+      }
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

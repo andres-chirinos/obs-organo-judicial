@@ -1,0 +1,18 @@
+{
+  "schema_version": "0.4",
+  "concept_id": "datasets/concurso_sentencias",
+  "resources": [
+    {
+      "id": "concurso_sentencias_csv",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/data/concurso_sentencias.csv",
+      "contract_ref": "datasets/concurso_sentencias.schema.json",
+      "connector_id": "duckdb-csv",
+      "capabilities": [
+        "csv-read",
+        "sql-query"
+      ],
+      "max_bytes_hint": 578920
+    }
+  ]
+}
