@@ -1,0 +1,357 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
+import KpiGrid, { type KpiItem } from '../../components/KpiGrid.astro';
+
+function readDataJson(filename: string) {
+  const fromMeta = fileURLToPath(
+    new URL(`../../../public/data/${filename}`, import.meta.url),
+  );
+  const target = fs.existsSync(fromMeta)
+    ? fromMeta
+    : path.resolve(process.cwd(), 'public/data', filename);
+  return JSON.parse(fs.readFileSync(target, 'utf8'));
+}
+
+const manifest = readDataJson('manifest.json');
+const datasets = (Array.isArray(manifest.tables) ? manifest.tables : []).filter(
+  (t: any) => t.category === 'dataset',
+);
+
+const FRIENDLY_NAMES: Record<string, { title: string; group: 'estadisticas' | 'documentos' | 'directorio' }> = {
+  delitos_ley348: { title: 'Violencia de género (Ley 348)', group: 'estadisticas' },
+  feminicidios_series: { title: 'Feminicidios', group: 'estadisticas' },
+  huerfanos_feminicidio: { title: 'Huérfanos por feminicidio', group: 'estadisticas' },
+  feminicidios_microdatos_st: { title: 'Detalle de feminicidios', group: 'estadisticas' },
+  infanticidios: { title: 'Infanticidios', group: 'estadisticas' },
+  acoso_politico: { title: 'Acoso político', group: 'estadisticas' },
+  trata_y_trafico: { title: 'Trata y tráfico', group: 'estadisticas' },
+  auditorias_juridicas: { title: 'Auditorías judiciales', group: 'estadisticas' },
+  capacitaciones_eje: { title: 'Capacitaciones', group: 'estadisticas' },
+  personal_tcp: { title: 'Personal del Tribunal Constitucional', group: 'estadisticas' },
+  biblioteca_juridica: { title: 'Biblioteca jurídica', group: 'documentos' },
+  jurisprudencia_tsj_tcp: { title: 'Jurisprudencia', group: 'documentos' },
+  publicaciones_dlp: { title: 'Publicaciones', group: 'documentos' },
+  concurso_sentencias: { title: 'Sentencias premiadas', group: 'documentos' },
+  directorio_atencion: { title: 'Oficinas de atención', group: 'directorio' },
+};
+
+const statsTables = datasets.filter((t: any) => FRIENDLY_NAMES[t.id]?.group === 'estadisticas');
+const docTables = datasets.filter((t: any) => FRIENDLY_NAMES[t.id]?.group === 'documentos');
+const dirTables = datasets.filter((t: any) => FRIENDLY_NAMES[t.id]?.group === 'directorio');
+
+const totalRows = datasets.reduce((acc: number, t: any) => acc + (Number(t.rows) || 0), 0);
+const fmt = (n: number) => Math.round(n).toLocaleString('es-BO');
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const dialogAttrs = { closedby: 'any' } as Record<string, string>;
+
+const defaultTable =
+  datasets.find((t: any) => t.id === 'delitos_ley348') || datasets[0];
+
+const kpiItems: KpiItem[] = [
+  {
+    label: 'Tablas',
+    value: fmt(datasets.length),
+    note: `${statsTables.length} estadísticas · ${docTables.length} documentales · ${dirTables.length} directorio`,
+    tone: 'ok',
+  },
+  {
+    label: 'Registros',
+    value: fmt(totalRows),
+    note: 'Filas disponibles para consulta',
+    tone: 'neutral',
+  },
+  {
+    label: 'Periodo',
+    value: '2013–2026',
+    note: 'Serie histórica nacional',
+    tone: 'neutral',
+  },
+  {
+    label: 'Acceso',
+    value: 'Abierto',
+    note: 'Consulta y descarga directa',
+    tone: 'ok',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Datos"
+  eyebrow="Consulta abierta"
+  subtitle="Explora, filtra, visualiza y descarga los registros temáticos del Observatorio."
+  sourceLabel={`${fmt(datasets.length)} tablas · ${fmt(totalRows)} registros`}
+  description="Explorador de datos del Observatorio de Justicia y Género del Órgano Judicial de Bolivia."
+  activeRoute="/datos/"
+>
+  <div id="datos-app" data-testid="page-datos">
+    <KpiGrid items={kpiItems} ariaLabel="Resumen de datos" />
+
+    <section class="panel" aria-labelledby="datos-table-heading">
+      <div class="panel-header">
+        <h2 id="datos-table-heading">Tabla</h2>
+      </div>
+
+      <div
+        id="datos-category-tabs"
+        class="tab-bar"
+        role="tablist"
+        aria-label="Grupos"
+        data-testid="datos-category-tabs"
+      >
+        <button
+          type="button"
+          class="tab-btn active"
+          role="tab"
+          aria-selected="true"
+          data-category="all"
+        >
+          Todos <span class="tab-count">{datasets.length}</span>
+        </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-category="estadisticas"
+        >
+          Estadísticas <span class="tab-count">{statsTables.length}</span>
+        </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-category="documentos"
+        >
+          Documentos <span class="tab-count">{docTables.length}</span>
+        </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          aria-selected="false"
+          data-category="directorio"
+        >
+          Directorio <span class="tab-count">{dirTables.length}</span>
+        </button>
+      </div>
+
+      <div class="ojs-controls">
+        <div class="ojs-control-slot wide">
+          <label for="datos-table-select">Tema</label>
+          <select id="datos-table-select" data-testid="datos-table-select">
+            {
+              datasets.map((t: any) => (
+                <option value={t.id} selected={t.id === defaultTable?.id}>
+                  {FRIENDLY_NAMES[t.id]?.title || t.title} ({fmt(t.rows)})
+                </option>
+              ))
+            }
+          </select>
+        </div>
+
+        <div class="ojs-control-slot wide">
+          <label for="datos-search-input">Buscar</label>
+          <input
+            id="datos-search-input"
+            type="search"
+            placeholder="Filtrar por texto, departamento, delito o año…"
+            autocomplete="off"
+            data-testid="datos-search-input"
+          />
+        </div>
+
+        <div class="datos-actions-slot">
+          <button
+            type="button"
+            id="datos-export-csv"
+            class="btn-action primary"
+            data-testid="datos-export-csv"
+          >
+            Descargar
+          </button>
+          <a
+            id="datos-download-full"
+            class="btn-download"
+            data-testid="datos-download-full"
+            href={`${base}data/${defaultTable?.path || 'datasets/delitos_ley348.csv'}`}
+            download={`${defaultTable?.id || 'delitos_ley348'}.csv`}
+          >
+            Completo ↓
+          </a>
+        </div>
+      </div>
+
+      <div
+        id="datos-facets"
+        class="ojs-controls datos-facets"
+        aria-label="Filtros"
+        hidden
+      >
+      </div>
+
+      <div id="datos-notice" class="datos-notice" role="status" hidden></div>
+
+      <div
+        id="datos-status"
+        class="ojs-status"
+        role="status"
+        data-testid="datos-status"
+      >
+        Cargando…
+      </div>
+
+      <details class="table-drawer datos-col-drawer" id="datos-columns-drawer">
+        <summary>
+          Columnas (<span id="datos-col-count">0</span>)
+        </summary>
+        <div class="table-drawer-body">
+          <div class="datos-col-toolbar">
+            <button type="button" id="datos-cols-all" class="btn-action">
+              Todas
+            </button>
+            <button type="button" id="datos-cols-essential" class="btn-action">
+              Principales
+            </button>
+          </div>
+          <div id="datos-col-list" class="datos-col-list"></div>
+        </div>
+      </details>
+
+      <div id="datos-table-container" data-testid="datos-table-container"></div>
+      <div id="datos-pagination" class="pagination-bar"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="datos-chart-heading">
+      <div class="panel-header">
+        <h2 id="datos-chart-heading">Gráfico</h2>
+        <span id="datos-chart-badge" class="badge">Cargando…</span>
+      </div>
+      <p id="datos-chart-desc" class="panel-desc">
+        Visualización generada con los registros filtrados.
+      </p>
+      <div
+        id="datos-chart-container"
+        class="ojs-chart"
+        data-testid="datos-chart-container"
+      >
+      </div>
+    </section>
+
+    <dialog
+      id="row-detail-dialog"
+      class="inst-dialog"
+      aria-labelledby="row-detail-title"
+      data-testid="row-detail-dialog"
+      {...dialogAttrs}
+    >
+      <div class="inst-dialog-header">
+        <h2 id="row-detail-title" class="inst-dialog-title">Registro</h2>
+        <button
+          type="button"
+          class="inst-dialog-close"
+          data-dialog-close
+          aria-label="Cerrar"
+        >
+          Cerrar
+        </button>
+      </div>
+      <div class="inst-dialog-body">
+        <dl id="row-detail-dl" class="detail-dl"></dl>
+      </div>
+      <div class="inst-dialog-footer">
+        <button type="button" class="btn-action primary" data-dialog-close>
+          Cerrar
+        </button>
+      </div>
+    </dialog>
+  </div>
+</InstitutionalLayout>
+
+<script>
+  import { mountDatosExplorer } from '../../ojs/datos.ojs.js';
+
+  void mountDatosExplorer();
+</script>
+
+<style>
+  #datos-app :global(.datos-actions-slot) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    flex: 0 1 auto;
+  }
+
+  #datos-app :global(.datos-facets) {
+    padding-top: 4px;
+  }
+
+  #datos-app :global(.datos-reset-slot) {
+    display: flex;
+    align-items: flex-end;
+    flex: 0 0 auto;
+  }
+
+  #datos-app :global(.datos-notice) {
+    margin: 0 0 12px;
+    padding: 9px 12px;
+    border-radius: var(--radius);
+    background: var(--surface-subtle);
+    border-left: 3px solid var(--accent-warm);
+    color: var(--ink-muted);
+    font-size: 0.82rem;
+  }
+
+  #datos-app :global(.datos-col-drawer) {
+    margin: 0 0 12px;
+  }
+
+  #datos-app :global(.datos-col-toolbar) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  #datos-app :global(.datos-col-list) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  #datos-app :global(.datos-col-chip) {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 9px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  #datos-app :global(.datos-col-chip:hover) {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+
+  #datos-app :global(.datos-clickable-row) {
+    cursor: pointer;
+  }
+
+  #datos-app :global(.datos-row-btn) {
+    padding: 3px 9px;
+    font-size: 0.76rem;
+    height: auto;
+  }
+</style>

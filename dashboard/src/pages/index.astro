@@ -1,0 +1,176 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import InstitutionalLayout from '../layouts/InstitutionalLayout.astro';
+import KpiGrid, { type KpiItem } from '../components/KpiGrid.astro';
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+function readDataJson(filename: string) {
+  const fromMeta = fileURLToPath(
+    new URL(`../../public/data/${filename}`, import.meta.url),
+  );
+  const target = fs.existsSync(fromMeta)
+    ? fromMeta
+    : path.resolve(process.cwd(), 'public/data', filename);
+  return JSON.parse(fs.readFileSync(target, 'utf8'));
+}
+
+const summary = readDataJson('summary.json');
+const kpis = summary.kpis;
+const catalog = summary.datasets_catalog as Array<{
+  id: string;
+  title: string;
+  rows: number;
+  temporal_range: string;
+}>;
+
+const FRIENDLY_NAMES: Record<string, { title: string; area: string }> = {
+  delitos_ley348: { title: 'Violencia de género (Ley 348)', area: 'Estadísticas' },
+  feminicidios_series: { title: 'Feminicidios', area: 'Estadísticas' },
+  huerfanos_feminicidio: { title: 'Huérfanos por feminicidio', area: 'Estadísticas' },
+  feminicidios_microdatos_st: { title: 'Detalle de feminicidios', area: 'Estadísticas' },
+  infanticidios: { title: 'Infanticidios', area: 'Estadísticas' },
+  acoso_politico: { title: 'Acoso político', area: 'Estadísticas' },
+  trata_y_trafico: { title: 'Trata y tráfico', area: 'Estadísticas' },
+  auditorias_juridicas: { title: 'Auditorías judiciales', area: 'Gestión' },
+  capacitaciones_eje: { title: 'Capacitaciones', area: 'Gestión' },
+  personal_tcp: { title: 'Personal del Tribunal Constitucional', area: 'Gestión' },
+  biblioteca_juridica: { title: 'Biblioteca jurídica', area: 'Documentos' },
+  jurisprudencia_tsj_tcp: { title: 'Jurisprudencia', area: 'Documentos' },
+  publicaciones_dlp: { title: 'Publicaciones', area: 'Documentos' },
+  concurso_sentencias: { title: 'Sentencias premiadas', area: 'Documentos' },
+  directorio_atencion: { title: 'Oficinas de atención', area: 'Directorio' },
+};
+
+const fmt = (n: number) => Math.round(n).toLocaleString('es-BO');
+
+const kpiItems: KpiItem[] = [
+  {
+    label: 'Denuncias',
+    value: fmt(kpis.ley348_total_cases),
+    note: 'Violencia de género (2013–2026)',
+    tone: 'neutral',
+  },
+  {
+    label: 'Feminicidios',
+    value: fmt(kpis.feminicidios_total),
+    note: 'Casos registrados (2013–2026)',
+    tone: 'danger',
+  },
+  {
+    label: 'Infanticidios',
+    value: fmt(kpis.infanticidios_total),
+    note: `${fmt(kpis.huerfanos_total)} niñas y niños huérfanos`,
+    tone: 'warn',
+  },
+  {
+    label: 'Atención',
+    value: fmt(kpis.directorio_total),
+    note: `Oficinas y líneas · ${fmt(kpis.tier2_documents_total)} documentos`,
+    tone: 'ok',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Resumen"
+  eyebrow="Órgano Judicial · Bolivia"
+  subtitle="Panorama nacional de violencia de género, atención a víctimas y registros del Órgano Judicial."
+  sourceLabel="Órgano Judicial · 2013–2026"
+  description="Panorama nacional del Observatorio de Justicia y Género del Órgano Judicial de Bolivia."
+  activeRoute="/"
+>
+  <div data-testid="page-resumen" id="resumen-root">
+    <KpiGrid items={kpiItems} ariaLabel="Resumen nacional" />
+
+    <section class="panel" aria-labelledby="ov-evo-title">
+      <div class="panel-header">
+        <h2 id="ov-evo-title">Evolución</h2>
+        <a class="btn-action" href={`${base}indicadores/`}>Indicadores →</a>
+      </div>
+      <p class="panel-desc">Casos registrados por año a nivel nacional.</p>
+      <div class="ojs-controls">
+        <div class="ojs-control-slot wide" id="ov-evo-series"></div>
+        <div class="ojs-control-slot" id="ov-evo-window"></div>
+      </div>
+      <div class="ojs-status" id="ov-evo-status">Cargando…</div>
+      <div class="ojs-chart" id="ov-evo-chart"></div>
+    </section>
+
+    <div class="grid-2">
+      <section class="panel" aria-labelledby="ov-map-title">
+        <div class="panel-header">
+          <h2 id="ov-map-title">Mapa</h2>
+          <a class="btn-action" href={`${base}territorio/`}>Territorio →</a>
+        </div>
+        <p class="panel-desc">Distribución por departamento en todo el país.</p>
+        <div class="ojs-controls">
+          <div class="ojs-control-slot wide" id="ov-dept-metric"></div>
+        </div>
+        <div class="ojs-chart" id="ov-map-chart"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="ov-dept-title">
+        <div class="panel-header">
+          <h2 id="ov-dept-title">Departamentos</h2>
+        </div>
+        <p class="panel-desc">Comparación entre los nueve departamentos.</p>
+        <div class="ojs-status" id="ov-dept-status">Cargando…</div>
+        <div class="ojs-chart" id="ov-dept-chart"></div>
+      </section>
+    </div>
+
+    <section class="panel" aria-labelledby="ov-catalog-title">
+      <div class="panel-header">
+        <h2 id="ov-catalog-title">Registros</h2>
+        <a class="btn-action primary" href={`${base}datos/`}>Explorar →</a>
+      </div>
+      <p class="panel-desc">
+        Acceso directo a cada tabla temática para buscar, filtrar y descargar los datos.
+      </p>
+      <div class="obs-table-wrap" tabindex="0" role="region" aria-labelledby="ov-catalog-title">
+        <table class="obs-table">
+          <thead>
+            <tr>
+              <th>Tema</th>
+              <th>Área</th>
+              <th>Periodo</th>
+              <th class="is-num">Registros</th>
+              <th class="is-num">Acceso</th>
+            </tr>
+          </thead>
+          <tbody>
+            {catalog.map((ds) => {
+              const friendly = FRIENDLY_NAMES[ds.id] || { title: ds.title, area: 'Datos' };
+              return (
+                <tr>
+                  <td>
+                    <a
+                      class="obs-table-link"
+                      href={`${base}datos/?table=${encodeURIComponent(ds.id)}`}
+                    >
+                      {friendly.title}
+                    </a>
+                  </td>
+                  <td>{friendly.area}</td>
+                  <td>{ds.temporal_range || '—'}</td>
+                  <td class="is-num">{fmt(ds.rows)}</td>
+                  <td class="is-num">
+                    <a href={`${base}datos/?table=${encodeURIComponent(ds.id)}`}>Ver →</a>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</InstitutionalLayout>
+
+<script>
+  import '../ojs/overview.ojs.js';
+</script>

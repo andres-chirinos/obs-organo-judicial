@@ -1,0 +1,221 @@
+---
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import InstitutionalLayout from '../../layouts/InstitutionalLayout.astro';
+import KpiGrid, { type KpiItem } from '../../components/KpiGrid.astro';
+
+const rawBase = import.meta.env.BASE_URL || '/';
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
+function resolveDashboardFile(relFromDashboardRoot: string) {
+  const fromMeta = fileURLToPath(
+    new URL(`../../../${relFromDashboardRoot}`, import.meta.url),
+  );
+  return fs.existsSync(fromMeta)
+    ? fromMeta
+    : path.resolve(process.cwd(), relFromDashboardRoot);
+}
+
+const summary = JSON.parse(fs.readFileSync(resolveDashboardFile('public/data/summary.json'), 'utf8'));
+const kpis = summary.kpis;
+const boliviaDeptos = JSON.parse(
+  fs.readFileSync(resolveDashboardFile('src/data/bolivia-deptos.json'), 'utf8'),
+);
+const deptCount = Array.isArray(boliviaDeptos.features) ? boliviaDeptos.features.length : 9;
+
+const compJson = JSON.parse(
+  fs.readFileSync(resolveDashboardFile('public/data/computations.json'), 'utf8'),
+);
+const densRows =
+  (compJson.computations || []).find(
+    (c: { slug: string }) => c.slug === 'densidad_servicios_atencion_vs_denuncias',
+  )?.rows || [];
+const oficinasFisicasTotal = densRows.reduce(
+  (acc: number, r: { oficinas_fisicas?: number | string }) => acc + (Number(r.oficinas_fisicas) || 0),
+  0,
+);
+const lineasGratuitasTotal = densRows.reduce(
+  (acc: number, r: { lineas_gratuitas?: number | string }) => acc + (Number(r.lineas_gratuitas) || 0),
+  0,
+);
+
+const fmt = (n: number) => Math.round(n).toLocaleString('es-BO');
+
+const kpiItems: KpiItem[] = [
+  {
+    label: 'Departamentos',
+    value: fmt(deptCount),
+    note: 'Cobertura nacional',
+    tone: 'neutral',
+  },
+  {
+    label: 'Oficinas',
+    value: fmt(oficinasFisicasTotal),
+    note: 'Atención presencial a víctimas',
+    tone: 'ok',
+  },
+  {
+    label: 'Líneas',
+    value: fmt(lineasGratuitasTotal),
+    note: 'Atención telefónica gratuita',
+    tone: 'ok',
+  },
+  {
+    label: 'Ubicaciones',
+    value: fmt(kpis.directorio_geolocated),
+    note: 'Puntos ubicados en el mapa',
+    tone: 'neutral',
+  },
+];
+---
+
+<InstitutionalLayout
+  title="Territorio"
+  eyebrow="Cobertura nacional"
+  subtitle="Distribución departamental, concentración municipal y mapa de oficinas de atención a víctimas."
+  sourceLabel="9 departamentos · 132 puntos de atención"
+  description="Análisis territorial y directorio de oficinas de atención en Bolivia."
+  activeRoute="/territorio/"
+>
+  <div data-testid="page-territorio" id="territorio-root">
+    <KpiGrid items={kpiItems} ariaLabel="Resumen territorial" />
+
+    <section class="panel" id="sec-directorio" aria-labelledby="dir-title">
+      <div class="panel-header">
+        <h2 id="dir-title">Directorio</h2>
+        <a class="btn-action" href={`${base}datos/?table=directorio_atencion`}>Datos →</a>
+      </div>
+      <p class="panel-desc">
+        Mapa nacional y directorio de oficinas de atención (FELCV, Ministerio Público, SEPDEP y SEPDAVI).
+      </p>
+      <div class="ojs-controls">
+        <div class="ojs-control-slot" id="ter-dir-inst"></div>
+        <div class="ojs-control-slot" id="ter-dir-dept"></div>
+        <div class="ojs-control-slot" id="ter-dir-tipo"></div>
+        <div class="ojs-control-slot wide" id="ter-dir-search"></div>
+      </div>
+      <div class="ojs-status" id="ter-dir-status">Cargando…</div>
+
+      <div class="ter-map-grid">
+        <div class="ter-map-box">
+          <div class="ojs-chart" id="ter-dir-map" data-testid="bolivia-offices-map"></div>
+          <div class="ter-map-legend" aria-label="Instituciones">
+            <span><i class="ter-dot" style="background:#1D4E6E"></i>FELCV</span>
+            <span><i class="ter-dot" style="background:#4A7C59"></i>SEPDEP</span>
+            <span><i class="ter-dot" style="background:#6B5B8A"></i>SEPDAVI</span>
+            <span><i class="ter-dot" style="background:#C27D2C"></i>Ministerio Público</span>
+          </div>
+          <div class="ojs-status ter-map-caption" id="ter-dir-map-note"></div>
+        </div>
+        <div class="ter-dir-table-col" id="ter-dir-table" data-testid="directorio-table"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="sec-trayectorias" aria-labelledby="traj-title">
+      <div class="panel-header">
+        <h2 id="traj-title">Trayectorias</h2>
+      </div>
+      <p class="panel-desc">Evolución anual comparada de los nueve departamentos.</p>
+      <div class="ojs-controls">
+        <div class="ojs-control-slot wide" id="ter-traj-indicator"></div>
+        <div class="ojs-control-slot" id="ter-traj-scale"></div>
+      </div>
+      <div class="ojs-status" id="ter-traj-status">Cargando…</div>
+      <div class="ojs-chart" id="ter-traj-chart" data-testid="dept-trajectories-chart"></div>
+    </section>
+
+    <section class="panel" id="sec-densidad" aria-labelledby="dens-title">
+      <div class="panel-header">
+        <h2 id="dens-title">Cobertura</h2>
+      </div>
+      <p class="panel-desc">
+        Relación entre oficinas de atención por 100 mil habitantes y volumen de denuncias por departamento.
+      </p>
+      <div class="ojs-controls">
+        <div class="ojs-control-slot wide" id="ter-dens-y"></div>
+      </div>
+      <div class="ojs-status" id="ter-dens-status">Cargando…</div>
+      <div class="ojs-chart" id="ter-dens-chart" data-testid="density-scatter-chart"></div>
+    </section>
+
+    <section
+      class="panel"
+      id="sec-municipal"
+      data-testid="municipal-section"
+      aria-labelledby="mun-title"
+    >
+      <div class="panel-header">
+        <h2 id="mun-title">Municipios</h2>
+        <a class="btn-action" href={`${base}datos/?table=feminicidios_series`}>Datos →</a>
+      </div>
+      <p class="panel-desc">
+        Concentración de casos de feminicidio por municipio y localidad.
+      </p>
+      <div class="ojs-controls">
+        <div class="ojs-control-slot" id="ter-mun-dept"></div>
+        <div class="ojs-control-slot wide" id="ter-mun-search"></div>
+        <div class="ojs-control-slot" id="ter-mun-topn"></div>
+      </div>
+      <div class="ojs-status" id="ter-mun-status">Cargando…</div>
+      <div class="ojs-chart" id="ter-mun-chart"></div>
+      <div id="ter-mun-table"></div>
+    </section>
+  </div>
+</InstitutionalLayout>
+
+<style>
+  .ter-map-grid {
+    display: grid;
+    grid-template-columns: minmax(290px, 430px) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+
+  .ter-map-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px;
+  }
+
+  .ter-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    margin-top: 8px;
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+  }
+
+  .ter-map-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .ter-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+
+  .ter-map-caption {
+    margin: 8px 0 0;
+  }
+
+  .ter-dir-table-col {
+    min-width: 0;
+  }
+
+  @media (max-width: 920px) {
+    .ter-map-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  import '../../ojs/territorio.ojs.js';
+</script>
