@@ -1,0 +1,101 @@
+---
+const dialogAttrs = { closedby: 'any' } as Record<string, string>;
+---
+
+<dialog
+  id="global-search-dialog"
+  class="inst-dialog"
+  aria-labelledby="global-search-title"
+  {...dialogAttrs}
+>
+  <div class="inst-dialog-header">
+    <h2 id="global-search-title" class="inst-dialog-title">Buscar</h2>
+    <button
+      type="button"
+      class="inst-dialog-close"
+      data-dialog-close
+      aria-label="Cerrar búsqueda"
+    >
+      Cerrar
+    </button>
+  </div>
+  <div class="search-input-wrap">
+    <label for="global-search-input" class="sr-only">
+      Buscar temas, indicadores o tablas
+    </label>
+    <input
+      id="global-search-input"
+      type="search"
+      placeholder="Buscar temas, indicadores o tablas…"
+      autocomplete="off"
+      autofocus
+      data-testid="global-search-input"
+    />
+  </div>
+  <div
+    id="global-search-status"
+    class="ojs-status"
+    role="status"
+    style="padding: 8px 18px 0; margin: 0;"
+  >
+  </div>
+  <ul
+    id="global-search-results"
+    class="search-results"
+    data-testid="global-search-results"
+  >
+  </ul>
+</dialog>
+
+<script>
+  import { attachDialogLightDismiss } from '../ojs/runtime.js';
+  import { initGlobalSearch } from '../ojs/search.ojs.js';
+
+  const dialog = document.getElementById('global-search-dialog');
+  const trigger = document.getElementById('global-search-trigger');
+  const input = document.getElementById('global-search-input');
+  const statusEl = document.getElementById('global-search-status');
+  const resultsEl = document.getElementById('global-search-results');
+
+  if (dialog instanceof HTMLDialogElement && dialog.dataset.bound !== 'true') {
+    dialog.dataset.bound = 'true';
+    attachDialogLightDismiss(dialog);
+    initGlobalSearch({ dialog, input, statusEl, resultsEl });
+
+    const openSearch = () => {
+      if (!dialog.open) {
+        dialog.showModal();
+      }
+      if (input instanceof HTMLInputElement) {
+        input.focus();
+      }
+      dialog.dispatchEvent(new CustomEvent('obs:search-open'));
+    };
+
+    if (trigger) {
+      trigger.addEventListener('click', openSearch);
+    }
+
+    const closeBtn = dialog.querySelector('[data-dialog-close]');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => {
+        if (dialog.open) dialog.close();
+      });
+    }
+
+    dialog.addEventListener('close', () => {
+      dialog.returnValue = '';
+    });
+
+    window.addEventListener('keydown', (event) => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        if (dialog.open) {
+          dialog.close();
+        } else {
+          openSearch();
+        }
+      }
+    });
+  }
+</script>
