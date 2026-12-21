@@ -1,0 +1,30 @@
+source_code,target_code,valid_from,valid_to,cardinality,rule_ref
+Agresión sexual,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+BENI,08,2013-01-01,,N:1,
+Beni,08,2013-01-01,,N:1,
+Bolivia,,2013-01-01,,1:0,/rules/cobertura_territorial_nacional.md
+CHUQUISACA,01,2013-01-01,,N:1,
+COCHABAMBA,03,2013-01-01,,N:1,
+Celos,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+Chuquisaca,01,2013-01-01,,N:1,
+Cochabamba,03,2013-01-01,,N:1,
+Consumo de bebidas alcoholicas,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+LA PAZ,02,2013-01-01,,N:1,
+La Paz,02,2013-01-01,,N:1,
+La paz,02,2013-01-01,,N:1,
+Nacional,,2013-01-01,,1:0,/rules/cobertura_territorial_nacional.md
+OBS_RAW_EMPTY,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+ORURO,04,2013-01-01,,N:1,
+Oficina Nacional,,2013-01-01,,1:0,/rules/cobertura_territorial_nacional.md
+Oruro,04,2013-01-01,,N:1,
+PANDO,09,2013-01-01,,N:1,
+POTOSI,05,2013-01-01,,N:1,
+POTOSÍ,05,2013-01-01,,N:1,
+Pando,09,2013-01-01,,N:1,
+Potosi,05,2013-01-01,,N:1,
+Potosí,05,2013-01-01,,N:1,
+SANTA CRUZ,07,2013-01-01,,N:1,
+Santa Cruz,07,2013-01-01,,N:1,
+Se desconoce,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+TARIJA,06,2013-01-01,,N:1,
+Tarija,06,2013-01-01,,N:1,

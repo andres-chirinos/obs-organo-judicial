@@ -1,0 +1,18 @@
+periodo,anio,dimension,categoria_raw,categoria_canonica,cantidad,fuente_origen
+2020,2020,total_anual,Total nacional,TOTAL,69,wdtable_50
+2021,2021,total_anual,Total nacional,TOTAL,79,wdtable_50
+2022,2022,total_anual,Total nacional,TOTAL,93,wdtable_50
+2023,2023,total_anual,Total nacional,TOTAL,87,wdtable_50
+2024,2024,total_anual,Total nacional,TOTAL,87,wdtable_50
+2025,2025,total_anual,Total nacional,TOTAL,77,wdtable_50
+2026,2026,total_anual,Total nacional,TOTAL,67,wdtable_50
+2026,2026,rango_etario,0–1 año,EDAD_HUE_00_01,3,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2026,2026,rango_etario,1–3 años,EDAD_HUE_01_03,2,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2026,2026,rango_etario,3–6 años,EDAD_HUE_03_06,10,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2026,2026,rango_etario,6–12 años,EDAD_HUE_06_12,20,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2026,2026,rango_etario,12–15 años,EDAD_HUE_12_15,4,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2026,2026,rango_etario,15–18 años,EDAD_HUE_15_18,8,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2026,2026,rango_etario,Sin registro de edad,EDAD_HUE_SIN_REGISTRO,20,wpDataChart_353;3489_Victimas-Secundarias.xlsx
+2020 - Julio 2026,,sexo_acumulado,Hombre,SEXO:M,308,3490_huerfanos_feminicidio_bolivia_2020_2026.xlsx#Acumulado_por_Sexo
+2020 - Julio 2026,,sexo_acumulado,Mujer,SEXO:F,219,3490_huerfanos_feminicidio_bolivia_2020_2026.xlsx#Acumulado_por_Sexo
+2020 - Julio 2026,,sexo_acumulado,Sin dato,SEXO:U,9,3490_huerfanos_feminicidio_bolivia_2020_2026.xlsx#Acumulado_por_Sexo

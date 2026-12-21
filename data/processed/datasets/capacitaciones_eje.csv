@@ -1,0 +1,61 @@
+anio,dimension,cargo_judicial_raw,cargo_judicial_cod,cantidad,fuente_origen
+2016,personal_capacitado,Jueces,EJE_JUECES,75,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_capacitado,Magistradas/os,EJE_MAGISTRADOS,0,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_capacitado,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,0,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_capacitado,Vocales,EJE_VOCALES,4,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_en_funciones,Jueces,EJE_JUECES,1041,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_en_funciones,Magistradas/os,EJE_MAGISTRADOS,26,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_en_funciones,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,9,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,personal_en_funciones,Vocales,EJE_VOCALES,102,wpDataChart_274;2577_DATASET-EJE.xlsx
+2016,total_anual_capacitado,Total anual (wdtable_29),EJE_TOTAL,79,wdtable_29
+2016,total_anual_en_funciones,Total anual (wdtable_29),EJE_TOTAL,1178,wdtable_29
+2017,personal_capacitado,Jueces,EJE_JUECES,35,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_capacitado,Magistradas/os,EJE_MAGISTRADOS,1,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_capacitado,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,1,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_capacitado,Vocales,EJE_VOCALES,7,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_en_funciones,Jueces,EJE_JUECES,1041,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_en_funciones,Magistradas/os,EJE_MAGISTRADOS,26,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_en_funciones,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,9,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,personal_en_funciones,Vocales,EJE_VOCALES,112,wpDataChart_275;2577_DATASET-EJE.xlsx
+2017,total_anual_capacitado,Total anual (wdtable_29),EJE_TOTAL,44,wdtable_29
+2017,total_anual_en_funciones,Total anual (wdtable_29),EJE_TOTAL,1178,wdtable_29
+2018,personal_capacitado,Jueces,EJE_JUECES,80,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_capacitado,Magistradas/os,EJE_MAGISTRADOS,0,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_capacitado,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,1,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_capacitado,Vocales,EJE_VOCALES,3,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_en_funciones,Jueces,EJE_JUECES,1041,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_en_funciones,Magistradas/os,EJE_MAGISTRADOS,26,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_en_funciones,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,9,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,personal_en_funciones,Vocales,EJE_VOCALES,112,wpDataChart_276;2577_DATASET-EJE.xlsx
+2018,total_anual_capacitado,Total anual (wdtable_29),EJE_TOTAL,84,wdtable_29
+2018,total_anual_en_funciones,Total anual (wdtable_29),EJE_TOTAL,1178,wdtable_29
+2019,personal_capacitado,Jueces,EJE_JUECES,31,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_capacitado,Magistradas/os,EJE_MAGISTRADOS,2,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_capacitado,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,0,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_capacitado,Vocales,EJE_VOCALES,2,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_en_funciones,Jueces,EJE_JUECES,1041,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_en_funciones,Magistradas/os,EJE_MAGISTRADOS,26,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_en_funciones,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,9,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,personal_en_funciones,Vocales,EJE_VOCALES,112,wpDataChart_277;2577_DATASET-EJE.xlsx
+2019,total_anual_capacitado,Total anual (wdtable_29),EJE_TOTAL,35,wdtable_29
+2019,total_anual_en_funciones,Total anual (wdtable_29),EJE_TOTAL,1178,wdtable_29
+2020,personal_capacitado,Jueces,EJE_JUECES,409,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_capacitado,Magistradas/os,EJE_MAGISTRADOS,2,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_capacitado,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,3,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_capacitado,Vocales,EJE_VOCALES,56,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_en_funciones,Jueces,EJE_JUECES,1041,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_en_funciones,Magistradas/os,EJE_MAGISTRADOS,26,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_en_funciones,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,9,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,personal_en_funciones,Vocales,EJE_VOCALES,112,wpDataChart_278;2577_DATASET-EJE.xlsx
+2020,total_anual_capacitado,Total anual (wdtable_29),EJE_TOTAL,470,wdtable_29
+2020,total_anual_en_funciones,Total anual (wdtable_29),EJE_TOTAL,1178,wdtable_29
+2021,personal_capacitado,Jueces,EJE_JUECES,356,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_capacitado,Magistradas/os,EJE_MAGISTRADOS,0,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_capacitado,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,0,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_capacitado,Vocales,EJE_VOCALES,13,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_en_funciones,Jueces,EJE_JUECES,1041,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_en_funciones,Magistradas/os,EJE_MAGISTRADOS,26,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_en_funciones,Presidentes de Tribunales Departamentales de Justicia,EJE_PRESIDENTES_TDJ,9,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,personal_en_funciones,Vocales,EJE_VOCALES,112,wpDataChart_279;2577_DATASET-EJE.xlsx
+2021,total_anual_capacitado,Total anual (wdtable_29),EJE_TOTAL,369,wdtable_29
+2021,total_anual_en_funciones,Total anual (wdtable_29),EJE_TOTAL,1178,wdtable_29

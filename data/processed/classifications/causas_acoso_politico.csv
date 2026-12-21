@@ -1,0 +1,11 @@
+code,label,parent_code,valid_from,valid_to,notes
+CAUSA_AP_DISCRIMINACION,Discriminación,,2018-01-01,,
+CAUSA_AP_FISCALIZACION,Fiscalización,,2018-01-01,,
+CAUSA_AP_PRESION_RENUNCIA,Presión para renunciar,,2018-01-01,,Normaliza errata de origen 'Presión para remunciar'.
+CAUSA_AP_LIMITACION_FUNCIONES,Limitación de funciones,,2018-01-01,,
+CAUSA_AP_DIVULGACION_FALSA,Divulgación de información falsa para desprestigiar a la autoridad,,2018-01-01,,
+CAUSA_AP_RETENCION_SALARIOS,Retención y descuento de salarios,,2018-01-01,,Normaliza errata de origen 'Retención y decuento de salarios'.
+CAUSA_AP_GESTION_COMPARTIDA,Gestión compartida,,2018-01-01,,
+CAUSA_AP_CONFLICTO_ATRIBUCIONES,Conflicto de atribuciones,,2018-01-01,,
+CAUSA_AP_AFINIDAD_POLITICA,Conflictos por afinidad política,,2018-01-01,,
+CAUSA_AP_OTROS,Otros motivos de acoso político,,2018-01-01,,

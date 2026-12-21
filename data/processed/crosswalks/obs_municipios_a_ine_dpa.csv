@@ -1,0 +1,139 @@
+source_code,target_code,valid_from,valid_to,cardinality,rule_ref
+1,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+17,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+2,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+4,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+Achacachi,020201,2013-01-01,,1:1,
+Achocalla,020104,2013-01-01,,1:1,
+Arampampa,051301,2013-01-01,,1:1,
+Arapata,021402,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+Atocha,050802,2013-01-01,,1:1,
+Bermejo,060202,2013-01-01,,1:1,
+Cabezas,070703,2013-01-01,,1:1,
+Calamarca,021304,2013-01-01,,1:1,
+Camiri,070706,2013-01-01,,1:1,
+Capinota,030701,2013-01-01,,1:1,
+Caracollo,040102,2013-01-01,,1:1,
+Caranavi,022001,2013-01-01,,1:1,
+Carapari,060302,2013-01-01,,1:1,
+Cercado,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Challapata,040201,2013-01-01,,1:1,
+Chimore,031204,2013-01-01,,1:1,
+Chulumani,021101,2013-01-01,,1:1,
+Cliza,030801,2013-01-01,,1:1,
+Cobija,090101,2013-01-01,,1:1,
+Cochabamba,030101,2013-01-01,,N:1,
+Cochabamba|Cercado,030101,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+Cochabamba|Entre Rios,031206,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Concepción,071101,2013-01-01,,1:1,
+Copacabana,021701,2013-01-01,,1:1,
+Coro Coro,020301,2013-01-01,,1:1,
+Coroico,021401,2013-01-01,,1:1,
+Corque,040301,2013-01-01,,1:1,
+Cotagaita,050601,2013-01-01,,1:1,
+Cotoca,070102,2013-01-01,,1:1,
+Coña coña,030101,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+El Alto,020105,2013-01-01,,1:1,
+El Puente,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+El Torno,070105,2013-01-01,,N:1,
+El torno,070105,2013-01-01,,N:1,
+Entre Rios,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Esmoruco,051003,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Exaltación de la Santa Cruz,080402,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Guanay,020602,2013-01-01,,1:1,
+Guayaramerin,080202,2013-01-01,,1:1,
+Huanuni,040701,2013-01-01,,1:1,
+Incahuasi,010703,2013-01-01,,1:1,
+Ivirgarzama,031205,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+La Asunta,021105,2013-01-01,,1:1,
+La Guardia,070104,2013-01-01,,1:1,
+La Paz,020101,2013-01-01,,N:1,
+Laja,021202,2013-01-01,,1:1,
+Llallagua,050203,2013-01-01,,1:1,
+Machacamarca,040702,2013-01-01,,1:1,
+Mapiri,020607,2013-01-01,,1:1,
+Minero,071003,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Misicuni,030901,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+Mizque,031301,2013-01-01,,1:1,
+Monteagudo,010501,2013-01-01,,1:1,
+Montero,071001,2013-01-01,,1:1,
+OBS_RAW_EMPTY,,2013-01-01,,1:0,/rules/regla_calidad_feminicidios_st.md
+Oruro,040101,2013-01-01,,1:1,
+Padcaya,060201,2013-01-01,,1:1,
+Padilla,010401,2013-01-01,,1:1,
+Pailon,070502,2013-01-01,,1:1,
+Palos Blancos,021104,2013-01-01,,1:1,
+Pocoata,050403,2013-01-01,,N:1,
+Pocona,031203,2013-01-01,,1:1,
+Pojo,031202,2013-01-01,,1:1,
+Porongo,070103,2013-01-01,,1:1,
+Portachuelo,070601,2013-01-01,,1:1,
+Porvenir,090102,2013-01-01,,1:1,
+Potosí,050101,2013-01-01,,1:1,
+Pucarani,021201,2013-01-01,,1:1,
+Puerto Acosta,020401,2013-01-01,,1:1,
+Puerto Quijarro,071402,2013-01-01,,1:1,
+Puerto Rico,090201,2013-01-01,,1:1,
+Puerto Suarez,071401,2013-01-01,,1:1,
+Puerto Villarroel,031205,2013-01-01,,N:1,
+Puerto Villarruel,031205,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+Punata,031401,2013-01-01,,1:1,
+Quillacolllo,030901,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+Quillacollo,030901,2013-01-01,,N:1,
+Riberalta,080201,2013-01-01,,1:1,
+Rurrenabaque,080304,2013-01-01,,1:1,
+Sacaba,031001,2013-01-01,,1:1,
+Samaipata,070901,2013-01-01,,1:1,
+San Borja,080302,2013-01-01,,1:1,
+San Buena Ventura,021502,2013-01-01,,1:1,
+San Ignacio de Moxos,080501,2013-01-01,,1:1,
+San Ignacio de Velasco,070301,2013-01-01,,1:1,
+San Julian,071103,2013-01-01,,1:1,
+San Lorenzo,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+San Lucas,010702,2013-01-01,,1:1,
+San Pedro,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+San Pedro de Macha,050405,2013-01-01,,1:1,
+Santa Ana de Yacuma,080401,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Santa Cruz,070101,2013-01-01,,N:1,
+Santa Cruz de la Sierra,070101,2013-01-01,,N:1,
+Santa Cruz|El Puente,071503,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Santa Cruz|San Pedro,071005,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Saphaqui,020902,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Shinaota,031602,2013-01-01,,1:1,
+Sica Sica,021301,2013-01-01,,1:1,
+Sin información,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Sipe Sipe,030902,2013-01-01,,1:1,
+Sorata,020601,2013-01-01,,1:1,
+Sucre,010101,2013-01-01,,1:1,
+Tarija,060101,2013-01-01,,N:1,
+Tarija|Cercado,060101,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+Teoponte,020608,2013-01-01,,1:1,
+Tinguipaya,050102,2013-01-01,,1:1,
+Tiquipaya,030903,2013-01-01,,1:1,
+Tiwanacu,020803,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Toledo,041001,2013-01-01,,1:1,
+Tomás Frias,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Totoral,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Tres Cruces,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Tres cruces,,2013-01-01,,1:0,/rules/municipios_localidades_y_cuarentena.md
+Trinidad,080101,2013-01-01,,1:1,
+Tupiza,050801,2013-01-01,,1:1,
+Uncia,050201,2013-01-01,,1:1,
+Uriondo,060401,2013-01-01,,1:1,
+Uyuni,051201,2013-01-01,,1:1,
+Viacha,020801,2013-01-01,,1:1,
+Villa Charcas,010704,2013-01-01,,1:1,
+Villa Mojocoya,010303,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Villa Tunari,031003,2013-01-01,,1:1,
+Villamontes,060303,2013-01-01,,1:1,/rules/municipios_localidades_y_cuarentena.md
+Villazòn,051501,2013-01-01,,N:1,
+Villazón,051501,2013-01-01,,N:1,
+Vinto,030904,2013-01-01,,1:1,
+Vitichi,050602,2013-01-01,,1:1,
+Warnes,070201,2013-01-01,,1:1,
+Yacuiba,060301,2013-01-01,,1:1,
+Yapacani,070403,2013-01-01,,1:1,
+Yocalla,050103,2013-01-01,,1:1,
+Zona Sur,020101,2013-01-01,,N:1,/rules/municipios_localidades_y_cuarentena.md
+la Paz,020101,2013-01-01,,N:1,
+pocoata,050403,2013-01-01,,N:1,

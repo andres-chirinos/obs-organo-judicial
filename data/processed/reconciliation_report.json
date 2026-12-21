@@ -1,0 +1,1302 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-21T02:52:43Z",
+  "source_extracted_at": "2026-12-21T02:52:43Z",
+  "raw_manifest_sha256": "1a153a611a539f8972e93b1c0604bd6bf181d416e110a5c143cb997a023ae5fa",
+  "reference_manifest_sha256": "72dcc386725a07bfded850bbdbb51222314019d706ac7b4d9b4d4c9a533ee55e",
+  "decimal_thousands_and_truncation_repairs": [
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_90",
+      "domain": "delitos_ley348",
+      "field_or_key": "2017/Cochabamba/total_departamental",
+      "anomaly_type": "truncated_integer_thousands",
+      "raw_value": 691,
+      "repaired_value": 6910,
+      "reference_sum": 6952,
+      "verification_basis": "Truncated integer 691 (<25% of reference sum 6952); 691 * 10 = 6910 within 5% of reference sum 6952."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_90",
+      "domain": "delitos_ley348",
+      "field_or_key": "2017/La Paz/total_departamental",
+      "anomaly_type": "locale_decimal_thousands",
+      "raw_value": 9.22,
+      "repaired_value": 9220,
+      "reference_sum": 9248,
+      "verification_basis": "Non-integer float 9.22 multiplied by 1,000 = 9220, cross-verified against disaggregated reference sum 9248."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_101",
+      "domain": "delitos_ley348",
+      "field_or_key": "2018/Chuquisaca/total_departamental",
+      "anomaly_type": "locale_decimal_thousands",
+      "raw_value": 1.84,
+      "repaired_value": 1840,
+      "reference_sum": 1853,
+      "verification_basis": "Non-integer float 1.84 multiplied by 1,000 = 1840, cross-verified against disaggregated reference sum 1853."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_123",
+      "domain": "delitos_ley348",
+      "field_or_key": "2020/Beni/total_departamental",
+      "anomaly_type": "truncated_integer_thousands",
+      "raw_value": 17,
+      "repaired_value": 1702,
+      "reference_sum": 1702,
+      "verification_basis": "Severely truncated integer 17 (<25% of reference sum 1702, originating from locale thousands truncation); repaired via disaggregated sum 1702."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_134",
+      "domain": "delitos_ley348",
+      "field_or_key": "2021/Oruro/total_departamental",
+      "anomaly_type": "locale_decimal_thousands",
+      "raw_value": 1.33,
+      "repaired_value": 1330,
+      "reference_sum": 1338,
+      "verification_basis": "Non-integer float 1.33 multiplied by 1,000 = 1330, cross-verified against disaggregated reference sum 1338."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_285",
+      "domain": "delitos_ley348",
+      "field_or_key": "2022/Chuquisaca/total_departamental",
+      "anomaly_type": "locale_decimal_thousands",
+      "raw_value": 2.54,
+      "repaired_value": 2540,
+      "reference_sum": 2540,
+      "verification_basis": "Non-integer float 2.54 multiplied by 1,000 = 2540, cross-verified against disaggregated reference sum 2540."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_39",
+      "domain": "delitos_ley348",
+      "field_or_key": "2014/Bolivia/Violación",
+      "anomaly_type": "truncated_integer_thousands",
+      "raw_value": 185,
+      "repaired_value": 1850,
+      "reference_sum": 1850,
+      "verification_basis": "Truncated integer 185 (<25% of reference sum 1850); 185 * 10 = 1850 within 5% of reference sum 1850."
+    }
+  ],
+  "bolivia_sum_discrepancies": [
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_133",
+      "domain": "delitos_ley348",
+      "anio": 2021,
+      "territory": "Bolivia",
+      "offense": "",
+      "raw_value": 47196,
+      "repaired_value": 0,
+      "verification_basis": "Dropped empty trailing category '' containing stray subtotal (47196) present across 2013-2025 charts."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_67",
+      "domain": "delitos_ley348",
+      "anio": 2015,
+      "territory": "Bolivia",
+      "offense": "Abuso deshonesto",
+      "delito_cod": "DEL348_ABUSO_DESHONESTO",
+      "raw_value": 338,
+      "repaired_value": 43,
+      "verification_basis": "Recomputed Bolivia total from exact sum of 9 depts (43) replacing inconsistent raw Bolivia cell (338)."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_111",
+      "domain": "delitos_ley348",
+      "anio": 2019,
+      "territory": "Bolivia",
+      "offense": "Violencia Patrimonial",
+      "delito_cod": "DEL348_VIOLENCIA_PATRIMONIAL",
+      "raw_value": 0,
+      "repaired_value": 16,
+      "verification_basis": "Recomputed Bolivia total from exact sum of 9 depts (16) replacing inconsistent raw Bolivia cell (0)."
+    },
+    {
+      "source": "tier1_dashboard/ley348_charts.json#chart_122",
+      "domain": "delitos_ley348",
+      "anio": 2020,
+      "territory": "Bolivia",
+      "offense": "Violación",
+      "delito_cod": "DEL348_VIOLACION",
+      "raw_value": 0,
+      "repaired_value": 1283,
+      "verification_basis": "Recomputed Bolivia total from exact sum of 9 depts (1283) replacing inconsistent raw Bolivia cell (0)."
+    }
+  ],
+  "workbook_anomalies": [
+    {
+      "source": "tier1_dashboard/feminicidios_charts.json#chart_171",
+      "domain": "feminicidios_series",
+      "anomaly_type": "stale_chart_superseded_by_wdtable",
+      "raw_value": 55,
+      "repaired_value": 76,
+      "resolution": "Used fresher wdtable_48 for 2025 departmental breakdown (sum=76) instead of stale chart_171 (sum=55)."
+    },
+    {
+      "source": "tier1_media/files/3490_huerfanos_feminicidio_bolivia_2020_2026.xlsx",
+      "domain": "huerfanos_feminicidio",
+      "anomaly_type": "cutoff_update_2026",
+      "raw_value": 44,
+      "repaired_value": 67,
+      "resolution": "3490.xlsx ends at '2026 (hasta julio)' = 44 (sum=536); annual series uses fresher wdtable_50 (2026=67, sum=559), while Acumulado_por_Sexo preserves its explicit '2020 - Julio 2026' period (sum=536)."
+    },
+    {
+      "source": "tier1_media/files/3359_2026-3.xlsx",
+      "domain": "delitos_ley348",
+      "anomaly_type": "workbook_decimal_thousands_floats",
+      "count": 11,
+      "resolution": "Live 2026 wpDataCharts (c327-c338) are newer and clean integers; 3359_2026-3.xlsx retained as reference snapshot only.",
+      "cells": [
+        {
+          "offense": "Abuso sexual",
+          "territory": "Bolivia 2026",
+          "raw_value": 2.408,
+          "inferred_integer": 2408
+        },
+        {
+          "offense": "Estupro",
+          "territory": "Bolivia 2026",
+          "raw_value": 1.555,
+          "inferred_integer": 1555
+        },
+        {
+          "offense": "Violación",
+          "territory": "Bolivia 2026",
+          "raw_value": 2.381,
+          "inferred_integer": 2381
+        },
+        {
+          "offense": "Violación de infante, niña, niño o adolescente",
+          "territory": "Bolivia 2026",
+          "raw_value": 1.708,
+          "inferred_integer": 1708
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "Chuquisaca 2026",
+          "raw_value": 1.096,
+          "inferred_integer": 1096
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "Cochabamba 2026",
+          "raw_value": 4.534,
+          "inferred_integer": 4534
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "La Paz 2026",
+          "raw_value": 5.946,
+          "inferred_integer": 5946
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "Potosí 2026",
+          "raw_value": 1.605,
+          "inferred_integer": 1605
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "Santa Cruz 2026",
+          "raw_value": 8.208,
+          "inferred_integer": 8208
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "Tarija 2026",
+          "raw_value": 1.798,
+          "inferred_integer": 1798
+        },
+        {
+          "offense": "Violencia Familiar o Doméstica",
+          "territory": "Bolivia 2026",
+          "raw_value": 24.75,
+          "inferred_integer": 24750
+        }
+      ]
+    },
+    {
+      "source": "tier1_media/files/3343_delitos-departamentos.csv",
+      "domain": "delitos_ley348",
+      "anomaly_type": "csv_locale_thousands_and_non_numeric_cell",
+      "dot_thousands_string_cells": 102,
+      "non_numeric_cells": [
+        {
+          "departamento": "Tarija",
+          "anio": "2024",
+          "raw_value": "D"
+        }
+      ],
+      "resolution": "Canonical delitos_ley348.csv is built from reconciled geo x year offense charts cross-verified against 2685.xlsx (0 non-numeric cells)."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_25.json",
+      "domain": "infanticidios",
+      "anomaly_type": "annual_vs_breakdown_cutoff_delta",
+      "anio": 2025,
+      "raw_value": 22,
+      "repaired_value": 29,
+      "resolution": "wdtable_7 annual total for 2025 is 29 while wdtable_25 dept breakdown sums to 22; both preserved transparently."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "anio": 2017,
+      "anomaly_type": "rank_sum_vs_summary_table_delta",
+      "raw_value": 1178,
+      "repaired_value": 1188,
+      "resolution": "In 2017, sum of 4 active ranks in 2577.xlsx/c275 is 1188 (Vocales increased from 102 to 112), whereas wdtable_29 kept 2016 total 1178."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "anio": 2018,
+      "anomaly_type": "rank_sum_vs_summary_table_delta",
+      "raw_value": 1178,
+      "repaired_value": 1188,
+      "resolution": "In 2018, sum of 4 active ranks in 2577.xlsx/c276 is 1188 (Vocales increased from 102 to 112), whereas wdtable_29 kept 2016 total 1178."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "anio": 2019,
+      "anomaly_type": "rank_sum_vs_summary_table_delta",
+      "raw_value": 1178,
+      "repaired_value": 1188,
+      "resolution": "In 2019, sum of 4 active ranks in 2577.xlsx/c277 is 1188 (Vocales increased from 102 to 112), whereas wdtable_29 kept 2016 total 1178."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "anio": 2020,
+      "anomaly_type": "rank_sum_vs_summary_table_delta",
+      "raw_value": 1178,
+      "repaired_value": 1188,
+      "resolution": "In 2020, sum of 4 active ranks in 2577.xlsx/c278 is 1188 (Vocales increased from 102 to 112), whereas wdtable_29 kept 2016 total 1178."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "anio": 2021,
+      "anomaly_type": "rank_sum_vs_summary_table_delta",
+      "raw_value": 1178,
+      "repaired_value": 1188,
+      "resolution": "In 2021, sum of 4 active ranks in 2577.xlsx/c279 is 1188 (Vocales increased from 102 to 112), whereas wdtable_29 kept 2016 total 1178."
+    }
+  ],
+  "eje_dot_thousands_repairs": [
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "field_or_key": "2016/Personal en funciones",
+      "anomaly_type": "spanish_dot_thousands",
+      "raw_value": "1.178",
+      "repaired_value": 1178,
+      "verification_basis": "Spanish dot-thousands string '1.178' parsed to exact integer 1178 (matches 2016 rank sum 1041+102+9+26=1178)."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "field_or_key": "2017/Personal en funciones",
+      "anomaly_type": "spanish_dot_thousands",
+      "raw_value": "1.178",
+      "repaired_value": 1178,
+      "verification_basis": "Spanish dot-thousands string '1.178' parsed to exact integer 1178 (matches 2016 rank sum 1041+102+9+26=1178)."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "field_or_key": "2018/Personal en funciones",
+      "anomaly_type": "spanish_dot_thousands",
+      "raw_value": "1.178",
+      "repaired_value": 1178,
+      "verification_basis": "Spanish dot-thousands string '1.178' parsed to exact integer 1178 (matches 2016 rank sum 1041+102+9+26=1178)."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "field_or_key": "2019/Personal en funciones",
+      "anomaly_type": "spanish_dot_thousands",
+      "raw_value": "1.178",
+      "repaired_value": 1178,
+      "verification_basis": "Spanish dot-thousands string '1.178' parsed to exact integer 1178 (matches 2016 rank sum 1041+102+9+26=1178)."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "field_or_key": "2020/Personal en funciones",
+      "anomaly_type": "spanish_dot_thousands",
+      "raw_value": "1.178",
+      "repaired_value": 1178,
+      "verification_basis": "Spanish dot-thousands string '1.178' parsed to exact integer 1178 (matches 2016 rank sum 1041+102+9+26=1178)."
+    },
+    {
+      "source": "tier1_wdtable/wdtable_29.json",
+      "domain": "capacitaciones_eje",
+      "field_or_key": "2021/Personal en funciones",
+      "anomaly_type": "spanish_dot_thousands",
+      "raw_value": "1.178",
+      "repaired_value": 1178,
+      "verification_basis": "Spanish dot-thousands string '1.178' parsed to exact integer 1178 (matches 2016 rank sum 1041+102+9+26=1178)."
+    }
+  ],
+  "feminicidios_st_v1_vs_dashboard_annual": [
+    {
+      "anio": 2013,
+      "dashboard_annual_total": 31,
+      "wdtable_48_dept_sum": 31,
+      "st_v1_total": 31,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2014,
+      "dashboard_annual_total": 67,
+      "wdtable_48_dept_sum": 67,
+      "st_v1_total": 67,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2015,
+      "dashboard_annual_total": 101,
+      "wdtable_48_dept_sum": 101,
+      "st_v1_total": 101,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2016,
+      "dashboard_annual_total": 145,
+      "wdtable_48_dept_sum": 145,
+      "st_v1_total": 144,
+      "delta_st_vs_dashboard": -1,
+      "note": "Historical snapshot lag/revision delta (-1)"
+    },
+    {
+      "anio": 2017,
+      "dashboard_annual_total": 155,
+      "wdtable_48_dept_sum": 156,
+      "st_v1_total": 155,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2018,
+      "dashboard_annual_total": 147,
+      "wdtable_48_dept_sum": 147,
+      "st_v1_total": 146,
+      "delta_st_vs_dashboard": -1,
+      "note": "Historical snapshot lag/revision delta (-1)"
+    },
+    {
+      "anio": 2019,
+      "dashboard_annual_total": 131,
+      "wdtable_48_dept_sum": 131,
+      "st_v1_total": 131,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2020,
+      "dashboard_annual_total": 113,
+      "wdtable_48_dept_sum": 113,
+      "st_v1_total": 113,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2021,
+      "dashboard_annual_total": 107,
+      "wdtable_48_dept_sum": 107,
+      "st_v1_total": 107,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2022,
+      "dashboard_annual_total": 91,
+      "wdtable_48_dept_sum": 97,
+      "st_v1_total": 94,
+      "delta_st_vs_dashboard": 3,
+      "note": "Historical snapshot lag/revision delta (+3)"
+    },
+    {
+      "anio": 2023,
+      "dashboard_annual_total": 81,
+      "wdtable_48_dept_sum": 85,
+      "st_v1_total": 81,
+      "delta_st_vs_dashboard": 0,
+      "note": "Exact match"
+    },
+    {
+      "anio": 2024,
+      "dashboard_annual_total": 86,
+      "wdtable_48_dept_sum": 86,
+      "st_v1_total": 13,
+      "delta_st_vs_dashboard": -73,
+      "note": "st/v1 stops early 2024 (all 13 rows have column-shifted departamento)"
+    },
+    {
+      "anio": 2025,
+      "dashboard_annual_total": 81,
+      "wdtable_48_dept_sum": 76,
+      "st_v1_total": null,
+      "delta_st_vs_dashboard": null,
+      "note": "st/v1 historical snapshot does not cover 2025-2026"
+    },
+    {
+      "anio": 2026,
+      "dashboard_annual_total": 87,
+      "wdtable_48_dept_sum": 86,
+      "st_v1_total": null,
+      "delta_st_vs_dashboard": null,
+      "note": "st/v1 historical snapshot does not cover 2025-2026"
+    }
+  ],
+  "st_v1_quarantine_summary": {
+    "total_rows": 482,
+    "total_cases": 1183,
+    "dropped_rows": 0,
+    "shifted_2024_departamento_rows": 13,
+    "shifted_2024_departamento_breakdown": {
+      "Agresión sexual": 2,
+      "Celos": 2,
+      "Consumo de bebidas alcoholicas": 4,
+      "OBS_RAW_EMPTY": 2,
+      "Se desconoce": 3
+    },
+    "numeric_2013_municipio_rows": 7,
+    "numeric_2013_municipio_breakdown": {
+      "1": 2,
+      "17": 1,
+      "2": 2,
+      "4": 2
+    }
+  },
+  "trata_y_trafico_reconciliation": {
+    "anio": 2026,
+    "periodo_corte": "2026-01-01/2026-11-30",
+    "national_total": 1279,
+    "sum_of_9_departments_c349": 1279,
+    "sum_of_5_offenses_c350": 1279,
+    "delta": 0,
+    "parity_ok": true
+  },
+  "tier2_summary": {
+    "biblioteca_juridica": {
+      "total": 1250,
+      "normas": 439,
+      "jurisprudencia": 690,
+      "jurisprudencia_relevante": 51,
+      "recomendaciones": 70,
+      "with_pdf_url": 1191,
+      "ipi_chars_stripped": 15,
+      "formula_prefixes_sanitized": 1
+    },
+    "concurso_sentencias": {
+      "total": 38,
+      "with_pdf_url": 37,
+      "anio_zero_records": [
+        "24"
+      ]
+    },
+    "jurisprudencia_tsj_tcp": {
+      "total": 1238,
+      "tsj": 105,
+      "tcp": 1133
+    },
+    "publicaciones_dlp": {
+      "total": 228,
+      "sitemap_parity": true,
+      "self_linked_pdf_recovered": 2,
+      "raw_html_spam_blocks_skipped": 32
+    },
+    "directorio_atencion": {
+      "total": 132,
+      "with_coordinates": 89,
+      "without_coordinates": 43,
+      "with_municipio_ine": 131
+    }
+  },
+  "excluded_pages_and_spam_sanitization": {
+    "excluded_urls_count": 11,
+    "excluded_urls": [
+      {
+        "path": "/capacitacion-al-personal-del-organo-judicial-en-perspectiva-de-genero/",
+        "category": "stub",
+        "reason": "Empty 91 KB WordPress wrapper stub superseded by /capacitacion-eje/."
+      },
+      {
+        "path": "/cruce-de-variables/",
+        "category": "spam_contaminated_ui",
+        "reason": "Interactive UI page contaminated with injected third-party promotional spam text; underlying st/v1 API extracted directly."
+      },
+      {
+        "path": "/https-obs-organojudicial-gob-bo-indicadores-personal-tcp/",
+        "category": "stub",
+        "reason": "Empty 91 KB WordPress wrapper stub superseded by /indicadores-personal-tcp-2025/."
+      },
+      {
+        "path": "/indicador-violencia-sexual/",
+        "category": "mock_prototype",
+        "reason": "Abandoned iChart mock prototype with hardcoded dummy numbers (180/58/15)."
+      },
+      {
+        "path": "/indicadores-personal-tcp/",
+        "category": "miswired",
+        "reason": "Copy-paste miswired page embedding EJE wdtable 29 and Auditorías charts 268-273 under TCP narrative."
+      },
+      {
+        "path": "/indicadores/",
+        "category": "spam_contaminated_hub",
+        "reason": "Hub page contaminated with injected third-party promotional spam text; child dashboards extracted directly."
+      },
+      {
+        "path": "/prueba-n/",
+        "category": "test_page",
+        "reason": "Internal WordPress test page."
+      },
+      {
+        "path": "/test22/",
+        "category": "test_page",
+        "reason": "Internal WordPress test page."
+      },
+      {
+        "path": "/wp-json/wp/v2/pages?per_page=100",
+        "category": "broken",
+        "reason": "Upstream WordPress REST endpoint returns HTTP 500 due to broken shortcode rendering."
+      },
+      {
+        "path": "/wp-json/wp/v2/posts",
+        "category": "spam",
+        "reason": "17 excluded third-party promotional and piracy spam posts."
+      },
+      {
+        "path": "/wp-sitemap-posts-post-1.xml",
+        "category": "spam",
+        "reason": "Sitemap indexing the 17 injected SEO spam blog posts."
+      }
+    ],
+    "excluded_news_posts_count": 3718,
+    "excluded_spam_blog_posts_count": 17,
+    "dlp_raw_html_spam_blocks_skipped": 32,
+    "bj_details_ipi_chars_stripped": 15,
+    "bj_details_formula_prefixes_sanitized": 1
+  },
+  "dataset_row_counts": {
+    "feminicidios_series": 934,
+    "huerfanos_feminicidio": 17,
+    "feminicidios_microdatos_st": 482,
+    "delitos_ley348": 2710,
+    "infanticidios": 382,
+    "acoso_politico": 298,
+    "trata_y_trafico": 45,
+    "auditorias_juridicas": 20,
+    "capacitaciones_eje": 60,
+    "personal_tcp": 28,
+    "biblioteca_juridica": 1250,
+    "concurso_sentencias": 38,
+    "jurisprudencia_tsj_tcp": 1238,
+    "publicaciones_dlp": 228,
+    "directorio_atencion": 132
+  },
+  "classification_row_counts": {
+    "delitos_genero": 43,
+    "estados_causa_judicial": 32,
+    "causas_muerte_violenta": 17,
+    "relacion_agresor": 28,
+    "rangos_etarios": 34,
+    "cargos_autoridad_electa": 13,
+    "causas_acoso_politico": 10,
+    "instituciones_judiciales": 19,
+    "cargos_tcp": 14,
+    "materias_juridicas": 35,
+    "sistemas_ddhh": 15
+  },
+  "crosswalk_row_counts": {
+    "obs_departamentos_a_ine_dpa": 29,
+    "obs_municipios_a_ine_dpa": 138,
+    "obs_delitos_a_obscd": 37,
+    "obs_ley348_2013_2025_a_2026": 29,
+    "obs_relacion_agresor_a_obscd": 24,
+    "obs_edad_a_obscd": 31,
+    "obs_estados_causa_canonico": 50,
+    "obs_causa_muerte_canonico": 38
+  },
+  "file_inventory": {
+    "datasets_count": 15,
+    "classifications_count": 11,
+    "crosswalks_count": 8,
+    "total_csv_count": 34,
+    "total_parquet_count": 34,
+    "files": [
+      {
+        "kind": "classification",
+        "name": "delitos_genero",
+        "csv_path": "classifications/delitos_genero.csv",
+        "parquet_path": "parquet/delitos_genero.parquet",
+        "rows": 43,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "1a5d507208bf2078e0d4baf47a8954b5038c356b3b82aeb6ee1fc2e3f5154b33",
+        "parquet_sha256": "bbd94fa6bf9ba5997107e5d2581f3107bf6b1600398dcd12571640ba73ca4290"
+      },
+      {
+        "kind": "classification",
+        "name": "estados_causa_judicial",
+        "csv_path": "classifications/estados_causa_judicial.csv",
+        "parquet_path": "parquet/estados_causa_judicial.parquet",
+        "rows": 32,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "abfdf5b2a74219932b43a64940d661c04518e005cbd1f730f4cf69543c100b3c",
+        "parquet_sha256": "28ceafbb1034553a2937c137caafe160b1e1132a15e1567a97e08eb41c01f622"
+      },
+      {
+        "kind": "classification",
+        "name": "causas_muerte_violenta",
+        "csv_path": "classifications/causas_muerte_violenta.csv",
+        "parquet_path": "parquet/causas_muerte_violenta.parquet",
+        "rows": 17,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "f5a62ef272db0c555418dade1a2fb2f429e42d1e5025953bbf341f26a8a3286d",
+        "parquet_sha256": "23a256631f572dd92d2bf11541ee369837e0c3b937df67329d42bbc0c7c3f047"
+      },
+      {
+        "kind": "classification",
+        "name": "relacion_agresor",
+        "csv_path": "classifications/relacion_agresor.csv",
+        "parquet_path": "parquet/relacion_agresor.parquet",
+        "rows": 28,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "554385bdd77267d4eac80560b563151227a01f2b1cbfee837e720f9b82067ff4",
+        "parquet_sha256": "b4cd6071b5cdb48cb611dff007f7573ae0f75080dc96cc543d78479385d49dad"
+      },
+      {
+        "kind": "classification",
+        "name": "rangos_etarios",
+        "csv_path": "classifications/rangos_etarios.csv",
+        "parquet_path": "parquet/rangos_etarios.parquet",
+        "rows": 34,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "69682e6bbfdc2100047de87a55264086714aeeb18ae000d28c594f50f0355105",
+        "parquet_sha256": "bc0dd7c8ca5bd900d5bba3f077cb580cc9adc11c0795d2f8ffd9b8b58f957cff"
+      },
+      {
+        "kind": "classification",
+        "name": "cargos_autoridad_electa",
+        "csv_path": "classifications/cargos_autoridad_electa.csv",
+        "parquet_path": "parquet/cargos_autoridad_electa.parquet",
+        "rows": 13,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "6820e74f99f16a1faa9a201668b288394b8cc4fab4ddc491c2a182f33aa93bb9",
+        "parquet_sha256": "78b9eb74d81f2611322008d911c0edb55d14fd98c5fa3306145b55a1654d06ce"
+      },
+      {
+        "kind": "classification",
+        "name": "causas_acoso_politico",
+        "csv_path": "classifications/causas_acoso_politico.csv",
+        "parquet_path": "parquet/causas_acoso_politico.parquet",
+        "rows": 10,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "20f598702ce94b8370cfba3c10dc5cd4f4149d4bed8fb9486998e02158a5a01b",
+        "parquet_sha256": "1da2d5207571deb4852de940d51a06b98b1678f741ed74fa4362d0b4f33afc59"
+      },
+      {
+        "kind": "classification",
+        "name": "instituciones_judiciales",
+        "csv_path": "classifications/instituciones_judiciales.csv",
+        "parquet_path": "parquet/instituciones_judiciales.parquet",
+        "rows": 19,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "56bba39fb5495cf91574faefbfd337f4bf0efb62474a6cbf2a704834bdcf174f",
+        "parquet_sha256": "42b799705d297ecc453a628d9f425327b55798f253e09d55e2c698cd7e01e5eb"
+      },
+      {
+        "kind": "classification",
+        "name": "cargos_tcp",
+        "csv_path": "classifications/cargos_tcp.csv",
+        "parquet_path": "parquet/cargos_tcp.parquet",
+        "rows": 14,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "46b4893fec2a9ae72d628a3dc8a128433b804838307656d3e252586a398695c8",
+        "parquet_sha256": "63ee15b012e17b5875a6269a7b30cbb645b16c1338d8df583daa32b060dfc3fb"
+      },
+      {
+        "kind": "classification",
+        "name": "materias_juridicas",
+        "csv_path": "classifications/materias_juridicas.csv",
+        "parquet_path": "parquet/materias_juridicas.parquet",
+        "rows": 35,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "87ad301cb2bc693dafc96adb0b9fd46015e9538bf6070208e9c94da620d44675",
+        "parquet_sha256": "f7351f48775b79108f4c8076fbe6c6418f33593eb51a4bd49d8954d09642a328"
+      },
+      {
+        "kind": "classification",
+        "name": "sistemas_ddhh",
+        "csv_path": "classifications/sistemas_ddhh.csv",
+        "parquet_path": "parquet/sistemas_ddhh.parquet",
+        "rows": 15,
+        "columns": [
+          "code",
+          "label",
+          "parent_code",
+          "valid_from",
+          "valid_to",
+          "notes"
+        ],
+        "csv_sha256": "cd54470cbaee0988152175f0beb1edd803d120c0738406e314f7547a947f3f25",
+        "parquet_sha256": "18fcb1d19cd607a3729d78d487f862721232773a3be8bc91d68072221228f0c2"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_departamentos_a_ine_dpa",
+        "csv_path": "crosswalks/obs_departamentos_a_ine_dpa.csv",
+        "parquet_path": "parquet/obs_departamentos_a_ine_dpa.parquet",
+        "rows": 29,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "a43ed7efb35580bd68d0a2a9b5cc2c52043aa4079adc5c6ef7bf6d4ade9b9706",
+        "parquet_sha256": "b8c11a00faa56ebc5bc5d646a7710da2f069d6c8b309c1577b77708bf3524449"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_municipios_a_ine_dpa",
+        "csv_path": "crosswalks/obs_municipios_a_ine_dpa.csv",
+        "parquet_path": "parquet/obs_municipios_a_ine_dpa.parquet",
+        "rows": 138,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "013bf65d8e467600ea6b6b3e660a1402a1bf0d3e6271e0101af6cca100ecbe4e",
+        "parquet_sha256": "ffd97b39934a671f53c4cc533188f6e0b2dc5c3d32a547745d5062297fb81922"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_delitos_a_obscd",
+        "csv_path": "crosswalks/obs_delitos_a_obscd.csv",
+        "parquet_path": "parquet/obs_delitos_a_obscd.parquet",
+        "rows": 37,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "2a354c458cb93aeb25528f4625874f3722b6d2120157f4df18c0038822631bc3",
+        "parquet_sha256": "c17632b8105957a47c29df66619a3e3b1f20ebf14997b2cf4cf40d25d92d771c"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_ley348_2013_2025_a_2026",
+        "csv_path": "crosswalks/obs_ley348_2013_2025_a_2026.csv",
+        "parquet_path": "parquet/obs_ley348_2013_2025_a_2026.parquet",
+        "rows": 29,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "14b31ab05ef7f3b200c764c699357c61cd133be01e49ced7477b8faeac4ccf95",
+        "parquet_sha256": "c71b6b709bcef517de89448ba7dc35a7d7ac9d5060ad50bbbe22d30d8dc93cad"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_relacion_agresor_a_obscd",
+        "csv_path": "crosswalks/obs_relacion_agresor_a_obscd.csv",
+        "parquet_path": "parquet/obs_relacion_agresor_a_obscd.parquet",
+        "rows": 24,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "0564db2a9edda76bdea25dbb63da8b44916cd47c40511fd5ef06ed1c5e9dfd71",
+        "parquet_sha256": "210756249ae1a26bd453f02f32e70fa4498d02f0409f5d1dd69a82deef54bd2e"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_edad_a_obscd",
+        "csv_path": "crosswalks/obs_edad_a_obscd.csv",
+        "parquet_path": "parquet/obs_edad_a_obscd.parquet",
+        "rows": 31,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "81ed633403977b74f5ba131f71488288a51fa56197d79d5e14895073cc0b6ac3",
+        "parquet_sha256": "49d770275f9907e4faf6735912bdbae7bab09ae816ba8ce07f777b257aac53e7"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_estados_causa_canonico",
+        "csv_path": "crosswalks/obs_estados_causa_canonico.csv",
+        "parquet_path": "parquet/obs_estados_causa_canonico.parquet",
+        "rows": 50,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "bab4b0e00aa4000367ebd8416a9ab8d634453e6f9328765eb72ab626a405bba0",
+        "parquet_sha256": "a5b9ad3a47ce8e46e7c65a64a0b23ee1c62c4a1882af468b6e3e206ae223c9ba"
+      },
+      {
+        "kind": "crosswalk",
+        "name": "obs_causa_muerte_canonico",
+        "csv_path": "crosswalks/obs_causa_muerte_canonico.csv",
+        "parquet_path": "parquet/obs_causa_muerte_canonico.parquet",
+        "rows": 38,
+        "columns": [
+          "source_code",
+          "target_code",
+          "valid_from",
+          "valid_to",
+          "cardinality",
+          "rule_ref"
+        ],
+        "csv_sha256": "c1c9690edd54ec02cc7a6130cacfe9e65cc5b6761b96a4765ba5c9534f656d81",
+        "parquet_sha256": "4f94c6672765dff3666f85844f2c360b83c0048c031d82c729b91d2b8f3c3ca3"
+      },
+      {
+        "kind": "dataset",
+        "name": "feminicidios_series",
+        "csv_path": "datasets/feminicidios_series.csv",
+        "parquet_path": "parquet/feminicidios_series.parquet",
+        "rows": 934,
+        "columns": [
+          "anio",
+          "dimension",
+          "categoria_raw",
+          "categoria_canonica",
+          "codigo_ine_departamento",
+          "codigo_ine_municipio",
+          "cantidad",
+          "fuente_origen",
+          "nota_corte"
+        ],
+        "csv_sha256": "ceb404f9839adc1c3cd3f4636bd56428600ffaae4601eb7216095855173ec408",
+        "parquet_sha256": "55f573487ea6047e6a0ad0846f4313186fba6d6b0b4f5ac9a2fca6fff76a9aa2"
+      },
+      {
+        "kind": "dataset",
+        "name": "huerfanos_feminicidio",
+        "csv_path": "datasets/huerfanos_feminicidio.csv",
+        "parquet_path": "parquet/huerfanos_feminicidio.parquet",
+        "rows": 17,
+        "columns": [
+          "periodo",
+          "anio",
+          "dimension",
+          "categoria_raw",
+          "categoria_canonica",
+          "cantidad",
+          "fuente_origen"
+        ],
+        "csv_sha256": "bf83a7757dddba128b1cc68537e6174807a70d9aab609c45f1e13d6e3eeebc0e",
+        "parquet_sha256": "189d7ab7954ac97a631cda01014a9eff9573a9578f7c7926c8d08ee714032699"
+      },
+      {
+        "kind": "dataset",
+        "name": "feminicidios_microdatos_st",
+        "csv_path": "datasets/feminicidios_microdatos_st.csv",
+        "parquet_path": "parquet/feminicidios_microdatos_st.parquet",
+        "rows": 482,
+        "columns": [
+          "anio",
+          "delito_raw",
+          "delito_cod",
+          "sexo_victima_raw",
+          "sexo_cod",
+          "edad_victima_raw",
+          "rango_etario_cod",
+          "relacion_agresor_raw",
+          "relacion_agresor_cod",
+          "numero_hijos_raw",
+          "numero_hijos_num",
+          "causa_muerte_raw",
+          "causa_muerte_cod",
+          "departamento_raw",
+          "codigo_ine_departamento",
+          "municipio_raw",
+          "codigo_ine_municipio",
+          "estado_causa_raw",
+          "estado_causa_cod",
+          "cantidad",
+          "es_registro_cuarentena",
+          "motivo_cuarentena",
+          "fuente_origen"
+        ],
+        "csv_sha256": "fda85e87e1401b09381228664925296321134cd8161ba37161f41a752ec4f385",
+        "parquet_sha256": "e4eef1781c9709bc7acc7dd03d5dcfe7d155362538dd97e574487ee3364ea9a3"
+      },
+      {
+        "kind": "dataset",
+        "name": "delitos_ley348",
+        "csv_path": "datasets/delitos_ley348.csv",
+        "parquet_path": "parquet/delitos_ley348.parquet",
+        "rows": 2710,
+        "columns": [
+          "anio",
+          "nivel_territorial",
+          "territorio_raw",
+          "codigo_ine_departamento",
+          "delito_raw",
+          "delito_cod",
+          "esquema_taxonomico",
+          "cantidad",
+          "fue_reparado",
+          "fuente_origen"
+        ],
+        "csv_sha256": "91e68828a4b34c87d9fc4d28b3cb1b35cdf93fd7f5caf8aa5358e319eb6c6dde",
+        "parquet_sha256": "e0a4f931911f80a58f469de309de443f33931917bcdd427ae2de54c86f5cb6e9"
+      },
+      {
+        "kind": "dataset",
+        "name": "infanticidios",
+        "csv_path": "datasets/infanticidios.csv",
+        "parquet_path": "parquet/infanticidios.parquet",
+        "rows": 382,
+        "columns": [
+          "anio",
+          "dimension",
+          "categoria_raw",
+          "categoria_canonica",
+          "codigo_ine_departamento",
+          "cantidad",
+          "fuente_origen"
+        ],
+        "csv_sha256": "16e2a8ad7a07446d87d8d97f846eaa7f3dfe4a820ea2243160d505d323bc0477",
+        "parquet_sha256": "a4002c8aeeb4c27a031f31f2d22325ab6685c61c4ef9a56f31f46d9e8e9802db"
+      },
+      {
+        "kind": "dataset",
+        "name": "acoso_politico",
+        "csv_path": "datasets/acoso_politico.csv",
+        "parquet_path": "parquet/acoso_politico.parquet",
+        "rows": 298,
+        "columns": [
+          "anio",
+          "fuente_institucional",
+          "dimension",
+          "categoria_raw",
+          "categoria_canonica",
+          "codigo_ine_departamento",
+          "cantidad",
+          "fuente_origen"
+        ],
+        "csv_sha256": "8ec36dd9312a3bdf051e59f0631c997c07fc8245010cd51c0ae3ce72d388cc00",
+        "parquet_sha256": "967ce5282455ed8f6b579ea2fee51bc03fdbd1e119aefdf613a32beb625b9573"
+      },
+      {
+        "kind": "dataset",
+        "name": "trata_y_trafico",
+        "csv_path": "datasets/trata_y_trafico.csv",
+        "parquet_path": "parquet/trata_y_trafico.parquet",
+        "rows": 45,
+        "columns": [
+          "anio",
+          "periodo_corte",
+          "departamento_raw",
+          "codigo_ine_departamento",
+          "delito_raw",
+          "delito_cod",
+          "cantidad",
+          "fuente_origen"
+        ],
+        "csv_sha256": "0aaf57858a031942bc715c36529fc6bd7dba887f89f8c39a46cdb3c01424c99a",
+        "parquet_sha256": "a69bbec65975b29027ff1277e7e0d02c4d69f884d3ab5f8d81ff050bc5bfb27f"
+      },
+      {
+        "kind": "dataset",
+        "name": "auditorias_juridicas",
+        "csv_path": "datasets/auditorias_juridicas.csv",
+        "parquet_path": "parquet/auditorias_juridicas.parquet",
+        "rows": 20,
+        "columns": [
+          "anio",
+          "nivel_territorial",
+          "territorio_raw",
+          "codigo_ine_departamento",
+          "tipo_actuacion",
+          "actuaciones_realizadas",
+          "servidores_resp_disciplinaria",
+          "servidores_resp_penal",
+          "fuente_origen"
+        ],
+        "csv_sha256": "15416a84df84a0b29a895219ce4b86b330ae2e4de7ed88f60c4052bc7a915323",
+        "parquet_sha256": "9493d910e033ab496e95a04b62b137a8d09aa41e7c2822ac30661270e86e46e8"
+      },
+      {
+        "kind": "dataset",
+        "name": "capacitaciones_eje",
+        "csv_path": "datasets/capacitaciones_eje.csv",
+        "parquet_path": "parquet/capacitaciones_eje.parquet",
+        "rows": 60,
+        "columns": [
+          "anio",
+          "dimension",
+          "cargo_judicial_raw",
+          "cargo_judicial_cod",
+          "cantidad",
+          "fuente_origen"
+        ],
+        "csv_sha256": "418e55fb3aeac93099034b6eb651bab6955ace6b001dd2e579825182f5f26fc4",
+        "parquet_sha256": "4ae99c3b177fbbbd92b3521f14af9b4c38b38ff119d3eb41ca271162dfe845d8"
+      },
+      {
+        "kind": "dataset",
+        "name": "personal_tcp",
+        "csv_path": "datasets/personal_tcp.csv",
+        "parquet_path": "parquet/personal_tcp.parquet",
+        "rows": 28,
+        "columns": [
+          "anio",
+          "cargo_tcp_raw",
+          "cargo_tcp_cod",
+          "sexo_raw",
+          "sexo_cod",
+          "cantidad",
+          "fuente_origen"
+        ],
+        "csv_sha256": "dcd6b2a95fe471a67e4413077a1f61a91cdfa99d1a689698b341078475dfff6a",
+        "parquet_sha256": "4b5bc72d24120fbc567f8b7c659e8e8db1e9bc1337acb411299484a295dedbe4"
+      },
+      {
+        "kind": "dataset",
+        "name": "biblioteca_juridica",
+        "csv_path": "datasets/biblioteca_juridica.csv",
+        "parquet_path": "parquet/biblioteca_juridica.parquet",
+        "rows": 1250,
+        "columns": [
+          "record_id",
+          "biblioteca",
+          "id_biblioteca",
+          "subcategoria",
+          "titulo",
+          "tipo_norma",
+          "tema",
+          "tema_code",
+          "subtema",
+          "sistema_ddhh",
+          "sistema_ddhh_code",
+          "comite",
+          "comite_code",
+          "pais",
+          "tribunal",
+          "organo",
+          "nro_sentencia",
+          "fecha",
+          "anio",
+          "resumen",
+          "texto_extracto",
+          "pdf_url",
+          "pdf_urls_all",
+          "pdf_count",
+          "archivo_nombre"
+        ],
+        "csv_sha256": "f89451ba574efa0e8e908b0f2b42c0921b60830b46f33bcb70f4fbd6afc49258",
+        "parquet_sha256": "decde848e70cffd913276758293fdccdbb410d06506003d1adc6f14110a2f54d"
+      },
+      {
+        "kind": "dataset",
+        "name": "concurso_sentencias",
+        "csv_path": "datasets/concurso_sentencias.csv",
+        "parquet_path": "parquet/concurso_sentencias.parquet",
+        "rows": 38,
+        "columns": [
+          "id_sentencia",
+          "anio",
+          "fecha_envio",
+          "estado",
+          "materia",
+          "materia_code",
+          "tipo_resolucion_raw",
+          "tipo_resolucion",
+          "titulo",
+          "descriptores",
+          "dictada",
+          "autoridades",
+          "resumen",
+          "hechos",
+          "analisis",
+          "decision_resumen",
+          "pdf_url",
+          "archivo_nombre"
+        ],
+        "csv_sha256": "e69816072156ba7c997622c976ad96e87a3dbfc099a9e6d38a58fa8845c2bcaf",
+        "parquet_sha256": "7f629ecc3b3c99683948d1625c97be73166ae74712cc300332af9c6d0a7c6d82"
+      },
+      {
+        "kind": "dataset",
+        "name": "jurisprudencia_tsj_tcp",
+        "csv_path": "datasets/jurisprudencia_tsj_tcp.csv",
+        "parquet_path": "parquet/jurisprudencia_tsj_tcp.parquet",
+        "rows": 1238,
+        "columns": [
+          "institucion",
+          "institucion_code",
+          "coleccion",
+          "anio",
+          "departamento_raw",
+          "departamento",
+          "codigo_ine_departamento",
+          "sala",
+          "codigo_resolucion",
+          "archivo_nombre",
+          "tamano_etiqueta",
+          "pdf_url"
+        ],
+        "csv_sha256": "a3e390f0daf817c3e9783e55c707af56ce024c4102da666ef3bfc40b756c0b2a",
+        "parquet_sha256": "5a831003c8bdb20c5ff2758b3a13fa93cabcc4076e36e335e3d546e68abd3c93"
+      },
+      {
+        "kind": "dataset",
+        "name": "publicaciones_dlp",
+        "csv_path": "datasets/publicaciones_dlp.csv",
+        "parquet_path": "parquet/publicaciones_dlp.parquet",
+        "rows": 228,
+        "columns": [
+          "wp_post_id",
+          "slug",
+          "titulo",
+          "categoria_id",
+          "categoria",
+          "resumen",
+          "autor",
+          "tamano_etiqueta",
+          "descargas",
+          "mime_type",
+          "archivo_nombre",
+          "file_url",
+          "document_url",
+          "thumbnail_url"
+        ],
+        "csv_sha256": "2f001363e47af2af0f262112a893623d9a7ab1f399839756bb61d71fb8b7aa50",
+        "parquet_sha256": "308e017d3dde4a3a5a4f50b69c1bc535ad440602049f75462c024315449aae57"
+      },
+      {
+        "kind": "dataset",
+        "name": "directorio_atencion",
+        "csv_path": "datasets/directorio_atencion.csv",
+        "parquet_path": "parquet/directorio_atencion.parquet",
+        "rows": 132,
+        "columns": [
+          "oficina_id",
+          "table_id",
+          "institucion",
+          "institucion_code",
+          "tipo_registro",
+          "nombre_oficina_raw",
+          "nombre_oficina",
+          "departamento",
+          "codigo_ine_departamento",
+          "municipio_raw",
+          "codigo_ine_municipio",
+          "direccion",
+          "telefono",
+          "whatsapp_url",
+          "google_maps_url",
+          "lat",
+          "lon"
+        ],
+        "csv_sha256": "70896b4587cdfe29f85d60cd0fa0e12234a960a5aa0c6df69f74ace1d9163422",
+        "parquet_sha256": "2bda7c9c341857032407b94d1c5e7b73bde13fd6eb065df905d4292e9e6d9eac"
+      }
+    ]
+  }
+}

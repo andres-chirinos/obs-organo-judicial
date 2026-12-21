@@ -1,0 +1,44 @@
+code,label,parent_code,valid_from,valid_to,notes
+GRP_FEMINICIDIO,Feminicidio (Ley N° 348 Art. 252 bis),,2013-01-01,,
+GRP_INFANTICIDIO,Infanticidio (Código Penal Art. 258),,2014-01-01,,
+GRP_LEY348,Delitos de Violencia contra las Mujeres (Ley N° 348),,2013-01-01,,
+GRP_LEY348_ABORTO,Delitos de Aborto (Ley N° 348 / Código Penal),GRP_LEY348,2013-01-01,,Agrupa Aborto agregado 2013-2025 y sus 5 subtipos desagregados desde 2026.
+GRP_LEY263,Trata y Tráfico de Personas y Delitos Conexos (Ley N° 263),,2012-07-31,,
+GRP_LEY243,Acoso y Violencia Política contra las Mujeres (Ley N° 243),,2016-01-01,,Comprende acoso político (Art. 7 inc. a) y violencia política (Art. 7 inc. b) de la Ley N° 243.
+FEMINICIDIO,Feminicidio,GRP_FEMINICIDIO,2013-01-01,,
+INFANTICIDIO,Infanticidio,GRP_INFANTICIDIO,2014-01-01,,
+LEY243_ACOSO_VIOLENCIA_POLITICA,Acoso y Violencia Política contra las Mujeres,GRP_LEY243,2016-01-01,,Comprende acoso político (Art. 7 inc. a) y violencia política (Art. 7 inc. b) de la Ley N° 243.
+LEY263_TRATA_PERSONAS,Trata de Personas,GRP_LEY263,2012-07-31,,
+LEY263_TRAFICO_PERSONAS,Tráfico de Personas,GRP_LEY263,2012-07-31,,
+LEY263_PORNOGRAFIA,Pornografía,GRP_LEY263,2012-07-31,,
+LEY263_PROXENETISMO,Proxenetismo,GRP_LEY263,2012-07-31,,
+LEY263_VIOLENCIA_SEXUAL_COMERCIAL,Violencia Sexual Comercial,GRP_LEY263,2012-07-31,,
+DEL348_ABUSO_SEXUAL,Abuso sexual,GRP_LEY348,2013-01-01,,
+DEL348_ACOSO_SEXUAL,Acoso sexual,GRP_LEY348,2013-01-01,,
+DEL348_ACTOS_SEXUALES_ABUSIVOS,Actos sexuales abusivos,GRP_LEY348,2013-01-01,,
+DEL348_ESTUPRO,Estupro,GRP_LEY348,2013-01-01,,
+DEL348_LESIONES_GRAVES_LEVES,Lesiones graves y leves,GRP_LEY348,2013-01-01,,
+DEL348_LESIONES_GRAVISIMAS,Lesiones gravísimas,GRP_LEY348,2013-01-01,,
+DEL348_RAPTO,Rapto,GRP_LEY348,2013-01-01,,
+DEL348_SUBSTRACCION_MENOR,Substracción de un menor o incapaz,GRP_LEY348,2013-01-01,,
+DEL348_SUSTRACCION_UTILIDADES_FAM,Sustracción de utilidades de actividades económicas familiares,GRP_LEY348,2013-01-01,,
+DEL348_VIOLACION,Violación,GRP_LEY348,2013-01-01,,
+DEL348_VIOLACION_NNA,"Violación de infante, niña, niño o adolescente",GRP_LEY348,2013-01-01,,
+DEL348_VIOLENCIA_ECONOMICA,Violencia económica,GRP_LEY348,2013-01-01,,
+DEL348_VIOLENCIA_FAMILIAR,Violencia familiar o doméstica,GRP_LEY348,2013-01-01,,
+DEL348_VIOLENCIA_PATRIMONIAL,Violencia patrimonial,GRP_LEY348,2013-01-01,,
+DEL348_ABORTO,Aborto,GRP_LEY348_ABORTO,2013-01-01,,Categoría agregada en 2013-2025; categoría base tras desagregación en 5 subtipos en 2026.
+DEL348_ABUSO_DESHONESTO,Abuso deshonesto,GRP_LEY348,2013-01-01,2026-01-01,Retirado de los gráficos activos de 24 categorías en 2026 (0 casos).
+DEL348_ESTERILIZACION_FORZADA,Esterilización forzada,GRP_LEY348,2013-01-01,2026-01-01,Retirado de los gráficos activos de 24 categorías en 2026 (0 casos).
+DEL348_PADECIMIENTOS_SEXUALES,Padecimientos sexuales,GRP_LEY348,2013-01-01,2026-01-01,Retirado de los gráficos activos de 24 categorías en 2026 (0 casos).
+DEL348_VIOLENCIA_LABORAL,Violencia laboral,GRP_LEY348,2013-01-01,2026-01-01,Retirado de los gráficos activos de 24 categorías en 2026 (0 casos).
+DEL348_ABORTO_CULPOSO,Aborto culposo,GRP_LEY348_ABORTO,2026-01-01,,
+DEL348_ABORTO_FORZADO,Aborto forzado,GRP_LEY348_ABORTO,2026-01-01,,
+DEL348_ABORTO_PRETERINTENCIONAL,Aborto preterintencional,GRP_LEY348_ABORTO,2026-01-01,,
+DEL348_ABORTO_LESION_MUERTE,Aborto seguido de lesión o muerte,GRP_LEY348_ABORTO,2026-01-01,,
+DEL348_ABANDONO_MUJER_EMBARAZADA,Abandono de mujer embarazada,GRP_LEY348,2026-01-01,,
+DEL348_ABANDONO_FAMILIAR,Abandono familiar,GRP_LEY348,2026-01-01,,
+DEL348_ABUSO_OBSTETRICO,Abuso obstétrico,GRP_LEY348,2026-01-01,,Presente en libro de trabajo 3359_2026-3.xlsx (11 casos al corte oct 2026).
+DEL348_CORRUPCION_MAYORES,Corrupción de mayores,GRP_LEY348,2026-01-01,,
+DEL348_CORRUPCION_NNA,"Corrupción de niña, niño o adolescente",GRP_LEY348,2026-01-01,,
+DEL348_INCUMPLIMIENTO_ASISTENCIA,Incumplimiento de deberes de asistencia,GRP_LEY348,2026-01-01,,

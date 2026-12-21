@@ -1,0 +1,299 @@
+anio,fuente_institucional,dimension,categoria_raw,categoria_canonica,codigo_ine_departamento,cantidad,fuente_origen
+2022,ACOBOL,causa_acoso,Conflicto de atribuciones,CAUSA_AP_CONFLICTO_ATRIBUCIONES,,0,wdtable_26
+2022,ACOBOL,causa_acoso,Conflictos por afinidad política,CAUSA_AP_AFINIDAD_POLITICA,,0,wdtable_26
+2022,ACOBOL,causa_acoso,Discriminación,CAUSA_AP_DISCRIMINACION,,17,wdtable_26
+2022,ACOBOL,causa_acoso,Divulgación de información falsa para desprestigiar a la autoridad,CAUSA_AP_DIVULGACION_FALSA,,8,wdtable_26
+2022,ACOBOL,causa_acoso,Fiscalización,CAUSA_AP_FISCALIZACION,,15,wdtable_26
+2022,ACOBOL,causa_acoso,Gestión compartida,CAUSA_AP_GESTION_COMPARTIDA,,2,wdtable_26
+2022,ACOBOL,causa_acoso,Limitación de funciones,CAUSA_AP_LIMITACION_FUNCIONES,,14,wdtable_26
+2022,ACOBOL,causa_acoso,Otros,CAUSA_AP_OTROS,,0,wdtable_26
+2022,ACOBOL,causa_acoso,Presión para remunciar,CAUSA_AP_PRESION_RENUNCIA,,14,wdtable_26
+2022,ACOBOL,causa_acoso,Retención y decuento de salarios,CAUSA_AP_RETENCION_SALARIOS,,7,wdtable_26
+2023,ACOBOL,causa_acoso,Conflicto de atribuciones,CAUSA_AP_CONFLICTO_ATRIBUCIONES,,15,wdtable_26
+2023,ACOBOL,causa_acoso,Conflictos por afinidad política,CAUSA_AP_AFINIDAD_POLITICA,,13,wdtable_26
+2023,ACOBOL,causa_acoso,Discriminación,CAUSA_AP_DISCRIMINACION,,13,wdtable_26
+2023,ACOBOL,causa_acoso,Divulgación de información falsa para desprestigiar a la autoridad,CAUSA_AP_DIVULGACION_FALSA,,7,wdtable_26
+2023,ACOBOL,causa_acoso,Fiscalización,CAUSA_AP_FISCALIZACION,,10,wdtable_26
+2023,ACOBOL,causa_acoso,Gestión compartida,CAUSA_AP_GESTION_COMPARTIDA,,52,wdtable_26
+2023,ACOBOL,causa_acoso,Limitación de funciones,CAUSA_AP_LIMITACION_FUNCIONES,,18,wdtable_26
+2023,ACOBOL,causa_acoso,Otros,CAUSA_AP_OTROS,,3,wdtable_26
+2023,ACOBOL,causa_acoso,Presión para remunciar,CAUSA_AP_PRESION_RENUNCIA,,8,wdtable_26
+2023,ACOBOL,causa_acoso,Retención y decuento de salarios,CAUSA_AP_RETENCION_SALARIOS,,12,wdtable_26
+2024,ACOBOL,causa_acoso,Conflicto de atribuciones,CAUSA_AP_CONFLICTO_ATRIBUCIONES,,0,wdtable_26
+2024,ACOBOL,causa_acoso,Conflictos por afinidad política,CAUSA_AP_AFINIDAD_POLITICA,,0,wdtable_26
+2024,ACOBOL,causa_acoso,Discriminación,CAUSA_AP_DISCRIMINACION,,1,wdtable_26
+2024,ACOBOL,causa_acoso,Divulgación de información falsa para desprestigiar a la autoridad,CAUSA_AP_DIVULGACION_FALSA,,8,wdtable_26
+2024,ACOBOL,causa_acoso,Fiscalización,CAUSA_AP_FISCALIZACION,,0,wdtable_26
+2024,ACOBOL,causa_acoso,Gestión compartida,CAUSA_AP_GESTION_COMPARTIDA,,67,wdtable_26
+2024,ACOBOL,causa_acoso,Limitación de funciones,CAUSA_AP_LIMITACION_FUNCIONES,,24,wdtable_26
+2024,ACOBOL,causa_acoso,Otros,CAUSA_AP_OTROS,,5,wdtable_26
+2024,ACOBOL,causa_acoso,Presión para remunciar,CAUSA_AP_PRESION_RENUNCIA,,2,wdtable_26
+2024,ACOBOL,causa_acoso,Retención y decuento de salarios,CAUSA_AP_RETENCION_SALARIOS,,10,wdtable_26
+2019,ACOBOL,departamento,Beni,Beni,08,5,wdtable_26
+2019,ACOBOL,departamento,Chuquisaca,Chuquisaca,01,15,wdtable_26
+2019,ACOBOL,departamento,Cochabamba,Cochabamba,03,10,wdtable_26
+2019,ACOBOL,departamento,La Paz,La Paz,02,59,wdtable_26
+2019,ACOBOL,departamento,Oruro,Oruro,04,6,wdtable_26
+2019,ACOBOL,departamento,Pando,Pando,09,2,wdtable_26
+2019,ACOBOL,departamento,Potosí,Potosí,05,8,wdtable_26
+2019,ACOBOL,departamento,Santa Cruz,Santa Cruz,07,21,wdtable_26
+2019,ACOBOL,departamento,Tarija,Tarija,06,8,wdtable_26
+2020,ACOBOL,departamento,Beni,Beni,08,6,wdtable_26
+2020,ACOBOL,departamento,Chuquisaca,Chuquisaca,01,12,wdtable_26
+2020,ACOBOL,departamento,Cochabamba,Cochabamba,03,12,wdtable_26
+2020,ACOBOL,departamento,La Paz,La Paz,02,74,wdtable_26
+2020,ACOBOL,departamento,Oruro,Oruro,04,11,wdtable_26
+2020,ACOBOL,departamento,Pando,Pando,09,1,wdtable_26
+2020,ACOBOL,departamento,Potosí,Potosí,05,10,wdtable_26
+2020,ACOBOL,departamento,Santa Cruz,Santa Cruz,07,32,wdtable_26
+2020,ACOBOL,departamento,Tarija,Tarija,06,5,wdtable_26
+2021,ACOBOL,departamento,Beni,Beni,08,6,wdtable_26
+2021,ACOBOL,departamento,Chuquisaca,Chuquisaca,01,2,wdtable_26
+2021,ACOBOL,departamento,Cochabamba,Cochabamba,03,11,wdtable_26
+2021,ACOBOL,departamento,La Paz,La Paz,02,31,wdtable_26
+2021,ACOBOL,departamento,Oruro,Oruro,04,10,wdtable_26
+2021,ACOBOL,departamento,Pando,Pando,09,2,wdtable_26
+2021,ACOBOL,departamento,Potosí,Potosí,05,0,wdtable_26
+2021,ACOBOL,departamento,Santa Cruz,Santa Cruz,07,17,wdtable_26
+2021,ACOBOL,departamento,Tarija,Tarija,06,0,wdtable_26
+2022,ACOBOL,departamento,Beni,Beni,08,11,wdtable_26
+2022,ACOBOL,departamento,Chuquisaca,Chuquisaca,01,7,wdtable_26
+2022,ACOBOL,departamento,Cochabamba,Cochabamba,03,4,wdtable_26
+2022,ACOBOL,departamento,La Paz,La Paz,02,21,wdtable_26
+2022,ACOBOL,departamento,Oruro,Oruro,04,6,wdtable_26
+2022,ACOBOL,departamento,Pando,Pando,09,2,wdtable_26
+2022,ACOBOL,departamento,Potosí,Potosí,05,3,wdtable_26
+2022,ACOBOL,departamento,Santa Cruz,Santa Cruz,07,22,wdtable_26
+2022,ACOBOL,departamento,Tarija,Tarija,06,0,wdtable_26
+2023,ACOBOL,departamento,Beni,Beni,08,9,wdtable_26
+2023,ACOBOL,departamento,Chuquisaca,Chuquisaca,01,29,wdtable_26
+2023,ACOBOL,departamento,Cochabamba,Cochabamba,03,20,wdtable_26
+2023,ACOBOL,departamento,La Paz,La Paz,02,26,wdtable_26
+2023,ACOBOL,departamento,Oruro,Oruro,04,6,wdtable_26
+2023,ACOBOL,departamento,Pando,Pando,09,10,wdtable_26
+2023,ACOBOL,departamento,Potosí,Potosí,05,17,wdtable_26
+2023,ACOBOL,departamento,Santa Cruz,Santa Cruz,07,30,wdtable_26
+2023,ACOBOL,departamento,Tarija,Tarija,06,4,wdtable_26
+2024,ACOBOL,departamento,Beni,Beni,08,10,wdtable_26
+2024,ACOBOL,departamento,Chuquisaca,Chuquisaca,01,19,wdtable_26
+2024,ACOBOL,departamento,Cochabamba,Cochabamba,03,22,wdtable_26
+2024,ACOBOL,departamento,La Paz,La Paz,02,12,wdtable_26
+2024,ACOBOL,departamento,Oruro,Oruro,04,9,wdtable_26
+2024,ACOBOL,departamento,Pando,Pando,09,6,wdtable_26
+2024,ACOBOL,departamento,Potosí,Potosí,05,13,wdtable_26
+2024,ACOBOL,departamento,Santa Cruz,Santa Cruz,07,18,wdtable_26
+2024,ACOBOL,departamento,Tarija,Tarija,06,9,wdtable_26
+2022,ACOBOL,estado_causa,Instancia Electoral,EST_INSTANCIA_ELECTORAL,,2,wdtable_26
+2022,ACOBOL,estado_causa,Remitido a la Vía Administrativa,EST_VIA_ADMINISTRATIVA,,64,wdtable_26
+2022,ACOBOL,estado_causa,Remitido a la Vía Constitucional,EST_VIA_CONSTITUCIONAL,,0,wdtable_26
+2022,ACOBOL,estado_causa,Remitido al Ministerio Público,EST_REMITIDO_MP,,10,wdtable_26
+2023,ACOBOL,estado_causa,Instancia Electoral,EST_INSTANCIA_ELECTORAL,,5,wdtable_26
+2023,ACOBOL,estado_causa,Remitido a la Vía Administrativa,EST_VIA_ADMINISTRATIVA,,139,wdtable_26
+2023,ACOBOL,estado_causa,Remitido a la Vía Constitucional,EST_VIA_CONSTITUCIONAL,,0,wdtable_26
+2023,ACOBOL,estado_causa,Remitido al Ministerio Público,EST_REMITIDO_MP,,7,wdtable_26
+2018,ACOBOL,total_anual,Bolivia,Bolivia,,117,wdtable_11;wpDataChart_238
+2019,ACOBOL,total_anual,Bolivia,Bolivia,,134,wdtable_11;wpDataChart_238
+2020,ACOBOL,total_anual,Bolivia,Bolivia,,163,wdtable_11;wpDataChart_238
+2021,ACOBOL,total_anual,Bolivia,Bolivia,,79,wdtable_11;wpDataChart_238
+2022,ACOBOL,total_anual,Bolivia,Bolivia,,76,wdtable_11;wpDataChart_238
+2023,ACOBOL,total_anual,Bolivia,Bolivia,,151,wdtable_11;wpDataChart_238
+2024,ACOBOL,total_anual,Bolivia,Bolivia,,118,wdtable_11;wpDataChart_238
+2025,Ministerio Público,departamento,Beni,Beni,08,5,wpDataChart_356
+2025,Ministerio Público,departamento,Chuquisaca,Chuquisaca,01,12,wpDataChart_356
+2025,Ministerio Público,departamento,Cochabamba,Cochabamba,03,37,wpDataChart_356
+2025,Ministerio Público,departamento,La Paz,La Paz,02,60,wpDataChart_356
+2025,Ministerio Público,departamento,Oruro,Oruro,04,5,wpDataChart_356
+2025,Ministerio Público,departamento,Pando,Pando,09,1,wpDataChart_356
+2025,Ministerio Público,departamento,Potosí,Potosí,05,9,wpDataChart_356
+2025,Ministerio Público,departamento,Santa Cruz,Santa Cruz,07,22,wpDataChart_356
+2025,Ministerio Público,departamento,Tarija,Tarija,06,3,wpDataChart_356
+2026,Ministerio Público,departamento,Beni,Beni,08,4,wpDataChart_357
+2026,Ministerio Público,departamento,Chuquisaca,Chuquisaca,01,5,wpDataChart_357
+2026,Ministerio Público,departamento,Cochabamba,Cochabamba,03,15,wpDataChart_357
+2026,Ministerio Público,departamento,La Paz,La Paz,02,47,wpDataChart_357
+2026,Ministerio Público,departamento,Oruro,Oruro,04,4,wpDataChart_357
+2026,Ministerio Público,departamento,Pando,Pando,09,0,wpDataChart_357
+2026,Ministerio Público,departamento,Potosí,Potosí,05,3,wpDataChart_357
+2026,Ministerio Público,departamento,Santa Cruz,Santa Cruz,07,13,wpDataChart_357
+2026,Ministerio Público,departamento,Tarija,Tarija,06,8,wpDataChart_357
+2018,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,0,wdtable_27
+2018,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,1,wdtable_27
+2018,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,3,wdtable_27
+2018,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,0,wdtable_27
+2018,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,0,wdtable_27
+2018,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,82,wdtable_27
+2018,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,0,wdtable_27
+2018,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,0,wdtable_27
+2018,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,0,wdtable_27
+2018,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2018,OEP,cargo_denunciante,Otra,CARGO_OTRA,,0,wdtable_27
+2018,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,0,wdtable_27
+2018,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,0,wdtable_27
+2019,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,0,wdtable_27
+2019,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,0,wdtable_27
+2019,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,0,wdtable_27
+2019,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,1,wdtable_27
+2019,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,0,wdtable_27
+2019,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,19,wdtable_27
+2019,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,0,wdtable_27
+2019,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,0,wdtable_27
+2019,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,0,wdtable_27
+2019,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2019,OEP,cargo_denunciante,Otra,CARGO_OTRA,,0,wdtable_27
+2019,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,0,wdtable_27
+2019,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,0,wdtable_27
+2020,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,0,wdtable_27
+2020,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,0,wdtable_27
+2020,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,1,wdtable_27
+2020,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,0,wdtable_27
+2020,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,0,wdtable_27
+2020,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,8,wdtable_27
+2020,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,1,wdtable_27
+2020,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,0,wdtable_27
+2020,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,2,wdtable_27
+2020,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2020,OEP,cargo_denunciante,Otra,CARGO_OTRA,,0,wdtable_27
+2020,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,3,wdtable_27
+2020,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,1,wdtable_27
+2021,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,6,wdtable_27
+2021,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,1,wdtable_27
+2021,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,2,wdtable_27
+2021,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,3,wdtable_27
+2021,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,0,wdtable_27
+2021,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,16,wdtable_27
+2021,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,1,wdtable_27
+2021,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,1,wdtable_27
+2021,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,0,wdtable_27
+2021,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2021,OEP,cargo_denunciante,Otra,CARGO_OTRA,,3,wdtable_27
+2021,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,0,wdtable_27
+2021,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,0,wdtable_27
+2022,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,1,wdtable_27
+2022,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,2,wdtable_27
+2022,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,7,wdtable_27
+2022,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,3,wdtable_27
+2022,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,1,wdtable_27
+2022,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,29,wdtable_27
+2022,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,0,wdtable_27
+2022,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,0,wdtable_27
+2022,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,0,wdtable_27
+2022,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2022,OEP,cargo_denunciante,Otra,CARGO_OTRA,,0,wdtable_27
+2022,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,0,wdtable_27
+2022,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,0,wdtable_27
+2023,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,0,wdtable_27
+2023,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,2,wdtable_27
+2023,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,4,wdtable_27
+2023,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,1,wdtable_27
+2023,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,0,wdtable_27
+2023,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,40,wdtable_27
+2023,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,0,wdtable_27
+2023,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,0,wdtable_27
+2023,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,0,wdtable_27
+2023,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2023,OEP,cargo_denunciante,Otra,CARGO_OTRA,,3,wdtable_27
+2023,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,0,wdtable_27
+2023,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,0,wdtable_27
+2024,OEP,cargo_denunciante,Alcaldesa,CARGO_ALCALDESA,,0,wdtable_27
+2024,OEP,cargo_denunciante,Asambleista Departamental NPIOC,CARGO_ASAMB_DEP_NPIOC,,0,wdtable_27
+2024,OEP,cargo_denunciante,Asambleista Departamental por Población,CARGO_ASAMB_DEP_POBLACION,,2,wdtable_27
+2024,OEP,cargo_denunciante,Asambleista Departamental por Territorio,CARGO_ASAMB_DEP_TERRITORIO,,0,wdtable_27
+2024,OEP,cargo_denunciante,Asambleista GAIOC,CARGO_ASAMB_GAIOC,,0,wdtable_27
+2024,OEP,cargo_denunciante,Concejal,CARGO_CONCEJAL,,74,wdtable_27
+2024,OEP,cargo_denunciante,Diputada Plurinominal,CARGO_DIPUTADA_PLURINOMINAL,,0,wdtable_27
+2024,OEP,cargo_denunciante,Ex candidata,CARGO_EX_CANDIDATA,,0,wdtable_27
+2024,OEP,cargo_denunciante,Gobernadora,CARGO_GOBERNADORA,,0,wdtable_27
+2024,OEP,cargo_denunciante,Miembro Sindical,CARGO_MIEMBRO_SINDICAL,,0,wdtable_27
+2024,OEP,cargo_denunciante,Otra,CARGO_OTRA,,3,wdtable_27
+2024,OEP,cargo_denunciante,Senadora,CARGO_SENADORA,,0,wdtable_27
+2024,OEP,cargo_denunciante,Vicepresidenta,CARGO_VICEPRESIDENTA,,0,wdtable_27
+2016,OEP,departamento,Beni,Beni,08,0,wdtable_27
+2016,OEP,departamento,Chuquisaca,Chuquisaca,01,0,wdtable_27
+2016,OEP,departamento,Cochabamba,Cochabamba,03,0,wdtable_27
+2016,OEP,departamento,La Paz,La Paz,02,5,wdtable_27
+2016,OEP,departamento,Oruro,Oruro,04,0,wdtable_27
+2016,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2016,OEP,departamento,Potosí,Potosí,05,0,wdtable_27
+2016,OEP,departamento,Santa Cruz,Santa Cruz,07,1,wdtable_27
+2016,OEP,departamento,Tarija,Tarija,06,0,wdtable_27
+2017,OEP,departamento,Beni,Beni,08,0,wdtable_27
+2017,OEP,departamento,Chuquisaca,Chuquisaca,01,0,wdtable_27
+2017,OEP,departamento,Cochabamba,Cochabamba,03,3,wdtable_27
+2017,OEP,departamento,La Paz,La Paz,02,8,wdtable_27
+2017,OEP,departamento,Oruro,Oruro,04,0,wdtable_27
+2017,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2017,OEP,departamento,Potosí,Potosí,05,1,wdtable_27
+2017,OEP,departamento,Santa Cruz,Santa Cruz,07,0,wdtable_27
+2017,OEP,departamento,Tarija,Tarija,06,1,wdtable_27
+2018,OEP,departamento,Beni,Beni,08,0,wdtable_27
+2018,OEP,departamento,Chuquisaca,Chuquisaca,01,9,wdtable_27
+2018,OEP,departamento,Cochabamba,Cochabamba,03,12,wdtable_27
+2018,OEP,departamento,La Paz,La Paz,02,36,wdtable_27
+2018,OEP,departamento,Oruro,Oruro,04,11,wdtable_27
+2018,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2018,OEP,departamento,Potosí,Potosí,05,11,wdtable_27
+2018,OEP,departamento,Santa Cruz,Santa Cruz,07,0,wdtable_27
+2018,OEP,departamento,Tarija,Tarija,06,7,wdtable_27
+2019,OEP,departamento,Beni,Beni,08,0,wdtable_27
+2019,OEP,departamento,Chuquisaca,Chuquisaca,01,0,wdtable_27
+2019,OEP,departamento,Cochabamba,Cochabamba,03,6,wdtable_27
+2019,OEP,departamento,La Paz,La Paz,02,9,wdtable_27
+2019,OEP,departamento,Oruro,Oruro,04,3,wdtable_27
+2019,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2019,OEP,departamento,Potosí,Potosí,05,0,wdtable_27
+2019,OEP,departamento,Santa Cruz,Santa Cruz,07,2,wdtable_27
+2019,OEP,departamento,Tarija,Tarija,06,0,wdtable_27
+2020,OEP,departamento,Beni,Beni,08,0,wdtable_27
+2020,OEP,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_27
+2020,OEP,departamento,Cochabamba,Cochabamba,03,2,wdtable_27
+2020,OEP,departamento,La Paz,La Paz,02,4,wdtable_27
+2020,OEP,departamento,Oruro,Oruro,04,4,wdtable_27
+2020,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2020,OEP,departamento,Potosí,Potosí,05,1,wdtable_27
+2020,OEP,departamento,Santa Cruz,Santa Cruz,07,3,wdtable_27
+2020,OEP,departamento,Tarija,Tarija,06,1,wdtable_27
+2021,OEP,departamento,Beni,Beni,08,3,wdtable_27
+2021,OEP,departamento,Chuquisaca,Chuquisaca,01,1,wdtable_27
+2021,OEP,departamento,Cochabamba,Cochabamba,03,2,wdtable_27
+2021,OEP,departamento,La Paz,La Paz,02,15,wdtable_27
+2021,OEP,departamento,Oruro,Oruro,04,1,wdtable_27
+2021,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2021,OEP,departamento,Potosí,Potosí,05,3,wdtable_27
+2021,OEP,departamento,Santa Cruz,Santa Cruz,07,7,wdtable_27
+2021,OEP,departamento,Tarija,Tarija,06,1,wdtable_27
+2022,OEP,departamento,Beni,Beni,08,3,wdtable_27
+2022,OEP,departamento,Chuquisaca,Chuquisaca,01,2,wdtable_27
+2022,OEP,departamento,Cochabamba,Cochabamba,03,3,wdtable_27
+2022,OEP,departamento,La Paz,La Paz,02,16,wdtable_27
+2022,OEP,departamento,Oruro,Oruro,04,7,wdtable_27
+2022,OEP,departamento,Pando,Pando,09,2,wdtable_27
+2022,OEP,departamento,Potosí,Potosí,05,3,wdtable_27
+2022,OEP,departamento,Santa Cruz,Santa Cruz,07,5,wdtable_27
+2022,OEP,departamento,Tarija,Tarija,06,2,wdtable_27
+2023,OEP,departamento,Beni,Beni,08,1,wdtable_27
+2023,OEP,departamento,Chuquisaca,Chuquisaca,01,2,wdtable_27
+2023,OEP,departamento,Cochabamba,Cochabamba,03,14,wdtable_27
+2023,OEP,departamento,La Paz,La Paz,02,18,wdtable_27
+2023,OEP,departamento,Oruro,Oruro,04,0,wdtable_27
+2023,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2023,OEP,departamento,Potosí,Potosí,05,5,wdtable_27
+2023,OEP,departamento,Santa Cruz,Santa Cruz,07,10,wdtable_27
+2023,OEP,departamento,Tarija,Tarija,06,0,wdtable_27
+2024,OEP,departamento,Beni,Beni,08,5,wdtable_27
+2024,OEP,departamento,Chuquisaca,Chuquisaca,01,5,wdtable_27
+2024,OEP,departamento,Cochabamba,Cochabamba,03,23,wdtable_27
+2024,OEP,departamento,La Paz,La Paz,02,25,wdtable_27
+2024,OEP,departamento,Oruro,Oruro,04,3,wdtable_27
+2024,OEP,departamento,Pando,Pando,09,0,wdtable_27
+2024,OEP,departamento,Potosí,Potosí,05,9,wdtable_27
+2024,OEP,departamento,Santa Cruz,Santa Cruz,07,6,wdtable_27
+2024,OEP,departamento,Tarija,Tarija,06,3,wdtable_27
+2016,OEP,total_anual,Bolivia,Bolivia,,6,wdtable_10;wpDataChart_251
+2017,OEP,total_anual,Bolivia,Bolivia,,13,wdtable_10;wpDataChart_251
+2018,OEP,total_anual,Bolivia,Bolivia,,86,wdtable_10;wpDataChart_251
+2019,OEP,total_anual,Bolivia,Bolivia,,20,wdtable_10;wpDataChart_251
+2020,OEP,total_anual,Bolivia,Bolivia,,16,wdtable_10;wpDataChart_251
+2021,OEP,total_anual,Bolivia,Bolivia,,33,wdtable_10;wpDataChart_251
+2022,OEP,total_anual,Bolivia,Bolivia,,43,wdtable_10;wpDataChart_251
+2023,OEP,total_anual,Bolivia,Bolivia,,50,wdtable_10;wpDataChart_251
+2024,OEP,total_anual,Bolivia,Bolivia,,79,wdtable_10;wpDataChart_251

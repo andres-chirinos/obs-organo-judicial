@@ -1,0 +1,483 @@
+anio,delito_raw,delito_cod,sexo_victima_raw,sexo_cod,edad_victima_raw,rango_etario_cod,relacion_agresor_raw,relacion_agresor_cod,numero_hijos_raw,numero_hijos_num,causa_muerte_raw,causa_muerte_cod,departamento_raw,codigo_ine_departamento,municipio_raw,codigo_ine_municipio,estado_causa_raw,estado_causa_cod,cantidad,es_registro_cuarentena,motivo_cuarentena,fuente_origen
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,2,,Rechazado,EST_RECHAZADO,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,2,,Cerrado,EST_CERRADO,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,4,,Abierto,EST_ABIERTO,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,4,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,4,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,3,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,17,,Abierto,EST_ABIERTO,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,1,,Con condena,EST_CONDENA,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,1,,Con condena,EST_CONDENA,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2013,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,4,,Abreviado,EST_PROC_ABREVIADO,1,true,municipio_numerico_desplazado_2013,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,3,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Cerrado,EST_CERRADO,4,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con Absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,4,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abreviado,EST_PROC_ABREVIADO,2,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,12,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,3,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abierto,EST_ABIERTO,2,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Rechazado,EST_RECHAZADO,4,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Salida Alternativa,EST_SALIDA_ALTERNATIVA,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2014,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abreviado,EST_PROC_ABREVIADO,3,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Cerrado,EST_CERRADO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con Absolución,EST_ABSOLUCION,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,13,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Rechazado,EST_RECHAZADO,4,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,4,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con Absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,11,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,7,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,,,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,4,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Cerrado,EST_CERRADO,3,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Salida alternativa,EST_SALIDA_ALTERNATIVA,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2015,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,sin datos,EST_DESCONOCIDO,6,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abierto,EST_ABIERTO,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,,,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,,,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,3,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,9,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Desestimado,EST_DESESTIMADO,3,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Rechazado,EST_RECHAZADO,3,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Sobreseido,EST_SOBRESEIDO,3,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,10,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,7,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,10,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,10,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Salida Alternativa,EST_SALIDA_ALTERNATIVA,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,4,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,,,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,,,8,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Con absolución,EST_ABSOLUCION,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,,,3,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abreviado,EST_PROC_ABREVIADO,4,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Cerrado,EST_CERRADO,5,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,11,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Declinatoria de competencias,EST_DECLINATORIA,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Extinguido,EST_EXTINGUIDO,3,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Rechazado,EST_RECHAZADO,5,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Salida Altternativa,EST_SALIDA_ALTERNATIVA,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abierto,EST_ABIERTO,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2016,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,,,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,,,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,,,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,3,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,7,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Declinatoria competencia,EST_DECLINATORIA,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,3,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Rechazado,EST_RECHAZADO,5,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,5,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,6,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,16,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Conexitud o acumulación,EST_CONEXITUD,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,12,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,4,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Desestimado,EST_DESESTIMADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Abierto,EST_ABIERTO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,,,14,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abreviado,EST_PROC_ABREVIADO,7,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Cerrado,EST_CERRADO,3,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,6,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Rechazado,EST_RECHAZADO,9,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Salida alternativa,EST_SALIDA_ALTERNATIVA,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2017,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Rechazado,EST_RECHAZADO,3,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,5,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Desestimado,EST_DESESTIMADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Rechazado,EST_RECHAZADO,8,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,11,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,6,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,11,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,En blanco,EST_DESCONOCIDO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,13,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,3,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abierto,EST_ABIERTO,3,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Rechazado,EST_RECHAZADO,3,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,,,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Con condena,EST_CONDENA,6,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,,,7,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Desestimado,EST_DESESTIMADO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Rechazado,EST_RECHAZADO,12,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con absolución,EST_ABSOLUCION,1,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con condena,EST_CONDENA,10,false,,st/v1/obtener-dataset
+2018,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Desestimado,EST_DESESTIMADO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Rechazado,EST_RECHAZADO,3,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,7,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,8,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,2,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Salida Alternativa,EST_SALIDA_ALTERNATIVA,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,14,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,3,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,21,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,15,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abierto,EST_ABIERTO,2,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Rechazado,EST_RECHAZADO,4,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Extinguido,EST_EXTINGUIDO,2,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,4,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abreviado,EST_PROC_ABREVIADO,3,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,11,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Extinguido,EST_EXTINGUIDO,3,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Abierto,EST_ABIERTO,2,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2019,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Desestimado,EST_DESESTIMADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Rechazado,EST_RECHAZADO,2,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Exinguido,EST_EXTINGUIDO,2,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abierto,EST_ABIERTO,8,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,8,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abierto,EST_ABIERTO,10,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Abreviado,EST_PROC_ABREVIADO,2,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Cerrado,EST_CERRADO,9,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,17,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Rechazado,EST_RECHAZADO,3,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,10,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,,,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Abierto,EST_ABIERTO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Abierto,EST_ABIERTO,3,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,Sobreseido,EST_SOBRESEIDO,2,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abierto,EST_ABIERTO,9,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Cerrado,EST_CERRADO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Extinguido,EST_EXTINGUIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Sobreseido,EST_SOBRESEIDO,1,false,,st/v1/obtener-dataset
+2020,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Acusación,EST_ACUSACION,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,,,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Chuquisaca,01,,,Etapa preparatoria,EST_PREPARATORIA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,,,3,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Acusación,EST_ACUSACION,5,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Con condena,EST_CONDENA,5,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,Etapa preparatoria,EST_PREPARATORIA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,5,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Acusación formal,EST_ACUSACION,9,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Con condena,EST_CONDENA,4,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Etapa preliminar,EST_PRELIMINAR,7,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,Etapa preparatoria,EST_PREPARATORIA,18,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,,,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Acusación formal,EST_ACUSACION,3,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Con condena,EST_CONDENA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,Etapa preparatoria,EST_PREPARATORIA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Pando,09,,,Rechazado,EST_RECHAZADO,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,,,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,Acusación formal,EST_ACUSACION,3,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,Con condena,EST_CONDENA,3,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosi,05,,,Etapa preparatoria,EST_PREPARATORIA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,,,4,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Con condena,EST_CONDENA,10,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Etapa preparatoria,EST_PREPARATORIA,2,false,,st/v1/obtener-dataset
+2021,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,Sentencia,EST_SENTENCIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,,,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,,,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,13,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,,,2,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Potosí,05,,,,,2,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,,,,,9,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,,,3,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,Esposo,REL_CONYUGE,,,Asfixia mecánica,CAUSA_ASFIXIA,Potosí,05,Yocalla,050103,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,13,EDAD_FEM_10_15,Ninguna,REL_NINGUNA,,,Asfixia mecánica,CAUSA_ASFIXIA,Tarija,06,Yacuiba,060301,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,14,EDAD_FEM_10_15,Ninguna,REL_NINGUNA,,,Sin determinar,CAUSA_DESCONOCIDO,La Paz,02,El Alto,020105,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,15,EDAD_FEM_10_15,Padrastro y madre,REL_PADRASTRO_MADRE,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Montero,071001,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,15,EDAD_FEM_10_15,Se desconoce,REL_DESCONOCIDO,,,Se desconoce,CAUSA_DESCONOCIDO,Chuquisaca,01,Monteagudo,010501,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,17,EDAD_FEM_16_20,Ex pareja,REL_EX_PAREJA,,,Se desconoce,CAUSA_DESCONOCIDO,Santa Cruz,07,San Ignacio de Velasco,070301,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,17,EDAD_FEM_16_20,Ninguna,REL_NINGUNA,,,Sin determinar,CAUSA_DESCONOCIDO,La Paz,02,El Alto,020105,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,17,EDAD_FEM_16_20,Se desconoce,REL_DESCONOCIDO,,,Asfixia mecánica,CAUSA_ASFIXIA,Potosí,05,Uncia,050201,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,18,EDAD_FEM_16_20,Ex pareja,REL_EX_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,San Pedro,071005,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,19,EDAD_FEM_16_20,Pareja,REL_PAREJA,,,Traumatismo abdominal,CAUSA_TRAUMA,Tarija,06,Tarija,060101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,20,EDAD_FEM_16_20,Se desconoce,REL_DESCONOCIDO,,,Asfixia secundaria,CAUSA_ASFIXIA,Potosí,05,Potosí,050101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,20,EDAD_FEM_16_20,Se desconoce,REL_DESCONOCIDO,,,Traumatismo cráneo encefálico,CAUSA_TCE,La Paz,02,El Alto,020105,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,21,EDAD_FEM_21_25,Pareja,REL_PAREJA,2,2,Objeto punzocortante,CAUSA_ARMA_BLANCA,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,22,EDAD_FEM_21_25,Se desconoce,REL_DESCONOCIDO,2,2,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,Achacachi,020201,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Concubina,REL_CONCUBINO,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,ex pareja,REL_EX_PAREJA,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,San Ignacio de Velasco,070301,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,25,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Santa Cruz,07,Santa Cruz,070101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,25,EDAD_FEM_21_25,Se desconoce,REL_DESCONOCIDO,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,La Paz,02,El Alto,020105,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,25,EDAD_FEM_21_25,Se desconoce,REL_DESCONOCIDO,,,Traumatismo cráneo encefálico,CAUSA_TCE,La Paz,02,Caranavi,022001,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,26,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Santa Cruz,07,Santa Cruz,070101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,26,EDAD_FEM_26_30,Enamorado,REL_ENAMORADO,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,26,EDAD_FEM_26_30,Pareja,REL_PAREJA,,,Shok septico,CAUSA_SHOCK_SEPTICO,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,,,Traumatismo cráneo encefálico,CAUSA_TCE,Santa Cruz,07,Yapacani,070403,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Ex esposo,REL_EX_CONYUGE,,,Traumatismo cráneo encefálico,CAUSA_TCE,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,28,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,1,1,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,28,EDAD_FEM_26_30,Ex pareja,REL_EX_PAREJA,1,1,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Concubina,REL_CONCUBINO,2,2,Traumatismo cráneo encefálico,CAUSA_TCE,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Santa Cruz,07,Santa Cruz,070101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,1,1,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Esposo,REL_CONYUGE,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Potosí,05,Potosí,050101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Pareja,REL_PAREJA,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,Montero,071001,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Se desconoce,REL_DESCONOCIDO,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,El Alto,020105,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Se desconoce,REL_DESCONOCIDO,,,Traumatismo cráneo encefálico,CAUSA_TCE,La Paz,02,La Paz,020101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,31,EDAD_FEM_31_35,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,31,EDAD_FEM_31_35,Se desconoce,REL_DESCONOCIDO,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,La Guardia,070104,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,32,EDAD_FEM_31_35,Pareja,REL_PAREJA,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,33,EDAD_FEM_31_35,Concubina,REL_CONCUBINO,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,33,EDAD_FEM_31_35,Concubino,REL_CONCUBINO,5,5,Traumatismo cráneo encefálico,CAUSA_TCE,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,33,EDAD_FEM_31_35,Exconcubina,REL_EX_CONCUBINO,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Tarija,06,Villamontes,060303,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,33,EDAD_FEM_31_35,Pareja,REL_PAREJA,4,4,Objeto punzocortante,CAUSA_ARMA_BLANCA,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,34,EDAD_FEM_31_35,Concubino,REL_CONCUBINO,5,5,Objeto punzocortante,CAUSA_ARMA_BLANCA,Beni,08,Trinidad,080101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,34,EDAD_FEM_31_35,Ex pareja,REL_EX_PAREJA,4,4,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,34,EDAD_FEM_31_35,Se desconoce,REL_DESCONOCIDO,,,Se desconoce,CAUSA_DESCONOCIDO,Cochabamba,03,Cochabamba,030101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,35,EDAD_FEM_31_35,Concubina,REL_CONCUBINO,,,Shok septico,CAUSA_SHOCK_SEPTICO,Santa Cruz,07,San Ignacio de Velasco,070301,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,36,EDAD_FEM_36_40,Ex pareja,REL_EX_PAREJA,2,2,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,la Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,37,EDAD_FEM_36_40,Concubino,REL_CONCUBINO,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,37,EDAD_FEM_36_40,Esposo,REL_CONYUGE,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,37,EDAD_FEM_36_40,Se desconoce,REL_DESCONOCIDO,2,2,Objeto punzocortante,CAUSA_ARMA_BLANCA,Tarija,06,Yacuiba,060301,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,38,EDAD_FEM_36_40,Pareja,REL_PAREJA,1,1,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Chuquisaca,01,Sucre,010101,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,39,EDAD_FEM_36_40,Concubino,REL_CONCUBINO,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Oruro,04,Oruro,040101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,39,EDAD_FEM_36_40,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,40,EDAD_FEM_36_40,Concubino,REL_CONCUBINO,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Shinaota,031602,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,40,EDAD_FEM_36_40,Ex pareja,REL_EX_PAREJA,3,3,Trauma,CAUSA_TRAUMA,Beni,08,Exaltación de la Santa Cruz,080402,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,43,EDAD_FEM_41_45,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Santa Cruz,070101,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,45,EDAD_FEM_41_45,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,46,EDAD_FEM_46_50,Ex esposo,REL_EX_CONYUGE,,,Asfixia mecánica,CAUSA_ASFIXIA,Potosí,05,Cotagaita,050601,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,46,EDAD_FEM_46_50,Pareja,REL_PAREJA,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Potosí,05,Tinguipaya,050102,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,48,EDAD_FEM_46_50,Ninguna,REL_NINGUNA,,,Se desconoce,CAUSA_DESCONOCIDO,Cochabamba,03,Cochabamba,030101,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,60,EDAD_FEM_56_60,Concubino,REL_CONCUBINO,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,69,EDAD_FEM_60_MAS,Esposo,REL_CONYUGE,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Cochabamba,030101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2022,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,73,EDAD_FEM_60_MAS,Concubino,REL_CONCUBINO,,,Shok hipovolémico,CAUSA_SHOCK_HIPOVOLEMICO,Santa Cruz,07,Yapacani,070403,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,,SEXO:U,33,EDAD_FEM_31_35,Concubino,REL_CONCUBINO,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Beni,08,Santa Ana de Yacuma,080401,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Beni,08,,,,,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Cochabamba,03,,,,,2,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,,,,,7,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,El Alto,020105,,,2,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,La Paz,02,La Paz,020101,,,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Oruro,04,,,,,2,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Santa Cruz,07,Santa Cruz,070101,,,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,,,,,,,Tarija,06,,,,,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,17,EDAD_FEM_16_20,Padre,REL_PADRE,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Puerto Villarroel,031205,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,18,EDAD_FEM_16_20,Pareja,REL_PAREJA,,,,,La Paz,02,La Paz,020101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,18,EDAD_FEM_16_20,Pareja,REL_PAREJA,,,Arma blanca,CAUSA_ARMA_BLANCA,Cochabamba,03,Cochabamba,030101,"Terminación anticipada, por ser el autor menor de edad",EST_TERMINACION_MENOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,19,EDAD_FEM_16_20,Enamorado,REL_ENAMORADO,0,0,Herida Punzocortante,CAUSA_ARMA_BLANCA,La Paz,02,La Asunta,021105,Preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,19,EDAD_FEM_16_20,Ex pareja,REL_EX_PAREJA,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,La Guardia,070104,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,20,EDAD_FEM_16_20,Concubino,REL_CONCUBINO,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,La Paz,020101,Preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,20,EDAD_FEM_16_20,Se desconoce,REL_DESCONOCIDO,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Cotoca,070102,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,20,EDAD_FEM_16_20,Se desconoce,REL_DESCONOCIDO,,,Policontusiones,CAUSA_POLITRAUMA,Santa Cruz,07,Camiri,070706,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,21,EDAD_FEM_21_25,Concubina,REL_CONCUBINO,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,21,EDAD_FEM_21_25,Enamorado,REL_ENAMORADO,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Cercado,030101,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,21,EDAD_FEM_21_25,Se desconoce,REL_DESCONOCIDO,,,Traumatismo craneo encefalico,CAUSA_TCE,Beni,08,Riberalta,080201,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,22,EDAD_FEM_21_25,Esposo,REL_CONYUGE,,,Traumatismo toraxico cervical,CAUSA_TRAUMA,Beni,08,San Ignacio de Moxos,080501,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,22,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Vinto,030904,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,22,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Cochabamba,03,Quillacolllo,030901,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,22,EDAD_FEM_21_25,Se desconoce,REL_DESCONOCIDO,,,Sin determinar,CAUSA_DESCONOCIDO,Potosí,05,Tres Cruces,,Etapa preliminar,EST_PRELIMINAR,1,true,municipio_no_resuelto_1_0,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Esposo,REL_CONYUGE,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Pando,09,Cobija,090101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Esposo,REL_CONYUGE,1,1,Policontusiones,CAUSA_POLITRAUMA,Potosí,05,Tupiza,050801,Preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Ex pareja,REL_EX_PAREJA,1 (victima de infanticidio),1,Objeto punzocortante,CAUSA_ARMA_BLANCA,La Paz,02,La Paz,020101,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Traumatismo craneo encefalico,CAUSA_TCE,La Paz,02,Sica Sica,021301,Extinciòn por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Se desconoce,REL_DESCONOCIDO,,,Asfixia mecánica,CAUSA_ASFIXIA,Oruro,04,Oruro,040101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,24,EDAD_FEM_21_25,Conyugue,REL_CONYUGE,2,2,Por determinar,CAUSA_DESCONOCIDO,Santa Cruz,07,Warnes,070201,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,24,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Traumatismo craneo encefalico,CAUSA_TCE,Chuquisaca,01,Sucre,010101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,25,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,La Paz,02,Palos Blancos,021104,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Beni,08,San Borja,080302,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Enamorado,REL_ENAMORADO,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Potosí,05,Esmoruco,051003,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Ex pareja,REL_EX_PAREJA,2,2,Trauma,CAUSA_TRAUMA,Tarija,06,Uriondo,060401,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,27,EDAD_FEM_26_30,Pareja,REL_PAREJA,,,,,Santa Cruz,07,Cotoca,070102,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,28,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,3,3,Asfixia mecánica,CAUSA_ASFIXIA,Potosí,05,Villazòn,051501,Extinciòn por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,28,EDAD_FEM_26_30,Ex pareja,REL_EX_PAREJA,,,Arma de fuego,CAUSA_ARMA_FUEGO,Santa Cruz,07,El Puente,071503,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,28,EDAD_FEM_26_30,Ex pareja,REL_EX_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Santa Cruz,070101,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Ex pareja,REL_EX_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Cotoca,070102,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Esposo,REL_CONYUGE,2,2,Ataque con ácido,CAUSA_ACIDO,Cochabamba,03,Cercado,030101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Ex esposo,REL_EX_CONYUGE,2 ( infanticidios),2,Quemaduras,CAUSA_QUEMADURAS,Santa Cruz,07,Santa Cruz,070101,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,35,EDAD_FEM_31_35,Concubino,REL_CONCUBINO,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Tarija,06,Villamontes,060303,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,35,EDAD_FEM_31_35,Esposo,REL_CONYUGE,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,35,EDAD_FEM_31_35,Esposo,REL_CONYUGE,,,Traumatismo craneo encefalico,CAUSA_TCE,La Paz,02,Saphaqui,020902,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,35,EDAD_FEM_31_35,Pareja,REL_PAREJA,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,Camiri,070706,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,36,EDAD_FEM_36_40,Esposo,REL_CONYUGE,3,3,Intoxicación,CAUSA_INTOXICACION,Cochabamba,03,Vinto,030904,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,36,EDAD_FEM_36_40,Ninguna,REL_NINGUNA,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Camiri,070706,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,36,EDAD_FEM_36_40,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,36,EDAD_FEM_36_40,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,La Paz,02,El Alto,020105,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,36,EDAD_FEM_36_40,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Potosí,05,Villazòn,051501,Sentencia,EST_SENTENCIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,38,EDAD_FEM_36_40,Concubino,REL_CONCUBINO,,,Arma de fuego,CAUSA_ARMA_FUEGO,Potosí,05,Llallagua,050203,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,38,EDAD_FEM_36_40,Esposo,REL_CONYUGE,4,4,Agresión física,CAUSA_AGRESION_FISICA,La Paz,02,El Alto,020105,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,38,EDAD_FEM_36_40,Pareja,REL_PAREJA,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,Cotoca,070102,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,39,EDAD_FEM_36_40,Pareja,REL_PAREJA,4,4,Trauma,CAUSA_TRAUMA,Santa Cruz,07,Pailon,070502,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,39,EDAD_FEM_36_40,Se desconoce,REL_DESCONOCIDO,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Cochabamba,030101,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,39,EDAD_FEM_36_40,Sobrino político,REL_SOBRINO_POLITICO,6 (1 víctima de infanticidio),6,Traumatismo craneo encefalico,CAUSA_TCE,Potosí,05,Tinguipaya,050102,Preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,40 - 45,EDAD_ST_40_45,Se desconoce,REL_DESCONOCIDO,,,Traumatismo craneo encefalico,CAUSA_TCE,La Paz,02,La Paz,020101,,,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,41,EDAD_FEM_41_45,Concubino,REL_CONCUBINO,1,1,Asfixia mecánica,CAUSA_ASFIXIA,Potosí,05,Cotagaita,050601,Con condena,EST_CONDENA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,41,EDAD_FEM_41_45,Ex pareja,REL_EX_PAREJA,,,Traumatismo craneo encefalico,CAUSA_TCE,Beni,08,Riberalta,080201,Preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,45,EDAD_FEM_41_45,Esposo,REL_CONYUGE,4,4,Arma de fuego,CAUSA_ARMA_FUEGO,Santa Cruz,07,Santa Cruz,070101,Procedimiento abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,45,EDAD_FEM_41_45,Ninguna,REL_NINGUNA,,,Traumatismo craneo encefalico,CAUSA_TCE,Cochabamba,03,Cercado,030101,Con sentencia,EST_SENTENCIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,47,EDAD_FEM_46_50,Pareja,REL_PAREJA,,,Trauma,CAUSA_TRAUMA,Santa Cruz,07,Porongo,070103,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,48,EDAD_FEM_46_50,Ninguna,REL_NINGUNA,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Puerto Suarez,071401,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,49,EDAD_FEM_46_50,Conyugue,REL_CONYUGE,1,1,Trauma toraxico cerrado,CAUSA_TRAUMA,Tarija,06,Cercado,060101,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,49,EDAD_FEM_46_50,Pareja,REL_PAREJA,2,2,Asfixia mecánica,CAUSA_ASFIXIA,Chuquisaca,01,Villa Charcas,010704,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,52,EDAD_FEM_51_55,Concubino,REL_CONCUBINO,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Santa Cruz,07,San Julian,071103,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,57,EDAD_FEM_56_60,Ninguna,REL_NINGUNA,,,Traumatismo,CAUSA_TRAUMA,Chuquisaca,01,San Lucas,010702,Procedimiento Abreviado,EST_PROC_ABREVIADO,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,58,EDAD_FEM_56_60,Amigo,REL_AMISTAD,,,Paro cardiaco,CAUSA_PARO_CARDIACO,Potosí,05,San Pedro de Macha,050405,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,58,EDAD_FEM_56_60,Esposo,REL_CONYUGE,,,Objeto punzocortante,CAUSA_ARMA_BLANCA,Santa Cruz,07,Cabezas,070703,Extinción por muerte del autor,EST_EXTINCION_MUERTE_AUTOR,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,66,EDAD_FEM_60_MAS,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Cochabamba,03,Misicuni,030901,Etapa preparatoria,EST_PREPARATORIA,1,false,,st/v1/obtener-dataset
+2023,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,72,EDAD_FEM_60_MAS,Se desconoce,REL_DESCONOCIDO,,,Asfixia mecánica,CAUSA_ASFIXIA,Santa Cruz,07,Santa Cruz,070101,Etapa preliminar,EST_PRELIMINAR,1,false,,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,,,Esposo,REL_CONYUGE,,,,,,,La Paz,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,17,EDAD_FEM_16_20,Amistad,REL_AMISTAD,,,Shok hipovolemico,CAUSA_SHOCK_HIPOVOLEMICO,Agresión sexual,,La Paz,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,23,EDAD_FEM_21_25,Esposo,REL_CONYUGE,,,Traumatismo craneo encefalico,CAUSA_TCE,,,Tarija,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,24,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Agresión sexual,,Tarija,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,24,EDAD_FEM_21_25,Pareja,REL_PAREJA,,,Asfixia mecánica,CAUSA_ASFIXIA,Celos,,Cochabamba,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,,,Asfixia mecánica,CAUSA_ASFIXIA,Se desconoce,,La Paz,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,29,EDAD_FEM_26_30,Ex pareja,REL_EX_PAREJA,,,Arma Blanca,CAUSA_ARMA_BLANCA,Consumo de bebidas alcoholicas,,Oruro,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Concubino,REL_CONCUBINO,2,2,Envenenamiento,CAUSA_ENVENENAMIENTO,Se desconoce,,La Paz,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,30,EDAD_FEM_26_30,Pareja,REL_PAREJA,,,Traumatismo craneo encefalico,CAUSA_TCE,Consumo de bebidas alcoholicas,,Potosí,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,37,EDAD_FEM_36_40,Ex pareja,REL_EX_PAREJA,5,5,Arma Blanca,CAUSA_ARMA_BLANCA,Celos,,Cochabamba,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,41,EDAD_FEM_41_45,Pareja,REL_PAREJA,,,Arma Blanca,CAUSA_ARMA_BLANCA,Consumo de bebidas alcoholicas,,Cochabamba,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,47,EDAD_FEM_46_50,Concubino,REL_CONCUBINO,1,1,Arma Blanca,CAUSA_ARMA_BLANCA,Consumo de bebidas alcoholicas,,La Paz,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
+2024,Feminicidio,FEMINICIDIO,Mujer,SEXO:F,81,EDAD_FEM_60_MAS,Hijastra Yerno,REL_HIJASTRA_YERNO,,,Se desconoce,CAUSA_DESCONOCIDO,Se desconoce,,La Paz,,,,1,true,departamento_desplazado_2024,st/v1/obtener-dataset
