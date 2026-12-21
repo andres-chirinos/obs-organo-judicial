@@ -9,3 +9,9 @@ __pycache__/
 dist/
 build/
 data/raw/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.astro/
+dashboard/public/data/
+.astro/
+node_modules/
