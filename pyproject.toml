@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obs-organo-judicial"
+version = "0.1.0"
+description = "Reproducible extractor, reconciler, and ODKN v0.4 bundle builder for obs.organojudicial.gob.bo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "odkn>=0.5.0",
+    "httpx>=0.27.0",
+    "openpyxl>=3.1.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "duckdb>=1.1.0",
+    "pyarrow>=18.0.0",
+    "pyyaml>=6.0.0",
+    "jsonschema>=4.20.0",
+    "click>=8.1.0",
+    "cryptography>=42.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.8.0",
+]
+
+[project.scripts]
+obs-oj = "obs_oj.cli:main"
+
+[tool.uv.sources]
+odkn = { git = "https://github.com/andres-chirinos/odkn.git", rev = "a63cb2eff6d21aaf8b63097cb68f103c9e1c7167", subdirectory = "usecases/odkn/python" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+markers = [
+    "tier1: Tier 1 feature coverage tests",
+    "tier2: Tier 2 boundary and corner-case tests",
+    "tier3: Tier 3 cross-feature combination tests",
+    "tier4: Tier 4 real-world scenario tests",
+    "tier5: Tier 5 adversarial hardening tests",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["obs_oj", "_helpers"]
+known-third-party = ["odkn"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/e2e/_helpers.py" = ["E501"]
+"tests/e2e/test_tier[1-4]_*.py" = ["E501"]
